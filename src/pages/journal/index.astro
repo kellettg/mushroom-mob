@@ -1,0 +1,27 @@
+---
+import { getCollection, getEntry } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import ArticleCards from "../../components/ArticleCards.astro";
+import { sortArticles } from "../../lib/content";
+
+const home = await getEntry("pages", "home");
+const articles = sortArticles(await getCollection("articles"));
+const lead = articles[0];
+---
+
+<Base
+  title="Journal"
+  description="Human trials, kitchen experiments and a closer look at what's popping up."
+  image={lead?.data.hero}
+  imageAlt={lead?.data.heroAlt}
+  photoCredits={home?.data.photoCredits}
+>
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">The journal</p>
+      <h1>Word on the street: the latest from the journal</h1>
+      <p class="deck">Human trials, kitchen experiments and a closer look at what's popping up.</p>
+      <ArticleCards articles={articles} />
+    </div>
+  </section>
+</Base>

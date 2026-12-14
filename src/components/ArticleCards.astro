@@ -1,0 +1,33 @@
+---
+import type { Article } from "../lib/content";
+import { imageSize } from "../lib/image-size";
+
+interface Props {
+  articles: Article[];
+}
+
+const { articles } = Astro.props;
+---
+
+<div class="cards">
+  {
+    articles.map((article) => {
+      const size = imageSize(article.data.hero);
+      return (
+        <a class="card" href={`/journal/${article.id}`}>
+          <img
+            src={article.data.hero}
+            alt={article.data.heroAlt}
+            width={size?.width}
+            height={size?.height}
+          />
+          <div>
+            <p class="eyebrow">{article.data.category}</p>
+            <h3>{article.data.title}</h3>
+            <p>{article.data.description}</p>
+          </div>
+        </a>
+      );
+    })
+  }
+</div>
