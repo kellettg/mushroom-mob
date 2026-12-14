@@ -1,0 +1,38 @@
+---
+import { getCollection, getEntry, render } from "astro:content";
+import Base from "../layouts/Base.astro";
+import Disclosure from "../components/Disclosure.astro";
+import BookCard from "../components/BookCard.astro";
+import { bookSections } from "../lib/content";
+
+const page = await getEntry("pages", "reading-list");
+if (!page) throw new Error("Missing reading list page");
+const { Content } = await render(page);
+const sections = bookSections(await getCollection("reading"));
+---
+
+<Base title={page.data.title} description={page.data.description} image={page.data.hero} imageAlt={page.data.heroAlt}>
+  <section class="section">
+    <div class="reading">
+    <div class="prose">
+      <Content />
+    </div>
+    <div>
+      {
+        sections.map((section) => (
+          <section>
+            <h2>{section.title}</h2>
+            {section.intro && <p>{section.intro}</p>}
+            <div class="books">
+              {section.books.map((book) => (
+                <BookCard book={book} />
+              ))}
+            </div>
+          </section>
+        ))
+      }
+      <Disclosure amazon />
+    </div>
+    </div>
+  </section>
+</Base>

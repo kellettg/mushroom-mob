@@ -1,0 +1,35 @@
+---
+import { newsletter } from "../site";
+
+interface Props {
+  image?: string;
+  imageAlt?: string;
+}
+
+const { image, imageAlt } = Astro.props;
+---
+
+<section class="signup" aria-labelledby="signup-heading">
+  {
+    image && (
+      <img src={image} alt={imageAlt ?? ""} width="1200" height="800" />
+    )
+  }
+  <p class="eyebrow">{newsletter.eyebrow}</p>
+  <h2 id="signup-heading">{newsletter.heading}</h2>
+  <p>{newsletter.text}</p>
+  <form action={newsletter.action} method={newsletter.method}>
+    <div>
+      <label for="newsletter-email">Email address</label>
+      <input
+        id="newsletter-email"
+        name={newsletter.emailField}
+        type="email"
+        autocomplete="email"
+        required
+        inputmode="email"
+      />
+    </div>
+    <button type="submit">{newsletter.button}</button>
+  </form>
+</section>

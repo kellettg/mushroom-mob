@@ -1,0 +1,26 @@
+---
+import { render } from "astro:content";
+import type { Book } from "../lib/content";
+import { imageSize } from "../lib/image-size";
+
+interface Props {
+  book: Book;
+}
+
+const { book } = Astro.props;
+const { Content } = await render(book);
+const size = imageSize(book.data.cover);
+---
+
+<article class="book">
+  <img src={book.data.cover} alt={book.data.coverAlt} width={size?.width} height={size?.height} />
+  <div>
+    <h3>{book.data.title}</h3>
+    <p class="author">{book.data.authorLine}</p>
+    <Content />
+    <p><strong>Our take:</strong> {book.data.ourTake}</p>
+    <p>
+      <a href={book.data.amazon} rel="sponsored noopener noreferrer">Find it on Amazon</a>
+    </p>
+  </div>
+</article>

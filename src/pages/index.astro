@@ -1,0 +1,141 @@
+---
+import { getCollection, getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import ArticleCards from "../components/ArticleCards.astro";
+import Signup from "../components/Signup.astro";
+import { sortArticles } from "../lib/content";
+import { imageSize } from "../lib/image-size";
+
+const home = await getEntry("pages", "home");
+if (!home) throw new Error("Missing home page content");
+const data = home.data;
+const articles = sortArticles(await getCollection("articles"));
+const forestSize = data.forestImage ? imageSize(data.forestImage) : null;
+const journalSize = data.journalImage ? imageSize(data.journalImage) : null;
+const basketSize = data.offeringsImage ? imageSize(data.offeringsImage) : null;
+---
+
+<Base
+  title={data.title}
+  description={data.description}
+  image={data.forestImage}
+  imageAlt={data.forestAlt}
+  signup={false}
+  photoCredits={data.photoCredits}
+>
+  <section class="hero-band">
+    <div class="wrap">
+      <p class="eyebrow">{data.eyebrow}</p>
+      <h1>{data.title}</h1>
+      <div class="lede">
+        {data.lede?.split("\n\n").map((paragraph) => <p>{paragraph}</p>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0;">
+    <div class="wrap split">
+      {
+        data.forestImage && (
+          <img
+            src={data.forestImage}
+            alt={data.forestAlt ?? ""}
+            width={forestSize?.width}
+            height={forestSize?.height}
+          />
+        )
+      }
+      <div>
+        <div class="video-frame">
+          <iframe
+            src={data.videoEmbed}
+            title={data.videoTitle}
+            allow="fullscreen"
+            allowfullscreen
+            loading="lazy"></iframe>
+        </div>
+        <p class="thanks">
+          {data.videoThanks}{" "}
+          <a href={data.videoChannelUrl}>{data.videoChannelLabel}</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">{data.codeEyebrow}</p>
+      <h2>{data.codeTitle}</h2>
+      <p class="deck">{data.codeBody}</p>
+      <div class="ratings">
+        {
+          data.ratings?.map((rating) => (
+            <article class="rating">
+              <h3>{rating.title}</h3>
+              <p>{rating.text}</p>
+            </article>
+          ))
+        }
+      </div>
+      <p>{data.codeClose}</p>
+      <p class="signoff">{data.codeSignoff}</p>
+    </div>
+  </section>
+
+  <section class="section" id="journal">
+    <div class="wrap">
+      <p class="eyebrow">{data.journalEyebrow}</p>
+      <h2>{data.journalTitle}</h2>
+      <p class="deck">{data.journalLede}</p>
+      {
+        data.journalImage && (
+          <img
+            src={data.journalImage}
+            alt={data.journalImageAlt ?? ""}
+            width={journalSize?.width}
+            height={journalSize?.height}
+          />
+        )
+      }
+      <ArticleCards articles={articles} />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">{data.offeringsEyebrow}</p>
+        <h2>{data.offeringsTitle}</h2>
+        <p>{data.offeringsLede}</p>
+        <div class="picks">
+          {
+            data.offeringsPicks?.map((pick) => (
+              <article class="pick">
+                <h3>{pick.title}</h3>
+                <p>{pick.text}</p>
+              </article>
+            ))
+          }
+        </div>
+        <p><a class="button" href="/offerings">{data.offeringsLinkLabel}</a></p>
+        <p class="thanks">{data.offeringsNote}</p>
+      </div>
+      {
+        data.offeringsImage && (
+          <img
+            src={data.offeringsImage}
+            alt={data.offeringsImageAlt ?? ""}
+            width={basketSize?.width}
+            height={basketSize?.height}
+          />
+        )
+      }
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <Signup image={data.newsletterImage} imageAlt={data.newsletterImageAlt} />
+    </div>
+  </section>
+</Base>

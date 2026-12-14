@@ -1,0 +1,24 @@
+{
+  "name": "mushroom-mob",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/copy-cms.mjs",
+    "prebuild": "node scripts/copy-cms.mjs",
+    "dev": "astro dev --host 127.0.0.1",
+    "build": "astro build",
+    "preview": "astro preview --host 127.0.0.1 --port 4321",
+    "check": "node scripts/check-dist.mjs"
+  },
+  "dependencies": {
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.6.0",
+    "@fontsource/bodoni-moda": "^5.2.6",
+    "@fontsource/jost": "^5.2.6",
+    "@sveltia/cms": "^5.8.0",
+    "astro": "^5.16.0"
+  },
+  "engines": {
+    "node": ">=18.20.0"
+  }
+}
