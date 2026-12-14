@@ -21,4 +21,4 @@ Some links on the Offerings and Reading List pages are affiliate links to brands
 
 ## You're part of the family now
 
-If there's something we can do for you, or something you'd like to do for the family, [get in touch](mailto:phatslyce@gmail.com). Thanks to [Jens Heidler](https://www.youtube.com/channel/UCIZpKZH73Xr8udmjGmzp_IA) of Another Perspective for the time-lapse on the home page.
+If there's something we can do for you, or something you'd like to do for the family, [get in touch](mailto:phatslyce@gmail.com).
