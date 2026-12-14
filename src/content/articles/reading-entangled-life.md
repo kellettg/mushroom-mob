@@ -1,0 +1,87 @@
+---
+title: Reading Entangled Life by Merlin Sheldrake
+description: This is the first piece in our Books arc for the Journal, a series of reader's guides to mushroom books.
+date: '2026-12-14'
+order: 4
+category: Books
+hero: /images/journal/reading-entangled-life/hero-honey-fungus.jpg
+heroAlt: A cluster of honey fungus mushrooms with tan, scaly caps and sturdy stems growing from leaf litter on a forest floor.
+---
+
+*Honey fungus (Armillaria). Sheldrake's introduction describes the giant Oregon honey fungus, one of the largest living organisms known. Photo: George Chernilevsky, public domain, via Wikimedia Commons.*
+
+This is the first piece in our Books arc for the Journal, a series of reader's guides to mushroom books.
+
+
+
+A note on how this guide was put together: it draws on the publisher's free sample of the prologue and introduction, the full chapter list, published reviews, and later ecology research. We haven't read the book cover to cover for this piece, so we stick to what those sources show and say where the science has moved since.
+
+## A biologist on his stomach in Panama
+
+The prologue finds Sheldrake, then a doctoral student studying mycorrhizal relationships in tropical forests, lying on his stomach in Panama and following a tree root through the soil by smell. He scratches each root with a fingernail and sniffs. Some roots smell sharp and nutty, others woody and bitter, and his tree's roots had what he calls a spicy resinous kick. He follows the rootlets to their tips, where a fungal network laces out into the soil and around the roots of nearby trees.
+
+The introduction widens the lens fast. Fungi, Sheldrake writes, are eating rock, making soil, digesting pollutants, nourishing and killing plants, producing food and making medicines. He also points out how little of the kingdom has been catalogued, with more than 90 percent of fungal species still undocumented.
+
+Then comes the honey fungus. Among the largest organisms in the world, he writes, is a sprawling *Armillaria* network in Oregon that weighs hundreds of tonnes, spreads across 10 square kilometers, and is somewhere between 2,000 and 8,000 years old. He adds that there are probably larger, older ones nobody has found yet.
+
+## What's in the book
+
+The contents page lays out a prologue, an introduction ("What Is It Like to Be a Fungus?"), eight chapters and an epilogue:
+
+1. A Lure
+2. Living Labyrinths
+3. The Intimacy of Strangers
+4. Mycelial Minds
+5. Before Roots
+6. Wood Wide Webs
+7. Radical Mycology
+8. Making Sense of Fungi
+
+The titles alone hint at the range, from "Mycelial Minds" to "Wood Wide Webs" to "Radical Mycology".
+
+## What the critics said
+
+*Entangled Life* won the 2021 Royal Society Science Book Prize, announced on November 29, 2021.
+
+In The Guardian (August 27, 2020), the critic Richard Kerridge called it a "door opener" book. He also noted that Sheldrake is "tentative" with his anthropomorphic metaphors, the moments when the book talks about fungi in terms borrowed from human minds and intentions. The New York Times reviewed it on May 27, 2020, in a piece by Jennifer Szalai titled "Whether You're Making a Meal or Cleaning an Oil Spill, There's a Fungus for That."
+
+![White, branching threads of mycelium spreading in fans and fine strands across dark, damp leaf litter and decaying wood.](/images/journal/reading-entangled-life/inline-mycelium-on-beech-leaves.jpg)
+
+*Mycelium spreading through leaf litter. Photo: Rosser1954, CC BY-SA 4.0, via Wikimedia Commons, cropped.*
+
+## Where the science pushed back
+
+The phrase "wood wide web" gave chapter 6 its title, and it has become shorthand for the idea that trees are linked underground by shared fungal networks that pass nutrients, and perhaps signals, between them.
+
+In 2023, Justine Karst and colleagues published a review in *Nature Ecology & Evolution* that examined those popular claims. They found that claims about common mycorrhizal networks in forests are insufficiently supported by field evidence, and that the popular "mother tree" claim, of old trees nurturing seedlings through the network, lacks peer-reviewed evidence. The underground partnerships between plants and fungi are real. The sweeping story built on top of them has run ahead of what field studies support.
+
+For a reader, that makes chapter 6 a good place to read with a second source nearby. Popular science books often arrive before the debate settles, and this one is a lively example.
+
+## Who it's for, and where to start
+
+If you're new to fungi, this is a friendly first book, and the prologue is a good test. If the image of a biologist sniffing roots in a trench makes you smile, you'll probably enjoy the rest. Readers who want the research debate in more detail can follow up with Karst's 2023 review.
+
+The book ends with an epilogue called "This Compost," a title that suits a kingdom famous for breaking down the dead. If you finish the book and want to see fungi in person, a winter walk with a local mycological society is a good next step.
+
+For the next stop, browse our [Reading List](/reading-list), which includes field guides, growing books and more writing on fungi and culture. Two good companions there are The Mushroom at the End of the World, which follows the pickers, traders and scientists around matsutake, and Fantastic Fungi, for readers who want more on fungi and consciousness.
+
+## Get the book
+
+- [Entangled Life, hardcover](https://www.amazon.com/dp/0525510311?tag=mushroommob-20) (affiliate link)
+- [Entangled Life, paperback](https://www.amazon.com/dp/052551032X?tag=mushroommob-20) (affiliate link)
+- [Entangled Life, illustrated edition](https://www.amazon.com/dp/0593729986?tag=mushroommob-20) (affiliate link)
+
+*Disclosure: Amazon links are affiliate links. As an Amazon Associate, Mushroom Mob earns from qualifying purchases at no extra cost to you.*
+
+## Sources
+
+1. Sheldrake M. Entangled Life. Publisher's sample (prologue, introduction and contents).
+2. Royal Society. Royal Society Science Book Prize winner announced. November 29, 2021. https://royalsociety.org/news/2021/11/2021-royal-society-science-book-prize-winner/
+3. Kerridge R. Entangled Life by Merlin Sheldrake review, a brilliant 'door opener' book. The Guardian. August 27, 2020. https://www.theguardian.com/books/2020/aug/27/entangled-life-by-merlin-sheldrake-review-a-brilliant-door-opener-book
+4. Szalai J. Whether You're Making a Meal or Cleaning an Oil Spill, There's a Fungus for That. The New York Times. May 27, 2020.
+5. Karst J, et al. Review of common mycorrhizal network claims in forests. Nat Ecol Evol. 2023. https://pubmed.ncbi.nlm.nih.gov/36782032/
+6. The Mushroom Mob Reading List. /reading-list
+
+## Keep reading
+
+Heading into the woods? Read [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit), or browse the full [Mushroom Mob Reading List](/reading-list).

@@ -1,0 +1,213 @@
+# Visual editor for Mushroom Mob.
+local_backend: true
+
+backend:
+  name: github
+  repo: kellettg/mushroom-mob
+  branch: main
+  # TODO: base_url for the auth worker (filled in later).
+  # base_url: https://mushroommob-cms-auth.YOUR_SUBDOMAIN.workers.dev
+  auth_endpoint: auth
+
+site_url: https://mushroommob.org
+display_url: https://mushroommob.org
+logo_url: /images/logo.jpg
+media_folder: public/images/uploads
+public_folder: /images/uploads
+
+slug:
+  encoding: ascii
+  clean_accents: true
+
+collections:
+  - name: articles
+    label: Journal articles
+    label_singular: Article
+    folder: src/content/articles
+    create: true
+    slug: "{{slug}}"
+    extension: md
+    format: frontmatter
+    summary: "{{title}} · {{category}}"
+    sortable_fields: [order, date, title]
+    view_filters:
+      - label: Kitchen
+        field: category
+        pattern: Kitchen
+    fields:
+      - label: Title
+        name: title
+        widget: string
+      - label: Description
+        name: description
+        widget: text
+        hint: Shown on the journal card, in search results, and in the RSS feed.
+      - label: Date
+        name: date
+        widget: datetime
+        date_format: YYYY-MM-DD
+        time_format: false
+      - label: Order
+        name: order
+        widget: number
+        value_type: int
+        hint: Lower numbers appear first in the journal.
+        default: 1
+      - label: Category
+        name: category
+        widget: select
+        options:
+          - Medicinal Mushrooms
+          - Kitchen
+          - Mind & Consciousness
+          - Grow & Forage
+          - Books
+      - label: Hero image
+        name: hero
+        widget: image
+      - label: Hero description
+        name: heroAlt
+        widget: string
+        hint: Describe the photo for someone who cannot see it.
+      - label: Vertical image for Pinterest
+        name: pinImage
+        widget: image
+        required: false
+        hint: Optional. Use a vertical 2:3 photo when you have one. Otherwise the hero is used in the RSS feed.
+      - label: Body
+        name: body
+        widget: markdown
+
+  - name: reading
+    label: Reading list
+    label_singular: Book
+    folder: src/content/reading
+    create: true
+    slug: "{{slug}}"
+    extension: md
+    format: frontmatter
+    summary: "{{order}}. {{title}}"
+    sortable_fields: [order, title]
+    fields:
+      - label: Title
+        name: title
+        widget: string
+      - label: Short description
+        name: description
+        widget: text
+      - label: Section
+        name: section
+        widget: select
+        options:
+          - Learn the craft
+          - Field guides for the pack
+          - The big picture
+          - The Stamets shelf
+          - Medicine
+      - label: Section introduction
+        name: sectionIntro
+        widget: text
+        required: false
+        hint: Only fill this in on the first book of a section.
+      - label: Author and edition
+        name: authorLine
+        widget: string
+      - label: Our take
+        name: ourTake
+        widget: text
+      - label: Amazon link
+        name: amazon
+        widget: string
+        hint: Keep tag=mushroommob-20 on the link.
+      - label: Cover
+        name: cover
+        widget: image
+      - label: Cover description
+        name: coverAlt
+        widget: string
+      - label: Order
+        name: order
+        widget: number
+        value_type: int
+      - label: Review
+        name: body
+        widget: markdown
+
+  - name: pages
+    label: Pages
+    files:
+      - label: Home
+        name: home
+        file: src/content/pages/home.md
+        fields:
+          - { label: Title, name: title, widget: string }
+          - { label: Description, name: description, widget: text }
+          - { label: Eyebrow, name: eyebrow, widget: string }
+          - { label: Opening, name: lede, widget: text }
+          - { label: Forest photo, name: forestImage, widget: image }
+          - { label: Forest photo description, name: forestAlt, widget: string }
+          - { label: Video embed URL, name: videoEmbed, widget: string }
+          - { label: Video title, name: videoTitle, widget: string }
+          - { label: Video thanks, name: videoThanks, widget: text }
+          - { label: YouTube channel URL, name: videoChannelUrl, widget: string }
+          - { label: YouTube link text, name: videoChannelLabel, widget: string }
+          - { label: Code eyebrow, name: codeEyebrow, widget: string }
+          - { label: Code title, name: codeTitle, widget: string }
+          - { label: Code text, name: codeBody, widget: text }
+          - label: Evidence ratings
+            name: ratings
+            widget: list
+            fields:
+              - { label: Name, name: title, widget: string }
+              - { label: Text, name: text, widget: text }
+          - { label: Closing paragraph, name: codeClose, widget: text }
+          - { label: Sign-off, name: codeSignoff, widget: string }
+          - { label: Journal eyebrow, name: journalEyebrow, widget: string }
+          - { label: Journal title, name: journalTitle, widget: string }
+          - { label: Journal introduction, name: journalLede, widget: text }
+          - { label: Journal photo, name: journalImage, widget: image }
+          - { label: Journal photo description, name: journalImageAlt, widget: string }
+          - { label: Offerings eyebrow, name: offeringsEyebrow, widget: string }
+          - { label: Offerings title, name: offeringsTitle, widget: string }
+          - { label: Offerings introduction, name: offeringsLede, widget: text }
+          - label: Offerings picks
+            name: offeringsPicks
+            widget: list
+            fields:
+              - { label: Name, name: title, widget: string }
+              - { label: Text, name: text, widget: text }
+          - { label: Offerings button, name: offeringsLinkLabel, widget: string }
+          - { label: Offerings note, name: offeringsNote, widget: string }
+          - { label: Offerings photo, name: offeringsImage, widget: image }
+          - { label: Offerings photo description, name: offeringsImageAlt, widget: string }
+          - { label: Newsletter photo, name: newsletterImage, widget: image }
+          - { label: Newsletter photo description, name: newsletterImageAlt, widget: string }
+          - { label: Photo credits, name: photoCredits, widget: text }
+      - label: About
+        name: about
+        file: src/content/pages/about.md
+        fields:
+          - { label: Title, name: title, widget: string }
+          - { label: Description, name: description, widget: text }
+          - { label: Social image, name: hero, widget: image }
+          - { label: Social image description, name: heroAlt, widget: string }
+          - { label: Body, name: body, widget: markdown }
+      - label: Offerings
+        name: offerings
+        file: src/content/pages/offerings.md
+        fields:
+          - { label: Title, name: title, widget: string }
+          - { label: Description, name: description, widget: text }
+          - { label: Social image, name: hero, widget: image }
+          - { label: Social image description, name: heroAlt, widget: string }
+          - { label: Body, name: body, widget: markdown }
+      - label: Reading list page
+        name: reading-list
+        file: src/content/pages/reading-list.md
+        fields:
+          - { label: Title, name: title, widget: string }
+          - { label: Description, name: description, widget: text }
+          - { label: Social image, name: hero, widget: image }
+          - { label: Social image description, name: heroAlt, widget: string }
+          - { label: Closing note, name: closing, widget: text, required: false }
+          - { label: Introduction, name: body, widget: markdown }

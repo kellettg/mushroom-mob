@@ -1,0 +1,15 @@
+---
+import { disclosures } from "../site";
+
+interface Props {
+  amazon?: boolean;
+}
+
+const { amazon = false } = Astro.props;
+---
+
+<aside class="notice">
+  {amazon && <p><strong>Amazon Associates disclosure:</strong> {disclosures.amazon}</p>}
+  <p>{disclosures.affiliate}</p>
+  <p>{disclosures.medical}</p>
+</aside>
