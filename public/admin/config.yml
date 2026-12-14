@@ -1,13 +1,12 @@
 # Visual editor for Mushroom Mob.
-# Before this works on the live site, set repo and base_url.
-# Steps are in the README under "Turn on the editor".
 local_backend: true
 
 backend:
   name: github
-  repo: YOUR_GITHUB_USER/mushroom-mob
+  repo: kellettg/mushroom-mob
   branch: main
-  base_url: https://mushroommob-cms-auth.YOUR_SUBDOMAIN.workers.dev
+  # TODO: base_url for the auth worker (filled in later).
+  # base_url: https://mushroommob-cms-auth.YOUR_SUBDOMAIN.workers.dev
   auth_endpoint: auth
 
 site_url: https://mushroommob.org
