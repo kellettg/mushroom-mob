@@ -1,11 +1,5 @@
 ---
-import { nav } from "../site";
-
-const path = Astro.url.pathname.replace(/\/$/, "") || "/";
-function current(href: string) {
-  if (href === "/journal") return path === "/journal" || path.startsWith("/journal/");
-  return path === href;
-}
+import NavLinks from "./NavLinks.astro";
 ---
 
 <a class="skip" href="#main">Skip to content</a>
@@ -15,13 +9,7 @@ function current(href: string) {
       <img src="/images/logo.jpg" width="512" height="512" alt="Mushroom Mob" />
     </a>
     <nav class="nav" aria-label="Primary">
-      {
-        nav.map((item) => (
-          <a href={item.href} aria-current={current(item.href) ? "page" : undefined}>
-            {item.label}
-          </a>
-        ))
-      }
+      <NavLinks />
     </nav>
   </div>
 </header>

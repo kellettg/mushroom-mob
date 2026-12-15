@@ -2,6 +2,7 @@
 import { getCollection, render } from "astro:content";
 import Base from "../../layouts/Base.astro";
 import Disclosure from "../../components/Disclosure.astro";
+import Signup from "../../components/Signup.astro";
 import { linkFlags } from "../../lib/content";
 import { imageSize } from "../../lib/image-size";
 
@@ -25,6 +26,7 @@ const size = imageSize(article.data.hero);
   image={article.data.hero}
   imageAlt={article.data.heroAlt}
   type="article"
+  signup={false}
 >
   <article class="section">
     <div class="wrap prose">
@@ -39,6 +41,7 @@ const size = imageSize(article.data.hero);
         />
       </figure>
       <Content />
+      <Signup variant="article" />
       {flags.affiliate && <Disclosure amazon={flags.amazon} />}
     </div>
   </article>

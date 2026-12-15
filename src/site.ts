@@ -1,7 +1,6 @@
 /**
  * Site-wide settings the owner can change in one place.
- * The newsletter form posts here. No email provider is wired up beyond
- * the Kit page the current site already links to. See README.
+ * The newsletter form action lives in src/config/newsletter.ts.
  */
 export const site = {
   name: "Mushroom Mob",
@@ -9,16 +8,6 @@ export const site = {
   email: "phatslyce@gmail.com",
   tagline: "A journal for the mushroom-curious",
 } as const;
-
-export const newsletter = {
-  action: "https://mushroom-mob.kit.com/8a7e041e90",
-  method: "get" as "get" | "post",
-  emailField: "email_address",
-  eyebrow: "The Mushroom Mob newsletter",
-  heading: "Get a seat at the table: the weekly sit-down",
-  text: "One short note a week: a mushroom to get to know, a study worth reading, and a recipe to try.",
-  button: "Subscribe",
-};
 
 export const disclosures = {
   footer:
@@ -29,6 +18,7 @@ export const disclosures = {
   amazon: "As an Amazon Associate we earn from qualifying purchases.",
 };
 
+/** Header and footer both render this list, in this order. */
 export const nav = [
   { href: "/journal", label: "Journal" },
   { href: "/offerings", label: "Offerings" },

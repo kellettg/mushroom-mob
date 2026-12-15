@@ -1,35 +1,105 @@
 ---
-import { newsletter } from "../site";
+import { newsletter, newsletterId, newsletterIsOpen } from "../config/newsletter";
 
 interface Props {
   image?: string;
   imageAlt?: string;
+  variant?: "default" | "article";
 }
 
-const { image, imageAlt } = Astro.props;
+const { image, imageAlt, variant = "default" } = Astro.props;
+const open = newsletterIsOpen();
+const heading = variant === "article" ? newsletter.article.heading : newsletter.heading;
+const text = variant === "article" ? newsletter.article.text : newsletter.text;
+const headingId = "signup-heading";
+const emailId = "newsletter-email";
+const soonId = "signup-soon";
 ---
 
-<section class="signup" aria-labelledby="signup-heading">
+<section class="signup" id={newsletterId} aria-labelledby={headingId}>
   {
     image && (
       <img src={image} alt={imageAlt ?? ""} width="1200" height="800" />
     )
   }
   <p class="eyebrow">{newsletter.eyebrow}</p>
-  <h2 id="signup-heading">{newsletter.heading}</h2>
-  <p>{newsletter.text}</p>
-  <form action={newsletter.action} method={newsletter.method}>
+  <h2 id={headingId}>{heading}</h2>
+  <p>{text}</p>
+  <form
+    class="signup-form"
+    method={open ? newsletter.method : undefined}
+    action={open ? newsletter.action : undefined}
+  >
     <div>
-      <label for="newsletter-email">Email address</label>
+      <label for={emailId}>Email address</label>
       <input
-        id="newsletter-email"
+        id={emailId}
         name={newsletter.emailField}
         type="email"
         autocomplete="email"
-        required
+        autocapitalize="none"
+        spellcheck="false"
         inputmode="email"
+        required
+        disabled={!open}
+        aria-describedby={open ? undefined : soonId}
       />
     </div>
-    <button type="submit">{newsletter.button}</button>
+    <button type="submit" disabled={!open}>{newsletter.button}</button>
   </form>
+  {!open && <p id={soonId} class="signup-soon">{newsletter.pendingNote}</p>}
+  <p class="signup-fine">{newsletter.privacy}</p>
 </section>
+
+<style>
+  .signup {
+    scroll-margin-top: 5.5rem;
+  }
+
+  .signup h2 {
+    margin-top: 0;
+  }
+
+  .signup .signup-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    align-items: end;
+    margin-top: 0.8rem;
+  }
+
+  .signup p.signup-fine,
+  .signup p.signup-soon {
+    margin: 0.7rem 0 0;
+    font-size: 0.85rem;
+    line-height: 1.45;
+    color: #d9d2bd;
+  }
+
+  .signup p.signup-soon {
+    color: #f5efdf;
+    font-weight: 600;
+  }
+
+  .signup input:disabled {
+    opacity: 1;
+    color: #1c0a1c;
+    background: #fff8f4;
+    border-color: #c4b8a4;
+    -webkit-text-fill-color: #1c0a1c;
+    cursor: not-allowed;
+  }
+
+  .signup button:disabled {
+    opacity: 1;
+    background: #ff7a1a;
+    color: #1c0a1c;
+    cursor: not-allowed;
+  }
+
+  @media (max-width: 640px) {
+    .signup .signup-form {
+      display: grid;
+    }
+  }
+</style>
