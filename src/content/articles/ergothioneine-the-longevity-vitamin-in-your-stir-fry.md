@@ -60,6 +60,8 @@ A 2026 study from the University of the Fraser Valley measured dried porcini at 
 
 ## Kitchen how-to: oyster and shiitake stir-fry
 
+For a simpler oyster skillet, see [Seared oyster mushrooms with garlic and onion](/journal/seared-oyster-mushrooms-with-garlic-and-onion).
+
 Serves 2 as a main with rice, 4 as a side. About 20 minutes.
 
 **Ingredients**
@@ -99,7 +101,7 @@ If you'd like a mushroom extract alongside your stir-fry, the shops we trust are
 
 Keep reading: [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain) and [The iodine test you can do at home](/journal/fruiting-body-or-mycelium-on-grain).
 
-On the bookshelf: [The Complete Mushroom Hunter by Gary Lincoff](https://www.amazon.com/dp/1631593013?tag=mushroommob-20). As an Amazon Associate we earn from qualifying purchases.
+Field guides, including The Complete Mushroom Hunter, are gathered in [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage) and on the [reading list](/reading-list).
 
 ---
 
@@ -114,9 +116,3 @@ On the bookshelf: [The Complete Mushroom Hunter by Gary Lincoff](https://www.ama
 7. Ames BN. Prolonging healthy aging: longevity vitamins and proteins. Proc Natl Acad Sci U S A. 2018;115(43):10836-10844. [https://pubmed.ncbi.nlm.nih.gov/30322941/](https://pubmed.ncbi.nlm.nih.gov/30322941/)
 8. Kalaras MD, et al. Mushrooms: a rich source of the antioxidants ergothioneine and glutathione. Food Chem. 2017;233:429-433. [https://pubmed.ncbi.nlm.nih.gov/28530594/](https://pubmed.ncbi.nlm.nih.gov/28530594/)
 9. Guthrie C, et al. Interspecies distribution and processing stability of ergothioneine and histidine in commercially available mushrooms. MicroPubl Biol. 2026. [https://pubmed.ncbi.nlm.nih.gov/42564551/](https://pubmed.ncbi.nlm.nih.gov/42564551/)
-
----
-
-[Journal](/journal) · [Mushrooms](/journal) · [Offerings](/offerings) · [About](/about) · [Contact](mailto:phatslyce@gmail.com)
-
-*Contact: [phatslyce@gmail.com](mailto:phatslyce@gmail.com)*

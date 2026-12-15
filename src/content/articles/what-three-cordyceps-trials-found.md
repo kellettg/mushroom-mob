@@ -77,7 +77,7 @@ The product page lists a Cordyceps militaris fruiting-body extract standardized 
 
 Talk to your clinician first if you are pregnant or nursing, take blood thinners, diabetes medication or immune-suppressing drugs, have an autoimmune condition, or have surgery coming up. If you compete under anti-doping rules, choose a product with third-party sport certification, since blends can carry extra ingredients.
 
-If you want to try a cordyceps extract, the shops we trust are on [The Family Offerings](/offerings) page: [Real Mushrooms](https://www.realmushrooms.com/GREGORY61469) and [FreshCap](https://freshcap.com/). We earn a commission on the Real Mushrooms link at no cost to you.
+More of the shops we look at are on [The Family Offerings](/offerings) page.
 
 Keep reading: [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain) and [The iodine test you can do at home](/journal/fruiting-body-or-mycelium-on-grain).
 
@@ -93,9 +93,3 @@ On the bookshelf: [Mycelium Running by Paul Stamets](https://www.amazon.com/dp/1
 4. Nakamura A, et al. Effect of the administration of Cordyceps militaris mycelium extract on blood markers for anemia in long-distance runners. Nutrients. 2024;16(12):1835. [https://pubmed.ncbi.nlm.nih.gov/38931190/](https://pubmed.ncbi.nlm.nih.gov/38931190/)
 5. Farzan H, Koushkie Jahromi M. Acute Cordyceps militaris supplementation and elevated resting oxygen uptake with faster reaction times: a randomized crossover trial. PLoS One. 2026;21(7):e0351725. [https://pubmed.ncbi.nlm.nih.gov/42455764/](https://pubmed.ncbi.nlm.nih.gov/42455764/)
 6. Parcell AC, et al. Cordyceps sinensis (CordyMax Cs-4) supplementation does not improve endurance exercise performance. Int J Sport Nutr Exerc Metab. 2004;14(2):236-42. [https://pubmed.ncbi.nlm.nih.gov/15118196/](https://pubmed.ncbi.nlm.nih.gov/15118196/)
-
----
-
-[Journal](/journal) · [Mushrooms](/journal) · [Offerings](/offerings) · [About](/about) · [Contact](mailto:phatslyce@gmail.com)
-
-*Contact: [phatslyce@gmail.com](mailto:phatslyce@gmail.com)*

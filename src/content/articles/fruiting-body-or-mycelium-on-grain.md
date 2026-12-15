@@ -82,15 +82,9 @@ If you'd rather skip the saucer, the two fruiting body shops we send people to p
 
 Keep reading: [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain) and [What three cordyceps trials found](/journal/what-three-cordyceps-trials-found).
 
-On the bookshelf: [The Fungal Pharmacy by Robert Rogers](https://www.amazon.com/dp/1556439539?tag=mushroommob-20). As an Amazon Associate we earn from qualifying purchases.
+Medicinal field guides, including The Fungal Pharmacy, are on the [reading list](/reading-list).
 
 ## Sources
 
 1. Atuahene D, Silver RJ. A double-blinded polysaccharide analysis of products purchased online and labelled as containing mushrooms: ten products for pets and one for human use. Animals (Basel). 2026;16(22):3634. [https://pubmed.ncbi.nlm.nih.gov/43087599/](https://pubmed.ncbi.nlm.nih.gov/43087599/)
 2. McCleary BV, Draga A. Measurement of β-glucan in mushrooms and mycelial products. J AOAC Int. 2016;99(2):364-73. [https://pubmed.ncbi.nlm.nih.gov/26957216/](https://pubmed.ncbi.nlm.nih.gov/26957216/)
-
----
-
-[Journal](/journal) · [Mushrooms](/journal) · [Offerings](/offerings) · [About](/about) · [Contact](mailto:phatslyce@gmail.com)
-
-*Contact: [phatslyce@gmail.com](mailto:phatslyce@gmail.com)*

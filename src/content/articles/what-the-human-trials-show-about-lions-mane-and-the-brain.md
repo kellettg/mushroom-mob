@@ -75,7 +75,7 @@ The product page lists a fruiting-body extract standardized to at least 31% beta
 
 Talk to your clinician first if you're pregnant or nursing, have a mushroom allergy, take blood thinners or diabetes medication, or have a diagnosed cognitive condition. A supplement doesn't replace a memory assessment. If you or someone you love is noticing changes, start with that appointment.
 
-If you want to try it, the two fruiting body shops we send people to are on [The Family Offerings](/offerings) page: [Real Mushrooms](https://www.realmushrooms.com/GREGORY61469) and [FreshCap](https://freshcap.com/). We earn a commission on the Real Mushrooms link at no cost to you.
+More of the shops we look at are on [The Family Offerings](/offerings) page.
 
 Keep reading: [What three cordyceps trials found](/journal/what-three-cordyceps-trials-found) and [The iodine test you can do at home](/journal/fruiting-body-or-mycelium-on-grain).
 
@@ -89,9 +89,3 @@ On the bookshelf: [The Fungal Pharmacy by Robert Rogers](https://www.amazon.com/
 4. Vigna L, et al. Hericium erinaceus improves mood and sleep disorders in patients affected by overweight or obesity: could circulating pro-BDNF and BDNF be potential biomarkers? Evid Based Complement Alternat Med. 2019;2019:7861297. [https://pubmed.ncbi.nlm.nih.gov/31118969/](https://pubmed.ncbi.nlm.nih.gov/31118969/)
 5. Docherty S, et al. The acute and chronic effects of lion's mane mushroom supplementation on cognitive function, stress and mood in young adults. Nutrients. 2023;15(22):4842. [https://pubmed.ncbi.nlm.nih.gov/38004235/](https://pubmed.ncbi.nlm.nih.gov/38004235/)
 6. La Monica MB, et al. Acute effects of naturally occurring guayusa tea and Nordic lion's mane extracts on cognitive performance. Nutrients. 2023;15(24):5018. [https://pubmed.ncbi.nlm.nih.gov/38140277/](https://pubmed.ncbi.nlm.nih.gov/38140277/)
-
----
-
-[Journal](/journal) · [Mushrooms](/journal) · [Offerings](/offerings) · [About](/about) · [Contact](mailto:phatslyce@gmail.com)
-
-*Contact: [phatslyce@gmail.com](mailto:phatslyce@gmail.com)*
