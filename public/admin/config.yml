@@ -5,8 +5,7 @@ backend:
   name: github
   repo: kellettg/mushroom-mob
   branch: main
-  # TODO: base_url for the auth worker (filled in later).
-  # base_url: https://mushroommob-cms-auth.YOUR_SUBDOMAIN.workers.dev
+  base_url: https://sveltia-cms-auth.phatslyce.workers.dev
   auth_endpoint: auth
 
 site_url: https://mushroommob.org
