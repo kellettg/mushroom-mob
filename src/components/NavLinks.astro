@@ -1,0 +1,18 @@
+---
+import { nav } from "../site";
+
+const path = Astro.url.pathname.replace(/\/$/, "") || "/";
+
+function current(href: string) {
+  if (href === "/journal") return path === "/journal" || path.startsWith("/journal/");
+  return path === href;
+}
+---
+
+{
+  nav.map((item) => (
+    <a href={item.href} aria-current={current(item.href) ? "page" : undefined}>
+      {item.label}
+    </a>
+  ))
+}

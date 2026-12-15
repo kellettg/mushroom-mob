@@ -18,6 +18,7 @@ interface Props {
   type?: "website" | "article";
   signup?: boolean;
   photoCredits?: string;
+  noindex?: boolean;
 }
 
 const {
@@ -28,6 +29,7 @@ const {
   type = "website",
   signup = true,
   photoCredits,
+  noindex = false,
 } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -42,6 +44,7 @@ const pageTitle = title === site.name ? title : `${title} · ${site.name}`;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={canonical} />
     <link rel="icon" href="/images/logo.jpg" type="image/jpeg" />
     <link rel="alternate" type="application/rss+xml" title="Mushroom Mob" href="/rss.xml" />

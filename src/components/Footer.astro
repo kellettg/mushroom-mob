@@ -1,5 +1,7 @@
 ---
-import { disclosures, nav, site } from "../site";
+import { disclosures, site } from "../site";
+import { newsletterLink } from "../config/newsletter";
+import NavLinks from "./NavLinks.astro";
 
 interface Props {
   photoCredits?: string;
@@ -11,10 +13,10 @@ const { photoCredits } = Astro.props;
 <footer class="site-footer">
   <div class="wrap">
     <nav class="footer-nav" aria-label="Footer">
-      {nav.map((item) => <a href={item.href}>{item.label}</a>)}
-      <a href="/journal">Mushrooms</a>
-      <a href={`mailto:${site.email}`}>Contact</a>
-      <a href="/rss.xml">RSS</a>
+      <NavLinks />
+    </nav>
+    <nav class="footer-subnav" aria-label="Newsletter">
+      <a href={newsletterLink.href}>{newsletterLink.label}</a>
     </nav>
     <p class="fine">
       Contact: <a href={`mailto:${site.email}`}>{site.email}</a>
@@ -23,3 +25,32 @@ const { photoCredits } = Astro.props;
     {photoCredits && <p class="credits">{photoCredits}</p>}
   </div>
 </footer>
+
+<style>
+  .footer-nav {
+    margin-bottom: 0.35rem;
+  }
+
+  .footer-nav :global(a[aria-current="page"]) {
+    color: var(--pink);
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
+
+  .footer-subnav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 0.85rem;
+    margin: 0 0 0.9rem;
+    font-size: 0.9rem;
+  }
+
+  .footer-subnav a {
+    color: var(--muted);
+    text-decoration: none;
+  }
+
+  .footer-subnav a:hover {
+    color: var(--orange);
+  }
+</style>
