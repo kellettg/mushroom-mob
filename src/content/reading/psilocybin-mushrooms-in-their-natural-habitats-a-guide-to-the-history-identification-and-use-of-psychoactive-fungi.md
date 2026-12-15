@@ -10,4 +10,4 @@ coverAlt: 'Psilocybin Mushrooms in Their Natural Habitats: A Guide to the Histor
 order: 9
 ---
 
-Published in 2025, this is Stamets's new full-color guide, with 300 photographs of more than 60 psilocybin mushrooms and their look-alikes from North America, Europe and Australasia. It covers history, habitats, how to tell a psychoactive species from a toxic one, and a short section on growing and dosing. Psilocybin mushrooms are a controlled substance under U.S. federal law, and they are illegal in many other countries, except where a state or country has made a limited legal exception.
+Published in 2025, this is Stamets's new full-color guide, with 300 photographs of more than 60 mind-expanding mushrooms and their look-alikes from North America, Europe and Australasia. It covers history, habitats, how to tell a mind-expanding species from a toxic one, and a short section on growing and how much people take. Mind-expanding mushrooms are a controlled substance under U.S. federal law, and they are illegal in many other countries, except where a state or country has made a limited legal exception.

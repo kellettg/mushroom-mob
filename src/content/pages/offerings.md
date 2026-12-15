@@ -1,13 +1,13 @@
 ---
 title: 'Offers you can''t refuse: the family''s picks'
-description: Three places the family actually sends people. Two extract shops that put fruiting-body content and beta-glucan numbers on the label. One membership community for psilocybin education and guidance, in places where that work is legal.
+description: Three places the family actually sends people. Two extract shops that put fruiting-body content and beta-glucan numbers on the label. One membership community for education and guidance about mind-expanding mushrooms, in places where that work is legal.
 hero: /images/offerings/mushrooms.jpg
 heroAlt: Mushrooms
 ---
 
 # Offers you can't refuse: the family's picks
 
-Three places the family actually sends people. Two extract shops that put fruiting-body content and beta-glucan numbers on the label. One membership community for psilocybin education and guidance, in places where that work is legal.
+Three places the family actually sends people. Two extract shops that put fruiting-body content and beta-glucan numbers on the label. One membership community for education and guidance about mind-expanding mushrooms, in places where that work is legal.
 
 *We earn a commission on some links, at no cost to you.*
 
@@ -63,8 +63,8 @@ Organic fruiting-body extracts, CCOF organic, with third-party beta-glucan testi
 
 ![SoulCybin logo](/images/offerings/soulcybin-logo.png)
 
-A different kind of invitation. SoulCybin is a membership community for people exploring psilocybin education, guidance, and integration. It is not a functional-mushroom supplement shop.
+A different kind of invitation. SoulCybin is a membership community for people exploring education, guidance, and integration around mind-expanding mushrooms. It is not a functional-mushroom supplement shop.
 
-**Legal framing:** Psilocybin remains illegal in many places. Check the law where you live before you go any further. You must be 21 or older. Nothing here is medical advice. Talk to your clinician.
+**Legal framing:** The compound in mind-expanding mushrooms remains illegal in many places. Check the law where you live before you go any further. You must be 21 or older. Nothing here is medical advice. Talk to your clinician.
 
 [Visit SoulCybin](https://soulcybin.org/mage)
