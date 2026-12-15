@@ -47,6 +47,7 @@ for (const slug of [
   "/journal/can-psilocybin-reopen-a-learning-window",
   "/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show",
   "/offerings",
+  "/merch",
   "/reading-list",
   "/about",
 ]) {
@@ -103,6 +104,7 @@ if (headerLabels.join("|") !== footerLabels.join("|")) {
 if (footerLabels.includes("Free cheat sheet")) {
   fail("Cheat sheet link is in the main footer nav instead of the secondary row");
 }
+if (!headerLabels.includes("Merch")) fail("Header nav is missing Merch");
 if (signupOpen) {
   if (!home.includes(`action="${action}"`)) fail("Homepage form is missing the Kit action");
   if (!home.includes('method="post"')) fail("Homepage form should POST");
@@ -111,6 +113,31 @@ if (signupOpen) {
   if (!home.includes("Signup opens soon")) fail("Placeholder form should say Signup opens soon");
   if (action && home.includes(action)) fail("Placeholder Kit action was rendered");
   if (!home.includes("disabled")) fail("Placeholder form should be disabled");
+}
+
+const merch = pages.find((path) => path.endsWith("/merch/index.html") || path.endsWith("/merch.html"));
+if (!merch) fail("Merch page was not built");
+else {
+  const html = readFileSync(merch, "utf8");
+  const shopSource = readFileSync("src/config/shop.ts", "utf8");
+  const shopUrl = shopSource.match(/export const shopUrl = "([^"]*)"/)?.[1];
+  if (shopUrl === undefined) fail("shopUrl constant is missing from src/config/shop.ts");
+  const shopOpen = /^https:\/\/\S+$/.test(shopUrl ?? "");
+  if (!html.includes("Mushroom Mobster")) fail("Merch page missing the product wording");
+  if (!html.includes("How it's made")) fail("Merch page missing the making note");
+  if (!html.includes("Stanley/Stella")) fail("Merch page missing the blank brands");
+  if (html.includes("—")) fail("Merch page contains an em dash");
+  if (shopOpen) {
+    if (!html.includes("Visit the shop")) fail("Open shop should say Visit the shop");
+    if (!html.includes(`href="${shopUrl}"`)) fail("Merch page is missing the shop link");
+    if (html.includes("Shop opens soon")) fail("Live shop still says Shop opens soon");
+  } else {
+    if (!/disabled[^>]*>\s*Shop opens soon/.test(html)) {
+      fail("Empty shop URL should render a disabled Shop opens soon button");
+    }
+    if (html.includes("Visit the shop")) fail("Closed shop should not say Visit the shop");
+    if (shopUrl && html.includes(`href="${shopUrl}"`)) fail("Empty shop URL was rendered as a link");
+  }
 }
 
 const thanks = pages.find(

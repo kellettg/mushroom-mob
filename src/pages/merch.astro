@@ -1,0 +1,191 @@
+---
+import Base from "../layouts/Base.astro";
+import { shopIsOpen, shopUrl } from "../config/shop";
+import { imageSize } from "../lib/image-size";
+
+const open = shopIsOpen();
+const logo = imageSize("/images/logo.jpg");
+
+const products = [
+  {
+    name: "Dad hat",
+    text: "An embroidered dad hat, with the artwork on the front.",
+  },
+  {
+    name: "Tee",
+    text: "The same embroidery on a tee.",
+  },
+  {
+    name: "Hoodie",
+    text: "The same embroidery on a hoodie.",
+  },
+];
+---
+
+<Base
+  title="Merch"
+  description="Embroidered Mushroom Mobster dad hats, tees, and hoodies, made to order on organic or certified blanks where the shop offers them."
+  image="/images/logo.jpg"
+  imageAlt="Mushroom Mob logo"
+>
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">For the family</p>
+      <h1>Merch</h1>
+      <div class="lede">
+        <p>
+          The Mob has a few clothes to share. Dad hats, tees, and hoodies are embroidered with
+          Mushroom Mobster, the logo, and mushroommob.org in small print.
+        </p>
+        <p>
+          The cards show that artwork for now, and garment photos will follow once samples are here.
+        </p>
+      </div>
+
+      <div class="merch-grid">
+        {
+          products.map((product) => (
+            <article class="merch-card">
+              <div class="merch-plate">
+                <img
+                  src="/images/logo.jpg"
+                  alt="Mushroom Mob logo"
+                  width={logo?.width}
+                  height={logo?.height}
+                />
+                <p class="merch-word">Mushroom Mobster</p>
+                <p class="merch-url">mushroommob.org</p>
+              </div>
+              <div class="merch-copy">
+                <h3>{product.name}</h3>
+                <p>{product.text}</p>
+              </div>
+            </article>
+          ))
+        }
+      </div>
+
+      <div class="merch-made">
+        <h2>How it's made</h2>
+        <p>
+          Each piece is printed when you order it, in a shop near the buyer. Finished pieces ship
+          from that shop. Nothing of ours sits in a warehouse.
+        </p>
+        <p>
+          Where the printer has them, the blanks are organic or certified. That includes organic
+          Stanley/Stella and Econscious, from makers audited for fair labor. Some sizes and colors
+          come on a conventional blank.
+        </p>
+      </div>
+
+      <p class="merch-action">
+        {
+          open ? (
+            <a class="button" href={shopUrl} rel="noopener noreferrer">
+              Visit the shop
+            </a>
+          ) : (
+            <button class="button" type="button" disabled>
+              Shop opens soon
+            </button>
+          )
+        }
+      </p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .lede {
+    margin-bottom: 0.4rem;
+  }
+
+  .merch-grid {
+    display: grid;
+    gap: 1.25rem;
+    margin-top: 1.6rem;
+  }
+
+  .merch-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--raise);
+    border: 1px solid var(--line);
+    border-radius: 0.9rem;
+    overflow: hidden;
+    height: 100%;
+  }
+
+  .merch-plate {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: var(--plate);
+    padding: 1.35rem 1rem 1.15rem;
+  }
+
+  .merch-plate img {
+    width: 8.5rem;
+    height: 8.5rem;
+    object-fit: cover;
+    border-radius: 0.7rem;
+    background: white;
+  }
+
+  .merch-word {
+    margin: 0.85rem 0 0;
+    color: var(--ink);
+    font-family: var(--display);
+    font-size: 1.55rem;
+    line-height: 1.1;
+  }
+
+  .merch-url {
+    margin: 0.2rem 0 0;
+    color: #6a4a60;
+    font-size: 0.78rem;
+    letter-spacing: 0.06em;
+  }
+
+  .merch-copy {
+    padding: 0.95rem 1rem 1.15rem;
+  }
+
+  .merch-copy h3 {
+    margin: 0 0 0.35rem;
+  }
+
+  .merch-copy p {
+    margin: 0;
+    color: var(--muted);
+  }
+
+  .merch-made {
+    max-width: 40rem;
+    margin-top: 2.2rem;
+  }
+
+  .merch-made p {
+    margin: 0 0 0.8rem;
+  }
+
+  .merch-action {
+    margin: 1.4rem 0 0;
+  }
+
+  .merch-action button:disabled,
+  .merch-action button:disabled:hover {
+    opacity: 1;
+    background: var(--orange);
+    color: var(--ink);
+    cursor: not-allowed;
+    filter: none;
+  }
+
+  @media (min-width: 800px) {
+    .merch-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+</style>
