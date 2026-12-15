@@ -5,7 +5,7 @@
 export const site = {
   name: "Mushroom Mob",
   url: "https://mushroommob.org",
-  email: "phatslyce@gmail.com",
+  email: "contact@mushroommob.org",
   tagline: "A journal for the mushroom-curious",
 } as const;
 
