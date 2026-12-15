@@ -4,7 +4,6 @@ import { shopIsOpen, shopUrl } from "../config/shop";
 import { imageSize } from "../lib/image-size";
 
 const open = shopIsOpen();
-const logo = imageSize("/images/logo.jpg");
 
 const products = [
   {
@@ -12,25 +11,52 @@ const products = [
     price: "$30",
     text: "An embroidered dad hat, with the artwork on the front.",
     href: "https://mushroom-mob-shop.fourthwall.com/products/mushroom-mobster-dad-hat",
+    image: "/merch/garment-dad-hat-black.png",
+    alt: "Black Mushroom Mobster dad hat with the white logo",
   },
   {
     name: "Tee",
     price: "$28",
-    text: "The same embroidery on a tee.",
+    text: "A tee printed with the same artwork.",
     href: "https://mushroom-mob-shop.fourthwall.com/products/mushroom-mobster-tee",
+    image: "/merch/garment-tee-black.png",
+    alt: "Black Mushroom Mobster tee with the white logo",
   },
   {
     name: "Hoodie",
     price: "$55",
-    text: "The same embroidery on a hoodie.",
+    text: "A hoodie printed with the same artwork.",
     href: "https://mushroom-mob-shop.fourthwall.com/products/mushroom-mobster-hoodie",
+    image: "/merch/garment-hoodie-black.png",
+    alt: "Black Mushroom Mobster hoodie with the white logo",
   },
-];
+].map((product) => ({ ...product, size: imageSize(product.image) }));
+
+const colorGroups = [
+  { name: "Black", logo: "white" },
+  { name: "Grey", logo: "black" },
+  { name: "Brown", logo: "black" },
+].map((color) => ({
+  name: color.name,
+  items: [
+    { id: "dad-hat", name: "Dad hat", phrase: "dad hat" },
+    { id: "tee", name: "Tee", phrase: "tee" },
+    { id: "hoodie", name: "Hoodie", phrase: "hoodie" },
+  ].map((garment) => {
+    const image = `/merch/garment-${garment.id}-${color.name.toLowerCase()}.png`;
+    return {
+      name: garment.name,
+      image,
+      alt: `${color.name} Mushroom Mobster ${garment.phrase} with the ${color.logo} logo`,
+      size: imageSize(image),
+    };
+  }),
+}));
 ---
 
 <Base
   title="Merch"
-  description="Embroidered Mushroom Mobster dad hats, tees, and hoodies, made to order on organic or certified blanks where the shop offers them."
+  description="An embroidered Mushroom Mobster dad hat, plus printed tees and hoodies with the same artwork, made to order on organic or certified blanks where the shop offers them."
   image="/images/logo.jpg"
   imageAlt="Mushroom Mob logo"
 >
@@ -40,11 +66,9 @@ const products = [
       <h1>Merch</h1>
       <div class="lede">
         <p>
-          The Mob has a few clothes to share. Dad hats, tees, and hoodies are embroidered with
-          Mushroom Mobster, the logo, and mushroommob.org in small print.
-        </p>
-        <p>
-          The cards show that artwork for now, and garment photos will follow once samples are here.
+          The Mob has a few clothes to share. The dad hat is embroidered with Mushroom Mobster, the
+          logo, and mushroommob.org in small print. The tee and hoodie are printed with the same
+          artwork.
         </p>
       </div>
 
@@ -52,16 +76,25 @@ const products = [
         {
           products.map((product) => (
             <article class="merch-card">
-              <div class="merch-plate">
-                <img
-                  src="/images/logo.jpg"
-                  alt="Mushroom Mob logo"
-                  width={logo?.width}
-                  height={logo?.height}
-                />
-                <p class="merch-word">Mushroom Mobster</p>
-                <p class="merch-url">mushroommob.org</p>
-              </div>
+              {open ? (
+                <a class="merch-photo" href={product.href} rel="noopener noreferrer">
+                  <img
+                    src={product.image}
+                    alt={product.alt}
+                    width={product.size?.width}
+                    height={product.size?.height}
+                  />
+                </a>
+              ) : (
+                <div class="merch-photo">
+                  <img
+                    src={product.image}
+                    alt={product.alt}
+                    width={product.size?.width}
+                    height={product.size?.height}
+                  />
+                </div>
+              )}
               <div class="merch-copy">
                 <h3>
                   {open ? (
@@ -80,10 +113,39 @@ const products = [
         }
       </div>
 
+      <div class="merch-colors">
+        <h2>Colors</h2>
+        <p>
+          The shop sells black, navy, and dark grey right now. The light grey and brown pictures
+          are color previews.
+        </p>
+        {
+          colorGroups.map((group) => (
+            <div class="color-group">
+              <h3>{group.name}</h3>
+              <div class="color-row">
+                {group.items.map((item) => (
+                  <figure>
+                    <img
+                      src={item.image}
+                      alt={item.alt}
+                      width={item.size?.width}
+                      height={item.size?.height}
+                      loading="lazy"
+                    />
+                    <figcaption>{item.name}</figcaption>
+                  </figure>
+                ))}
+              </div>
+            </div>
+          ))
+        }
+      </div>
+
       <div class="merch-made">
         <h2>How it's made</h2>
         <p>
-          Each piece is printed when you order it, in a shop near the buyer. Finished pieces ship
+          Each piece is made when you order it, in a shop near the buyer. Finished pieces ship
           from that shop. Nothing of ours sits in a warehouse.
         </p>
         <p>
@@ -103,6 +165,13 @@ const products = [
             <button class="button" type="button" disabled>
               Shop opens soon
             </button>
+          )
+        }
+        {
+          open && (
+            <a class="merch-all" href={shopUrl} rel="noopener noreferrer">
+              See every product with our logo in the Fourthwall store
+            </a>
           )
         }
       </p>
@@ -131,36 +200,16 @@ const products = [
     height: 100%;
   }
 
-  .merch-plate {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    background: var(--plate);
-    padding: 1.35rem 1rem 1.15rem;
+  .merch-photo {
+    display: block;
+    line-height: 0;
+    text-decoration: none;
   }
 
-  .merch-plate img {
-    width: 8.5rem;
-    height: 8.5rem;
-    object-fit: cover;
-    border-radius: 0.7rem;
-    background: white;
-  }
-
-  .merch-word {
-    margin: 0.85rem 0 0;
-    color: var(--ink);
-    font-family: var(--display);
-    font-size: 1.55rem;
-    line-height: 1.1;
-  }
-
-  .merch-url {
-    margin: 0.2rem 0 0;
-    color: #6a4a60;
-    font-size: 0.78rem;
-    letter-spacing: 0.06em;
+  .merch-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
   }
 
   .merch-copy {
@@ -192,6 +241,46 @@ const products = [
     color: var(--muted);
   }
 
+  .merch-colors {
+    margin-top: 2.4rem;
+  }
+
+  .merch-colors > p {
+    max-width: 40rem;
+    margin: 0;
+  }
+
+  .color-group {
+    margin-top: 1.35rem;
+  }
+
+  .color-group h3 {
+    margin-bottom: 0.65rem;
+  }
+
+  .color-row {
+    display: grid;
+    gap: 1rem;
+    align-items: start;
+  }
+
+  .color-row figure {
+    margin: 0;
+  }
+
+  .color-row img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0.7rem;
+  }
+
+  .color-row figcaption {
+    margin-top: 0.35rem;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+
   .merch-made {
     max-width: 40rem;
     margin-top: 2.2rem;
@@ -205,6 +294,12 @@ const products = [
     margin: 1.4rem 0 0;
   }
 
+  .merch-all {
+    display: block;
+    width: fit-content;
+    margin-top: 0.85rem;
+  }
+
   .merch-action button:disabled,
   .merch-action button:disabled:hover {
     opacity: 1;
@@ -215,7 +310,8 @@ const products = [
   }
 
   @media (min-width: 800px) {
-    .merch-grid {
+    .merch-grid,
+    .color-row {
       grid-template-columns: repeat(3, 1fr);
     }
   }

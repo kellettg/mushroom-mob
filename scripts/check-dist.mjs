@@ -119,6 +119,7 @@ const merch = pages.find((path) => path.endsWith("/merch/index.html") || path.en
 if (!merch) fail("Merch page was not built");
 else {
   const html = readFileSync(merch, "utf8");
+  const text = html.replace(/\s+/g, " ");
   const shopSource = readFileSync("src/config/shop.ts", "utf8");
   const shopUrl = shopSource.match(/export const shopUrl = "([^"]*)"/)?.[1];
   if (shopUrl === undefined) fail("shopUrl constant is missing from src/config/shop.ts");
@@ -127,9 +128,37 @@ else {
   if (!html.includes("How it's made")) fail("Merch page missing the making note");
   if (!html.includes("Stanley/Stella")) fail("Merch page missing the blank brands");
   if (html.includes("—")) fail("Merch page contains an em dash");
+  if (html.includes("garment photos will follow")) fail("Merch page still promises future garment photos");
+  if (html.includes("tees, and hoodies are embroidered")) {
+    fail("Merch page still says tees and hoodies are embroidered");
+  }
+  if (html.includes("The same embroidery")) fail("Merch page still says the tee and hoodie are embroidered");
+  if (!text.includes("The tee and hoodie are printed with the same artwork.")) {
+    fail("Merch page missing the printed tee and hoodie wording");
+  }
+  if (!text.includes("The shop sells black, navy, and dark grey right now. The light grey and brown pictures are color previews.")) {
+    fail("Merch page missing the color preview note");
+  }
+  if (text.includes("Black is in the shop now. Grey and brown are color previews.")) {
+    fail("Merch page still says only black is in the shop");
+  }
+  for (const color of ["black", "grey", "brown"]) {
+    for (const garment of ["dad-hat", "tee", "hoodie"]) {
+      const src = `/merch/garment-${garment}-${color}.png`;
+      if (!html.includes(`src="${src}"`)) fail(`Merch page missing ${src}`);
+    }
+  }
+  if (/href="[^"]*garment-(dad-hat|tee|hoodie)-(grey|brown)\.png"/.test(html)) {
+    fail("Grey or brown garment photos should not be buy links");
+  }
+  const lazyGarments = html.match(/src="\/merch\/garment-[^"]+"[^>]*loading="lazy"/g) ?? [];
+  if (lazyGarments.length < 9) fail("Color photos should be lazy-loaded");
   if (shopOpen) {
     if (!html.includes("Visit the shop")) fail("Open shop should say Visit the shop");
     if (!html.includes(`href="${shopUrl}"`)) fail("Merch page is missing the shop link");
+    if (!text.includes("See every product with our logo in the Fourthwall store")) {
+      fail("Merch page missing the full store link");
+    }
     if (html.includes("Shop opens soon")) fail("Live shop still says Shop opens soon");
   } else {
     if (!/disabled[^>]*>\s*Shop opens soon/.test(html)) {
