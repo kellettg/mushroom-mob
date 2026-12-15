@@ -39,6 +39,16 @@ for (const oldPath of oldPaths) {
   if (!redirects.includes("301")) fail("Redirects are not 301s");
 }
 
+const shopSource = readFileSync("src/config/shop.ts", "utf8");
+const shopUrl = shopSource.match(/export const shopUrl = "([^"]*)"/)?.[1];
+if (shopUrl !== "https://shop.mushroommob.org") {
+  fail(`shopUrl should be https://shop.mushroommob.org, got ${shopUrl ?? "nothing"}`);
+}
+for (const source of ["/merch", "/merch/"]) {
+  const line = `${source} ${shopUrl} 301`;
+  if (!redirects.split("\n").includes(line)) fail(`Missing permanent redirect: ${line}`);
+}
+
 const sitemapFiles = readdirSync(dist).filter((name) => name.startsWith("sitemap"));
 if (sitemapFiles.length === 0) fail("No sitemap file");
 const sitemap = sitemapFiles.map((name) => readFileSync(join(dist, name), "utf8")).join("\n");
@@ -47,13 +57,13 @@ for (const slug of [
   "/journal/can-psilocybin-reopen-a-learning-window",
   "/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show",
   "/offerings",
-  "/merch",
   "/reading-list",
   "/about",
 ]) {
   if (!sitemap.includes(slug)) fail(`Sitemap missing ${slug}`);
 }
 if (sitemap.includes("/thanks")) fail("Sitemap includes /thanks");
+if (sitemap.includes("/merch")) fail("Sitemap includes /merch, which redirects to the shop");
 
 function walk(dir, found = []) {
   for (const name of readdirSync(dir)) {
@@ -105,6 +115,17 @@ if (footerLabels.includes("Free cheat sheet")) {
   fail("Cheat sheet link is in the main footer nav instead of the secondary row");
 }
 if (!headerLabels.includes("Merch")) fail("Header nav is missing Merch");
+const merchHref = (className) => {
+  const block = home.match(new RegExp(`<nav class="${className}"[\\s\\S]*?<\\/nav>`));
+  const anchor = block?.[0].match(/<a\b[^>]*href="([^"]*)"[^>]*>\s*Merch\s*<\/a>/);
+  return anchor?.[1];
+};
+if (merchHref("nav") !== shopUrl) {
+  fail(`Header Merch link points at ${merchHref("nav") ?? "nothing"}`);
+}
+if (merchHref("footer-nav") !== shopUrl) {
+  fail(`Footer Merch link points at ${merchHref("footer-nav") ?? "nothing"}`);
+}
 if (signupOpen) {
   if (!home.includes(`action="${action}"`)) fail("Homepage form is missing the Kit action");
   if (!home.includes('method="post"')) fail("Homepage form should POST");
@@ -115,108 +136,8 @@ if (signupOpen) {
   if (!home.includes("disabled")) fail("Placeholder form should be disabled");
 }
 
-const merch = pages.find((path) => path.endsWith("/merch/index.html") || path.endsWith("/merch.html"));
-if (!merch) fail("Merch page was not built");
-else {
-  const html = readFileSync(merch, "utf8");
-  const text = html.replace(/\s+/g, " ");
-  const shopSource = readFileSync("src/config/shop.ts", "utf8");
-  const shopUrl = shopSource.match(/export const shopUrl = "([^"]*)"/)?.[1];
-  if (shopUrl === undefined) fail("shopUrl constant is missing from src/config/shop.ts");
-  const shopOpen = /^https:\/\/\S+$/.test(shopUrl ?? "");
-  if (!html.includes("Mushroom Mobster")) fail("Merch page missing the product wording");
-  if (!html.includes("How it's made")) fail("Merch page missing the making note");
-  if (!html.includes("Stanley/Stella")) fail("Merch page missing the blank brands");
-  if (html.includes("—")) fail("Merch page contains an em dash");
-  if (html.includes("garment photos will follow")) fail("Merch page still promises future garment photos");
-  if (html.includes("tees, and hoodies are embroidered")) {
-    fail("Merch page still says tees and hoodies are embroidered");
-  }
-  if (html.includes("The same embroidery")) fail("Merch page still says the tee and hoodie are embroidered");
-  if (!text.includes("The tee and hoodie are printed with the same artwork.")) {
-    fail("Merch page missing the printed tee and hoodie wording");
-  }
-  if (!text.includes("Products and colors")) fail("Merch page missing the products and colors heading");
-  if (!text.includes("Every picture here is a mockup from our Fourthwall store. The trucker hat, beanie, and vintage dad hat are coming soon.")) {
-    fail("Merch page missing the Fourthwall mockup note");
-  }
-  if (text.includes("color previews")) fail("Merch page still has the drawn color preview note");
-  if (html.includes("/merch/garment-")) fail("Merch page still uses the drawn garment images");
-  if (/>Colors<\/h2>/.test(html)) fail("Merch page still has the old Colors heading");
-  for (const line of [
-    "An embroidered dad hat, with the artwork on the front.",
-    "A tee printed with the same artwork.",
-    "A hoodie printed with the same artwork.",
-    "An embroidered Richardson trucker hat with a mesh back.",
-    "An embroidered cuffed beanie.",
-    "An embroidered vintage wash dad hat.",
-    "$32",
-    "Heather Grey/White",
-    "Heather Grey / Black",
-    "Black / Charcoal",
-    "India Ink Grey",
-    "Charcoal Grey",
-  ]) {
-    if (!text.includes(line)) fail(`Merch page missing ${line}`);
-  }
-  const soonLabels = html.match(/Coming soon/g) ?? [];
-  if (soonLabels.length !== 3) fail(`Expected 3 Coming soon labels, found ${soonLabels.length}`);
-  const mockups = [
-    "fw-dad-hat-black.jpg",
-    "fw-dad-hat-pacific.jpg",
-    "fw-dad-hat-jungle.jpg",
-    "fw-tee-black.jpg",
-    "fw-tee-french-navy.jpg",
-    "fw-tee-anthracite.jpg",
-    "fw-hoodie-black.jpg",
-    "fw-hoodie-french-navy.jpg",
-    "fw-hoodie-india-ink-grey.jpg",
-    "fw-trucker-hat-black.jpg",
-    "fw-trucker-hat-black-charcoal.jpg",
-    "fw-trucker-hat-heather-grey-white.jpg",
-    "fw-trucker-hat-heather-grey-black.jpg",
-    "fw-beanie-dark-black.jpg",
-    "fw-beanie-dark-dark-grey.jpg",
-    "fw-beanie-dark-navy.jpg",
-    "fw-beanie-light-heather-grey.jpg",
-    "fw-beanie-light-white.jpg",
-    "fw-vintage-dad-hat-dark-black.jpg",
-    "fw-vintage-dad-hat-dark-navy.jpg",
-    "fw-vintage-dad-hat-dark-charcoal-grey.jpg",
-    "fw-vintage-dad-hat-light-pink.jpg",
-  ];
-  for (const file of mockups) {
-    const src = `/merch/fw/${file}`;
-    if (!html.includes(`src="${src}"`)) fail(`Merch page missing ${src}`);
-    if (!existsSync(join(dist, src))) fail(`Missing built file ${src}`);
-  }
-  if (existsSync(join(dist, "merch/garment-dad-hat-black.png"))) {
-    fail("Drawn garment image was still copied into the build");
-  }
-  const lazyMockups = html.match(/src="\/merch\/fw\/[^"]+"[^>]*loading="lazy"/g) ?? [];
-  if (lazyMockups.length !== mockups.length) {
-    fail(`Expected ${mockups.length} lazy mockups, found ${lazyMockups.length}`);
-  }
-  if (/<a\b[^>]*>\s*<img\b[^>]*src="\/merch\/fw\/fw-(?:trucker-hat|beanie-|vintage-dad-hat)/.test(html)) {
-    fail("Coming soon product photos should not be links");
-  }
-  if (/<a\b[^>]*>\s*(?:Trucker hat|Beanie|Vintage dad hat)\s*<\/a>/.test(html)) {
-    fail("Coming soon product names should not be links");
-  }
-  if (shopOpen) {
-    if (!html.includes("Visit the shop")) fail("Open shop should say Visit the shop");
-    if (!html.includes(`href="${shopUrl}"`)) fail("Merch page is missing the shop link");
-    if (!text.includes("See every product with our logo in the Fourthwall store")) {
-      fail("Merch page missing the full store link");
-    }
-    if (html.includes("Shop opens soon")) fail("Live shop still says Shop opens soon");
-  } else {
-    if (!/disabled[^>]*>\s*Shop opens soon/.test(html)) {
-      fail("Empty shop URL should render a disabled Shop opens soon button");
-    }
-    if (html.includes("Visit the shop")) fail("Closed shop should not say Visit the shop");
-    if (shopUrl && html.includes(`href="${shopUrl}"`)) fail("Empty shop URL was rendered as a link");
-  }
+if (pages.some((path) => path.endsWith("/merch/index.html") || path.endsWith("/merch.html"))) {
+  fail("Merch page was built; /merch and /merch/ should redirect to the shop");
 }
 
 const thanks = pages.find(
@@ -277,6 +198,12 @@ if (allHtml.includes("mushroommob0c-20")) fail("Retired Amazon tag mushroommob0c
 if (allHtml.includes("rfsn=")) fail("Retired FreshCap affiliate code rfsn is present");
 if (allHtml.includes("if-cdn.com")) fail("Gamma iframe proxy was copied into the site");
 if (allHtml.includes("shop.realmushrooms.com")) fail("Retired Real Mushrooms ref link is present");
+if (allHtml.includes("mushroom-mob-shop.fourthwall.com")) {
+  fail("Built site still links the old Fourthwall shop");
+}
+if (allHtml.includes('href="/merch"') || allHtml.includes('href="/merch/"')) {
+  fail("Built site still links /merch");
+}
 if (!allHtml.includes("soulcybin.org/mage")) fail("SoulCybin link missing");
 if (!readFileSync(join(dist, "admin/index.html"), "utf8").includes("sveltia-cms.js")) {
   fail("Admin page is missing");
