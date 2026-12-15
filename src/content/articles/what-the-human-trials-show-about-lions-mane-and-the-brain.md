@@ -67,15 +67,15 @@ The product page lists fruiting body only (no mycelium or grain), more than 30% 
 
 The product page lists a fruiting-body extract standardized to at least 31% beta-glucans, with third-party verification.
 
-[See it at FreshCap](https://freshcap.com/products/lions-mane-capsules?rfsn=7274382.d333bd)
+[See it at FreshCap](https://freshcap.com/products/lions-mane-capsules)
 
-*We earn a commission on these links at no cost to you. Product pages checked Dec 10, 2026. Read 'Who should skip it or ask first' below before you buy.*
+*We earn a commission on the Real Mushrooms link at no cost to you. Product pages checked Dec 10, 2026. Read 'Who should skip it or ask first' below before you buy.*
 
 ## Who should skip it or ask first
 
 Talk to your clinician first if you're pregnant or nursing, have a mushroom allergy, take blood thinners or diabetes medication, or have a diagnosed cognitive condition. A supplement doesn't replace a memory assessment. If you or someone you love is noticing changes, start with that appointment.
 
-If you want to try it, the two fruiting body shops we send people to are on [The Family Offerings](/offerings) page: [Real Mushrooms](https://www.realmushrooms.com/GREGORY61469) and [FreshCap](https://freshcap.com/?rfsn=7274382.d333bd). We earn a commission on those links at no cost to you.
+If you want to try it, the two fruiting body shops we send people to are on [The Family Offerings](/offerings) page: [Real Mushrooms](https://www.realmushrooms.com/GREGORY61469) and [FreshCap](https://freshcap.com/). We earn a commission on the Real Mushrooms link at no cost to you.
 
 Keep reading: [What three cordyceps trials found](/journal/what-three-cordyceps-trials-found) and [The iodine test you can do at home](/journal/fruiting-body-or-mycelium-on-grain).
 

@@ -57,7 +57,7 @@ Organic fruiting-body extracts, CCOF organic, with third-party beta-glucan testi
 
 **Who it's for:** For anyone who wants a straightforward extract shop and likes seeing the test results on the packaging.
 
-[Shop FreshCap](https://freshcap.com/?rfsn=7274382.d333bd)
+[Shop FreshCap](https://freshcap.com/)
 
 ### SoulCybin
 

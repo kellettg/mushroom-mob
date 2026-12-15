@@ -58,7 +58,7 @@ A dish result can't tell you what a dose does in a person, and nothing here is a
 
 When the next viral percentage shows up, four questions help: what cells, how many, who measured it, and what outcome moved. With those answers, a "WOAH" becomes "interesting, early, and clear about its limits."
 
-The mushroom products the Mob points to are on the [Family Offerings page](/offerings). We earn a commission on those links at no cost to you. This paper tested none of those products and says nothing about them.
+The mushroom products the Mob points to are on the [Family Offerings page](/offerings). We earn a commission on some of those links at no cost to you. This paper tested none of those products and says nothing about them.
 
 Keep reading: [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain) and [What the studies found about reishi, sleep and fatigue](/journal/reishi-sleep-fatigue-and-a-liver-caution).
 

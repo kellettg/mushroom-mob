@@ -95,7 +95,7 @@ Serves 2 as a main with rice, 4 as a side. About 20 minutes.
 
 Mushrooms as food are safe for most people. Skip them if you have a mushroom allergy, and never eat wild mushrooms unless an expert has confirmed what they are. If you're thinking about an ET supplement, talk to your clinician first, especially if you're pregnant, nursing or take several medications.
 
-If you'd like a mushroom extract alongside your stir-fry, the shops we trust are on [The Family Offerings](/offerings) page: [Real Mushrooms](https://www.realmushrooms.com/GREGORY61469) and [FreshCap](https://freshcap.com/?rfsn=7274382.d333bd). We earn a commission on those links at no cost to you. For ET, the grocery store is the place to start.
+If you'd like a mushroom extract alongside your stir-fry, the shops we trust are on [The Family Offerings](/offerings) page: [Real Mushrooms](https://www.realmushrooms.com/GREGORY61469) and [FreshCap](https://freshcap.com/). We earn a commission on the Real Mushrooms link at no cost to you. For ET, the grocery store is the place to start.
 
 Keep reading: [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain) and [The iodine test you can do at home](/journal/fruiting-body-or-mycelium-on-grain).
 

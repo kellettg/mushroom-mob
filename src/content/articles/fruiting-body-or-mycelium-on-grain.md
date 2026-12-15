@@ -78,7 +78,7 @@ It won't tell you which species is in the jar, how much beta-glucan it holds, or
 
 Iodine stays on the saucer. If you have a thyroid condition, an iodine allergy or sensitive skin, wear gloves. And if you take a mushroom supplement for a health reason, talk to your clinician about it, especially if you're pregnant, nursing or on medication.
 
-If you'd rather skip the saucer, the two fruiting body shops we send people to post their testing: see [The Family Offerings](/offerings), [Real Mushrooms](https://www.realmushrooms.com/GREGORY61469) and [FreshCap](https://freshcap.com/?rfsn=7274382.d333bd). We earn a commission on those links at no cost to you. Run the iodine test on them too. The family trusts, and checks.
+If you'd rather skip the saucer, the two fruiting body shops we send people to post their testing: see [The Family Offerings](/offerings), [Real Mushrooms](https://www.realmushrooms.com/GREGORY61469) and [FreshCap](https://freshcap.com/). We earn a commission on the Real Mushrooms link at no cost to you. Run the iodine test on them too. The family trusts, and checks.
 
 Keep reading: [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain) and [What three cordyceps trials found](/journal/what-three-cordyceps-trials-found).
 
