@@ -22,6 +22,7 @@ export const disclosures = {
 export const nav = [
   { href: "/journal", label: "Journal" },
   { href: "/offerings", label: "Offerings" },
+  { href: "/merch", label: "Merch" },
   { href: "/reading-list", label: "Reading List" },
   { href: "/about", label: "About" },
 ] as const;
