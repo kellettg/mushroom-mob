@@ -136,23 +136,73 @@ else {
   if (!text.includes("The tee and hoodie are printed with the same artwork.")) {
     fail("Merch page missing the printed tee and hoodie wording");
   }
-  if (!text.includes("The shop sells black, navy, and dark grey right now. The light grey and brown pictures are color previews.")) {
-    fail("Merch page missing the color preview note");
+  if (!text.includes("Products and colors")) fail("Merch page missing the products and colors heading");
+  if (!text.includes("Every picture here is a mockup from our Fourthwall store. The trucker hat, beanie, and vintage dad hat are coming soon.")) {
+    fail("Merch page missing the Fourthwall mockup note");
   }
-  if (text.includes("Black is in the shop now. Grey and brown are color previews.")) {
-    fail("Merch page still says only black is in the shop");
+  if (text.includes("color previews")) fail("Merch page still has the drawn color preview note");
+  if (html.includes("/merch/garment-")) fail("Merch page still uses the drawn garment images");
+  if (/>Colors<\/h2>/.test(html)) fail("Merch page still has the old Colors heading");
+  for (const line of [
+    "An embroidered dad hat, with the artwork on the front.",
+    "A tee printed with the same artwork.",
+    "A hoodie printed with the same artwork.",
+    "An embroidered Richardson trucker hat with a mesh back.",
+    "An embroidered cuffed beanie.",
+    "An embroidered vintage wash dad hat.",
+    "$32",
+    "Heather Grey/White",
+    "Heather Grey / Black",
+    "Black / Charcoal",
+    "India Ink Grey",
+    "Charcoal Grey",
+  ]) {
+    if (!text.includes(line)) fail(`Merch page missing ${line}`);
   }
-  for (const color of ["black", "grey", "brown"]) {
-    for (const garment of ["dad-hat", "tee", "hoodie"]) {
-      const src = `/merch/garment-${garment}-${color}.png`;
-      if (!html.includes(`src="${src}"`)) fail(`Merch page missing ${src}`);
-    }
+  const soonLabels = html.match(/Coming soon/g) ?? [];
+  if (soonLabels.length !== 3) fail(`Expected 3 Coming soon labels, found ${soonLabels.length}`);
+  const mockups = [
+    "fw-dad-hat-black.jpg",
+    "fw-dad-hat-pacific.jpg",
+    "fw-dad-hat-jungle.jpg",
+    "fw-tee-black.jpg",
+    "fw-tee-french-navy.jpg",
+    "fw-tee-anthracite.jpg",
+    "fw-hoodie-black.jpg",
+    "fw-hoodie-french-navy.jpg",
+    "fw-hoodie-india-ink-grey.jpg",
+    "fw-trucker-hat-black.jpg",
+    "fw-trucker-hat-black-charcoal.jpg",
+    "fw-trucker-hat-heather-grey-white.jpg",
+    "fw-trucker-hat-heather-grey-black.jpg",
+    "fw-beanie-dark-black.jpg",
+    "fw-beanie-dark-dark-grey.jpg",
+    "fw-beanie-dark-navy.jpg",
+    "fw-beanie-light-heather-grey.jpg",
+    "fw-beanie-light-white.jpg",
+    "fw-vintage-dad-hat-dark-black.jpg",
+    "fw-vintage-dad-hat-dark-navy.jpg",
+    "fw-vintage-dad-hat-dark-charcoal-grey.jpg",
+    "fw-vintage-dad-hat-light-pink.jpg",
+  ];
+  for (const file of mockups) {
+    const src = `/merch/fw/${file}`;
+    if (!html.includes(`src="${src}"`)) fail(`Merch page missing ${src}`);
+    if (!existsSync(join(dist, src))) fail(`Missing built file ${src}`);
   }
-  if (/href="[^"]*garment-(dad-hat|tee|hoodie)-(grey|brown)\.png"/.test(html)) {
-    fail("Grey or brown garment photos should not be buy links");
+  if (existsSync(join(dist, "merch/garment-dad-hat-black.png"))) {
+    fail("Drawn garment image was still copied into the build");
   }
-  const lazyGarments = html.match(/src="\/merch\/garment-[^"]+"[^>]*loading="lazy"/g) ?? [];
-  if (lazyGarments.length < 9) fail("Color photos should be lazy-loaded");
+  const lazyMockups = html.match(/src="\/merch\/fw\/[^"]+"[^>]*loading="lazy"/g) ?? [];
+  if (lazyMockups.length !== mockups.length) {
+    fail(`Expected ${mockups.length} lazy mockups, found ${lazyMockups.length}`);
+  }
+  if (/<a\b[^>]*>\s*<img\b[^>]*src="\/merch\/fw\/fw-(?:trucker-hat|beanie-|vintage-dad-hat)/.test(html)) {
+    fail("Coming soon product photos should not be links");
+  }
+  if (/<a\b[^>]*>\s*(?:Trucker hat|Beanie|Vintage dad hat)\s*<\/a>/.test(html)) {
+    fail("Coming soon product names should not be links");
+  }
   if (shopOpen) {
     if (!html.includes("Visit the shop")) fail("Open shop should say Visit the shop");
     if (!html.includes(`href="${shopUrl}"`)) fail("Merch page is missing the shop link");
