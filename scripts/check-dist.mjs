@@ -136,8 +136,11 @@ else {
   if (!text.includes("The tee and hoodie are printed with the same artwork.")) {
     fail("Merch page missing the printed tee and hoodie wording");
   }
-  if (!text.includes("Black is in the shop now. Grey and brown are color previews.")) {
+  if (!text.includes("The shop sells black, navy, and dark grey right now. The light grey and brown pictures are color previews.")) {
     fail("Merch page missing the color preview note");
+  }
+  if (text.includes("Black is in the shop now. Grey and brown are color previews.")) {
+    fail("Merch page still says only black is in the shop");
   }
   for (const color of ["black", "grey", "brown"]) {
     for (const garment of ["dad-hat", "tee", "hoodie"]) {
