@@ -7,7 +7,7 @@ const fail = (message) => failures.push(message);
 
 const rss = readFileSync(join(dist, "rss.xml"), "utf8");
 const items = rss.split("<item>").slice(1);
-if (items.length !== 12) fail(`RSS has ${items.length} items, expected 12`);
+if (items.length !== 13) fail(`RSS has ${items.length} items, expected 13`);
 for (const item of items) {
   const images = item.match(/<media:content /g) ?? [];
   const enclosures = item.match(/<enclosure /g) ?? [];
@@ -45,6 +45,7 @@ const sitemap = sitemapFiles.map((name) => readFileSync(join(dist, name), "utf8"
 for (const slug of [
   "/journal/what-the-human-trials-show-about-lions-mane-and-the-brain",
   "/journal/can-psilocybin-reopen-a-learning-window",
+  "/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show",
   "/offerings",
   "/reading-list",
   "/about",

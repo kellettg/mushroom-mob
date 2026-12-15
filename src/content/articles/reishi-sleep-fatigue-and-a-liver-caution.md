@@ -83,11 +83,11 @@ The label lists a fruiting-body extract standardized to 27% beta-glucans and 1.4
 
 Skip reishi, or talk to your clinician first, if you have liver disease or take medicines that are hard on the liver. The same goes if you take sedatives or sleep medication, blood thinners, blood pressure or diabetes medication, or immune-suppressing drugs, and if you're pregnant, nursing or have surgery coming up. Ongoing insomnia deserves a clinician visit. It can signal sleep apnea, depression or other treatable conditions.
 
-If you'd still like to try a fruiting body reishi extract, the shops we trust are on [The Family Offerings](/offerings) page: [Real Mushrooms](https://www.realmushrooms.com/GREGORY61469) and [FreshCap](https://freshcap.com/). We earn a commission on the Real Mushrooms link at no cost to you.
+More of the shops we look at are on [The Family Offerings](/offerings) page.
 
 Keep reading: [What three cordyceps trials found](/journal/what-three-cordyceps-trials-found) and [The iodine test you can do at home](/journal/fruiting-body-or-mycelium-on-grain).
 
-On the bookshelf: [The Fungal Pharmacy by Robert Rogers](https://www.amazon.com/dp/1556439539?tag=mushroommob-20). As an Amazon Associate we earn from qualifying purchases.
+Medicinal field guides, including The Fungal Pharmacy, are on the [reading list](/reading-list).
 
 ## Sources
 
@@ -100,9 +100,3 @@ On the bookshelf: [The Fungal Pharmacy by Robert Rogers](https://www.amazon.com/
 7. Yuen MF, et al. Hepatotoxicity due to a formulation of Ganoderma lucidum (lingzhi). J Hepatol. 2004;41(4):686-7. [https://pubmed.ncbi.nlm.nih.gov/15464254/](https://pubmed.ncbi.nlm.nih.gov/15464254/)
 8. Wanmuang H, et al. Fatal fulminant hepatitis associated with Ganoderma lucidum (Lingzhi) mushroom powder. J Med Assoc Thai. 2007;90(1):179-81. [https://pubmed.ncbi.nlm.nih.gov/17621752/](https://pubmed.ncbi.nlm.nih.gov/17621752/)
 9. LiverTox: Clinical and Research Information on Drug-Induced Liver Injury. Lingzhi, Reishi. National Institute of Diabetes and Digestive and Kidney Diseases. [https://www.ncbi.nlm.nih.gov/books/NBK609014/](https://www.ncbi.nlm.nih.gov/books/NBK609014/)
-
----
-
-[Journal](/journal) · [Mushrooms](/journal) · [Offerings](/offerings) · [About](/about) · [Contact](mailto:phatslyce@gmail.com)
-
-*Contact: [phatslyce@gmail.com](mailto:phatslyce@gmail.com)*

@@ -52,7 +52,7 @@ The dish lacks the enzymes that break the active form down in the body, and it l
 
 ## What to take from it
 
-The result is an exciting one. Human neurons answer the active form the way rodent neurons do, within a day, through a receptor we can name. That makes the human cell model a useful tool for the researchers studying this compound for depression, anxiety and addiction.
+The result is an exciting one. Human neurons answer the active form the way rodent neurons do, within a day, through a receptor we can name. That makes the human cell model a useful tool for researchers. What the depression trials in people found is in [Mind-expanding mushrooms and depression: what the trials show](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show).
 
 A dish result can't tell you what a dose does in a person, and nothing here is a reason to take the compound in mind-expanding mushrooms. It's illegal in many places, including under U.S. federal law. If someone in your family is living with dementia, bring questions to their clinician, and ask about enrolling in a registered clinical trial.
 
@@ -72,9 +72,3 @@ On the bookshelf: [Fantastic Fungi, edited by Paul Stamets](https://www.amazon.c
 2. Hulscher N. Post on X, November 28, 2026. [https://x.com/NicHulscher/status/2126705857551335911](https://x.com/NicHulscher/status/2126705857551335911)
 3. Lago M, Cerveira M, Simonet JX. Transient multidomain functional improvement in advanced Alzheimer's disease following high-dose psilocybin-containing mushroom administration: a case report. Front Neurosci. 2026;20. [https://doi.org/10.3389/fnins.2026.1813281](https://doi.org/10.3389/fnins.2026.1813281)
 4. New Scientist. Woman with Alzheimer's starts conversing again after taking psilocybin. June 22, 2026. [https://www.newscientist.com/article/2531319-woman-with-alzheimers-starts-conversing-again-after-taking-psilocybin/](https://www.newscientist.com/article/2531319-woman-with-alzheimers-starts-conversing-again-after-taking-psilocybin/)
-
----
-
-[Journal](/journal) · [Mushrooms](/journal) · [Offerings](/offerings) · [About](/about) · [Contact](mailto:phatslyce@gmail.com)
-
-*Contact: [phatslyce@gmail.com](mailto:phatslyce@gmail.com)*

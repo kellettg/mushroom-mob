@@ -40,7 +40,7 @@ Within 24 hours, spine density and size were up about 10 percent, driven by new 
 
 **Cell and mouse study.** A 2023 paper in Nature Neuroscience from Eero Castrén's group in Helsinki reported that the active form of the mind-expanding mushroom compound (what your body turns it into) and LSD bind directly to TrkB, the receptor for a growth factor called BDNF, and with roughly 1,000 times the affinity of standard antidepressants. In their mouse experiments, the plasticity effects depended on that TrkB binding and did not need the serotonin 2A receptor, the one behind the visual effects. Some of the authors are inventors on a related patent application. The TrkB idea is new and still being tested.
 
-We covered a related dish study earlier this season. Human neurons grown from skin cells branched out more after a short bath in the active form of this compound. It's a good lead, and it happened in a plastic dish.
+A related dish study is in [The promising lab study behind the viral neuron post](/journal/the-promising-lab-study-behind-the-viral-psilocin-post). Human neurons branched more after a short bath in the active form of this compound, and it happened in a plastic dish.
 
 ## What has been seen in people
 
@@ -50,21 +50,21 @@ Two human studies get closest to the window question. Both are small.
 
 During the session with this compound, the brain's usual patterns of coordinated activity broke apart. The change was more than three times larger than with methylphenidate, and it was strongest in the default mode network, a set of regions linked to our sense of self, time and place. People with bigger brain changes reported stronger subjective experiences. Over the next three weeks, overall network patterns mostly returned to baseline. One change held: weaker coupling between the front of the hippocampus and the default mode network, which lasted for weeks. The authors suggest that this could be a human trace of the plasticity seen in animals. Seven people is a very small group, so treat it as a lead.
 
-**Twenty-four people with depression, open label.** A 2021 Johns Hopkins study in Translational Psychiatry looked at 24 adults with major depression who had about 8 hours of preparation and then two sessions with this compound, roughly a week and a half apart. Everyone knew they were getting this compound, so there was no placebo group. On a rule-switching puzzle that measures mental flexibility (how easily you drop an old rule once it stops working and find the new one), people made fewer stuck-in-a-rut errors for at least four weeks afterward. The odd part: those flexibility gains did not line up with how much each person's depression improved.
+**Twenty-four people, open label, on a rule-switching puzzle.** A 2021 Johns Hopkins study in Translational Psychiatry looked at 24 adults from the depression sessions described in [Mind-expanding mushrooms and depression: what the trials show](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show). Everyone knew they were getting this compound, so there was no placebo group. On a puzzle that measures mental flexibility (how easily you drop an old rule once it stops working), people made fewer stuck-in-a-rut errors for at least four weeks.
 
 ## What nobody has shown yet
 
 No published trial has tested whether a healthy adult learns a language, an instrument or a new habit faster after taking this compound. The "learning window" in people is still an inference from mice, a few brain scans and a rule-switching puzzle.
 
-The bigger clinical trials have tested depression. In a 2021 New England Journal of Medicine trial of 59 people, two 25 mg doses of this compound with psychological support were compared with six weeks of escitalopram, a common antidepressant. On the main depression score at week 6, the difference between groups was not statistically significant. Several secondary measures favored this compound, and the authors called for larger, longer trials. We'll give the depression trials their own article.
+The depression trials, including a comparison with an SSRI and the treatment-resistant studies, are in [Mind-expanding mushrooms and depression: what the trials show](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show).
 
-If a window does open, what you put through it probably counts. The abstract of the Hopkins mouse paper ends by saying that the results have important implications for clinical practice. In the depression trials described above, the compound came with preparation, a guided session and follow-up support.
+If a window does open, what you put through it probably counts. The abstract of the Hopkins mouse paper ends by saying that the results have important implications for clinical practice. In the depression trials, the compound came with preparation, a guided session, and follow-up support. That package is described in the article linked above.
 
 ## The legal and safety part
 
-The compound in mind-expanding mushrooms is illegal in many countries. Oregon (since a 2020 ballot measure) and Colorado (licensed healing centers) each license supervised sessions for adults 21 and older. It is still Schedule I federally. In the research above, sessions happened with trained staff in the room, and the Hopkins depression study screened out anyone with a personal or close family history of psychosis or bipolar disorder. Wild mind-expanding mushrooms also have deadly look-alikes, which is the subject of our new foraging article.
+In the human studies above, sessions happened with trained staff in the room. Wild mind-expanding mushrooms also have deadly look-alikes, which is the subject of our foraging article. US federal status, the Oregon and Colorado programs, and a longer safety note, including crisis lines, are in [Mind-expanding mushrooms and depression: what the trials show](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show).
 
-None of this is medical advice. If you're struggling with depression, talk with a clinician, and if you're curious about research on this compound, the place to start is a registered clinical trial.
+None of this is medical advice.
 
 ## What we'd read next
 
@@ -81,10 +81,7 @@ If this sent you down the rabbit hole, Michael Pollan's How to Change Your Mind 
 3. Moliner R, et al. Psychedelics promote plasticity by directly binding to BDNF receptor TrkB. Nat Neurosci. 2023;26(6):1032-1041. https://pubmed.ncbi.nlm.nih.gov/37280397/
 4. Siegel JS, et al. Psilocybin desynchronizes the human brain. Nature. 2024;632:131-138. https://pubmed.ncbi.nlm.nih.gov/39020167/
 5. Doss MK, et al. Psilocybin therapy increases cognitive and neural flexibility in patients with major depressive disorder. Transl Psychiatry. 2021;11:574. https://pubmed.ncbi.nlm.nih.gov/34750350/
-6. Carhart-Harris R, et al. Trial of psilocybin versus escitalopram for depression. N Engl J Med. 2021;384(15):1402-1411. https://pubmed.ncbi.nlm.nih.gov/33852780/
-7. Oregon Health Authority. Oregon Psilocybin Services. https://www.oregon.gov/oha/ph/preventionwellness/pages/oregon-psilocybin-services.aspx
-8. Colorado Department of Revenue, Natural Medicine Division. Natural Medicine Frequently Asked Questions. https://nmd.colorado.gov/natural-medicine-frequently-asked-questions
 
 ## Keep reading
 
-Want to see the dish study? Read [The promising lab study behind the viral neuron post](/journal/the-promising-lab-study-behind-the-viral-psilocin-post). Curious about a mushroom you can legally buy for your brain? Read [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain).
+Want the depression trials? Read [Mind-expanding mushrooms and depression: what the trials show](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show). Want to see the dish study? Read [The promising lab study behind the viral neuron post](/journal/the-promising-lab-study-behind-the-viral-psilocin-post). Curious about a mushroom you can legally buy for your brain? Read [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain).

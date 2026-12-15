@@ -116,10 +116,4 @@ You may already own a spray bottle. If not, a bottle with a fine mist setting is
 
 ## Keep reading
 
-Ready to cook your first flush? Try our [seared oyster mushrooms with garlic and onion recipe](/journal/seared-oyster-mushrooms-with-garlic-and-onion). Curious about lion's mane? Read [Lion's mane and NGF, proven in humans or only in mice](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain).
-
----
-
-[Journal](/journal) · [Mushrooms](/journal) · [Offerings](/offerings) · [About](/about) · [Contact](mailto:phatslyce@gmail.com)
-
-*Contact: [phatslyce@gmail.com](mailto:phatslyce@gmail.com)*
+Ready to cook your first flush? Try our [seared oyster mushrooms with garlic and onion recipe](/journal/seared-oyster-mushrooms-with-garlic-and-onion). Curious about lion's mane? Read [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain).
