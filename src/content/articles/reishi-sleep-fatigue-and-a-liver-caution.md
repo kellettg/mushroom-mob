@@ -75,15 +75,15 @@ The product page lists mushrooms only (never mycelium-fermented grain), more tha
 
 The label lists a fruiting-body extract standardized to 27% beta-glucans and 1.4% triterpenes, and the page says third-party verified.
 
-[See it at FreshCap](https://freshcap.com/products/reishi-capsules?rfsn=7274382.d333bd)
+[See it at FreshCap](https://freshcap.com/products/reishi-capsules)
 
-*We earn a commission on these links at no cost to you. Product pages checked Dec 10, 2026. Read 'Who should skip it or ask first' below before you buy, and talk to your clinician first if you take sleep medication or have liver trouble.*
+*We earn a commission on the Real Mushrooms link at no cost to you. Product pages checked Dec 10, 2026. Read 'Who should skip it or ask first' below before you buy, and talk to your clinician first if you take sleep medication or have liver trouble.*
 
 ## Who should skip it or ask first
 
 Skip reishi, or talk to your clinician first, if you have liver disease or take medicines that are hard on the liver. The same goes if you take sedatives or sleep medication, blood thinners, blood pressure or diabetes medication, or immune-suppressing drugs, and if you're pregnant, nursing or have surgery coming up. Ongoing insomnia deserves a clinician visit. It can signal sleep apnea, depression or other treatable conditions.
 
-If you'd still like to try a fruiting body reishi extract, the shops we trust are on [The Family Offerings](/offerings) page: [Real Mushrooms](https://www.realmushrooms.com/GREGORY61469) and [FreshCap](https://freshcap.com/?rfsn=7274382.d333bd). We earn a commission on those links at no cost to you.
+If you'd still like to try a fruiting body reishi extract, the shops we trust are on [The Family Offerings](/offerings) page: [Real Mushrooms](https://www.realmushrooms.com/GREGORY61469) and [FreshCap](https://freshcap.com/). We earn a commission on the Real Mushrooms link at no cost to you.
 
 Keep reading: [What three cordyceps trials found](/journal/what-three-cordyceps-trials-found) and [The iodine test you can do at home](/journal/fruiting-body-or-mycelium-on-grain).
 

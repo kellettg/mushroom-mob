@@ -69,15 +69,15 @@ The product page lists Cordyceps militaris fruiting body, no grain or mycelium f
 
 The product page lists a Cordyceps militaris fruiting-body extract standardized to at least 32% beta-glucans, with third-party verification.
 
-[See it at FreshCap](https://freshcap.com/products/cordyceps-capsules?rfsn=7274382.d333bd)
+[See it at FreshCap](https://freshcap.com/products/cordyceps-capsules)
 
-*We earn a commission on these links at no cost to you. Product pages checked Dec 10, 2026. Read 'Who should skip it or ask first' below before you buy.*
+*We earn a commission on the Real Mushrooms link at no cost to you. Product pages checked Dec 10, 2026. Read 'Who should skip it or ask first' below before you buy.*
 
 ## Who should skip it or ask first
 
 Talk to your clinician first if you are pregnant or nursing, take blood thinners, diabetes medication or immune-suppressing drugs, have an autoimmune condition, or have surgery coming up. If you compete under anti-doping rules, choose a product with third-party sport certification, since blends can carry extra ingredients.
 
-If you want to try a cordyceps extract, the shops we trust are on [The Family Offerings](/offerings) page: [Real Mushrooms](https://www.realmushrooms.com/GREGORY61469) and [FreshCap](https://freshcap.com/?rfsn=7274382.d333bd). We earn a commission on those links at no cost to you.
+If you want to try a cordyceps extract, the shops we trust are on [The Family Offerings](/offerings) page: [Real Mushrooms](https://www.realmushrooms.com/GREGORY61469) and [FreshCap](https://freshcap.com/). We earn a commission on the Real Mushrooms link at no cost to you.
 
 Keep reading: [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain) and [The iodine test you can do at home](/journal/fruiting-body-or-mycelium-on-grain).
 

@@ -22,7 +22,7 @@ In late November 2016, members of the Bay Area Mycological Society told the Cali
 
 Three of those patients needed liver transplants. One was an 18-month-old girl who had eaten half a cap. She developed liver failure, had a transplant, and was left with permanent neurologic impairment. The other patients recovered.
 
-Four of the cases were men aged 19 to 22 who ate the mushrooms thinking they were psychedelic mushrooms picked from the wild. That mix-up is one reason we keep identification at the center of our Mind & Consciousness articles too.
+Four of the cases were men aged 19 to 22 who ate the mushrooms thinking they were mind-expanding mushrooms picked from the wild. That mix-up is one reason we keep identification at the center of our Mind & Consciousness articles too.
 
 ## Why the poison is so dangerous
 
@@ -89,4 +89,4 @@ Each of these is on our [Reading List](/reading-list). Pair a regional guide wit
 
 ## Keep reading
 
-Prefer to grow your mushrooms where you know exactly what they are? Read [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit). Curious about psilocybin research? Read [The promising lab study behind the viral psilocin post](/journal/the-promising-lab-study-behind-the-viral-psilocin-post).
+Prefer to grow your mushrooms where you know exactly what they are? Read [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit). Curious about research on mind-expanding mushrooms? Read [The promising lab study behind the viral neuron post](/journal/the-promising-lab-study-behind-the-viral-psilocin-post).

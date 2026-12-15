@@ -85,12 +85,16 @@ else {
     fail("Article Open Graph image is the logo");
   }
   if (!html.includes("GREGORY61469")) fail("Lion's mane article lost the Real Mushrooms link");
-  if (!html.includes("rfsn=7274382.d333bd")) fail("Lion's mane article lost the FreshCap link");
+  if (!html.includes("https://freshcap.com/products/lions-mane-capsules")) {
+    fail("Lion's mane article lost the FreshCap capsule link");
+  }
+  if (html.includes("rfsn=")) fail("Lion's mane article still has a FreshCap affiliate code");
   if (!html.includes("tag=mushroommob-20")) fail("Lion's mane article lost the Amazon tag");
 }
 
 const allHtml = pages.map((path) => readFileSync(path, "utf8")).join("\n");
 if (allHtml.includes("mushroommob0c-20")) fail("Retired Amazon tag mushroommob0c-20 is present");
+if (allHtml.includes("rfsn=")) fail("Retired FreshCap affiliate code rfsn is present");
 if (allHtml.includes("if-cdn.com")) fail("Gamma iframe proxy was copied into the site");
 if (allHtml.includes("shop.realmushrooms.com")) fail("Retired Real Mushrooms ref link is present");
 if (!allHtml.includes("soulcybin.org/mage")) fail("SoulCybin link missing");

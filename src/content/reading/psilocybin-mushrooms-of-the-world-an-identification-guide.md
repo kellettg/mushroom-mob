@@ -10,4 +10,4 @@ coverAlt: 'Psilocybin Mushrooms of the World: An Identification Guide'
 order: 10
 ---
 
-Stamets's 1996 identification guide covers more than 100 psychoactive species from around the world, with photographs, notes on effects, and a section on deadly look-alikes. Andrew Weil wrote the foreword. It is still in print, and it covers a wider geographic range than the 2025 book. The same legal limits apply: treat it as an identification reference, and only where local law allows.
+Stamets's 1996 identification guide covers more than 100 mind-expanding species from around the world, with photographs, notes on effects, and a section on deadly look-alikes. Andrew Weil wrote the foreword. It is still in print, and it covers a wider geographic range than the 2025 book. The same legal limits apply: treat it as an identification reference, and only where local law allows.

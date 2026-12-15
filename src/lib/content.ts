@@ -4,7 +4,7 @@ export type Article = CollectionEntry<"articles">;
 export type Book = CollectionEntry<"reading">;
 
 const affiliate =
-  /amazon\.com|realmushrooms\.com|freshcap\.com|soulcybin\.org|tag=mushroommob|snowball=|rfsn=/i;
+  /amazon\.com|realmushrooms\.com|soulcybin\.org|tag=mushroommob|snowball=|rfsn=/i;
 
 export function sortArticles(articles: Article[]): Article[] {
   return [...articles].sort((a, b) => a.data.order - b.data.order);
