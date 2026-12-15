@@ -9,15 +9,21 @@ const logo = imageSize("/images/logo.jpg");
 const products = [
   {
     name: "Dad hat",
+    price: "$30",
     text: "An embroidered dad hat, with the artwork on the front.",
+    href: "https://mushroom-mob-shop.fourthwall.com/products/mushroom-mobster-dad-hat",
   },
   {
     name: "Tee",
+    price: "$28",
     text: "The same embroidery on a tee.",
+    href: "https://mushroom-mob-shop.fourthwall.com/products/mushroom-mobster-tee",
   },
   {
     name: "Hoodie",
+    price: "$55",
     text: "The same embroidery on a hoodie.",
+    href: "https://mushroom-mob-shop.fourthwall.com/products/mushroom-mobster-hoodie",
   },
 ];
 ---
@@ -57,7 +63,16 @@ const products = [
                 <p class="merch-url">mushroommob.org</p>
               </div>
               <div class="merch-copy">
-                <h3>{product.name}</h3>
+                <h3>
+                  {open ? (
+                    <a href={product.href} rel="noopener noreferrer">
+                      {product.name}
+                    </a>
+                  ) : (
+                    product.name
+                  )}
+                </h3>
+                <p class="merch-price">{product.price}</p>
                 <p>{product.text}</p>
               </div>
             </article>
@@ -153,7 +168,23 @@ const products = [
   }
 
   .merch-copy h3 {
+    margin: 0 0 0.2rem;
+  }
+
+  .merch-copy h3 a {
+    color: var(--cream);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+  }
+
+  .merch-copy h3 a:hover {
+    color: var(--orange);
+  }
+
+  .merch-copy .merch-price {
     margin: 0 0 0.35rem;
+    color: var(--orange);
+    font-weight: 600;
   }
 
   .merch-copy p {

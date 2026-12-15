@@ -1,11 +1,11 @@
 /**
  * Fourthwall shop URL. This is the one line to change.
  *
- * Paste the live shop address here when the store opens.
- * While shopUrl is empty, the Merch button stays disabled
+ * A real https address turns the Merch button into a link.
+ * While shopUrl is empty, the button stays disabled
  * and reads "Shop opens soon".
  */
-export const shopUrl = "";
+export const shopUrl = "https://mushroom-mob-shop.fourthwall.com";
 
 /** True only after shopUrl is a real https address. */
 export function shopIsOpen(url: string = shopUrl): boolean {
