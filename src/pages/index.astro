@@ -34,7 +34,7 @@ const basketSize = data.offeringsImage ? imageSize(data.offeringsImage) : null;
   </section>
 
   <section class="section" style="padding-top: 0;">
-    <div class="wrap split">
+    <div class="wrap">
       {
         data.forestImage && (
           <img
@@ -45,21 +45,22 @@ const basketSize = data.offeringsImage ? imageSize(data.offeringsImage) : null;
           />
         )
       }
-      <div>
-        <div class="video-frame">
-          <iframe
-            src={data.videoEmbed}
-            title={data.videoTitle}
-            allow="fullscreen"
-            allowfullscreen
-            loading="lazy"></iframe>
-        </div>
-        <p class="thanks">
-          {data.videoThanks}{" "}
-          <a href={data.videoChannelUrl}>{data.videoChannelLabel}</a>
-        </p>
-      </div>
     </div>
+  </section>
+
+  <section class="section home-video" aria-label={data.videoTitle}>
+    <div class="video-frame">
+      <iframe
+        src={data.videoEmbed}
+        title={data.videoTitle}
+        allow="fullscreen"
+        allowfullscreen
+        loading="lazy"></iframe>
+    </div>
+    <p class="thanks">
+      {data.videoThanks}{" "}
+      <a href={data.videoChannelUrl}>{data.videoChannelLabel}</a>
+    </p>
   </section>
 
   <section class="section">
