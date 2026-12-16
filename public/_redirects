@@ -20,3 +20,7 @@
 /the-family-shop/ /offerings 301
 /the-mushroom-mob-reading-list /reading-list 301
 /the-mushroom-mob-reading-list/ /reading-list 301
+
+# Merch is the shop. Cloudflare matches /merch and /merch/ as different paths.
+/merch https://shop.mushroommob.org 301
+/merch/ https://shop.mushroommob.org 301
