@@ -5,10 +5,10 @@ date: '2026-12-17'
 order: -3
 category: Medicinal Mushrooms
 hero: /images/journal/why-maitake-makes-people-dance/maitake-cluster-at-the-base-of-an-oak.jpg
-heroAlt: A large maitake cluster of ruffled gray-brown caps growing from the mossy base of an oak trunk, surrounded by fallen oak leaves and acorns.
+heroAlt: A large maitake cluster of ruffled brown and cream caps growing from the mossy base of a tree trunk, with nettle leaves and fallen leaves around it.
 ---
 
-*Maitake (Grifola frondosa) at the foot of an oak. AI-generated illustration for Mushroom Mob.*
+*Maitake (Grifola frondosa) at the mossy base of a tree trunk. Photo: caspar s, CC BY 2.0, via Wikimedia Commons.*
 
 **Evidence rating: Promising.** Maitake extracts shifted immune cell activity in women after breast cancer treatment and in people with a bone marrow disorder. In a placebo-controlled trial they cut severe side effects during chemoradiotherapy for throat cancers, and in an open trial they helped women with polycystic ovary syndrome ovulate. A 2026 Japanese trial found better memory scores in older adults who ate bread baked with one maitake strain. This is research reporting, and it is not treatment advice.
 

@@ -5,10 +5,10 @@ date: '2026-12-17'
 order: -2
 category: Grow & Forage
 hero: /images/journal/grow-wine-caps-in-a-bed-of-wood-chips/wine-cap-mushrooms-in-a-wood-chip-garden-bed.jpg
-heroAlt: A cluster of wine cap mushrooms with burgundy caps and thick white stems pushing up through pale wood chips beside squash leaves and a tomato plant.
+heroAlt: Five wine cap mushrooms with burgundy caps and thick cream stems rising from dark mulch and twigs, one tipped over to show gray gills and a ring under the cap.
 ---
 
-*Wine caps (Stropharia rugosoannulata) fruiting in a wood chip garden bed. AI-generated illustration for Mushroom Mob.*
+*Wine caps (Stropharia rugosoannulata) pushing up through dark, woody mulch. Photo: Ann F. Berger, CC BY-SA 3.0, via Wikimedia Commons.*
 
 How we sourced this: the steps come from North Spore's growing guide and spawn instructions, a spawn-rate trial that Field & Forest Products ran in Wisconsin, and a USDA SARE farmer grant report on wine caps grown alongside vegetables. The nematode detail comes from a 2006 lab study.
 

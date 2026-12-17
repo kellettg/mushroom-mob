@@ -4,11 +4,11 @@ description: Where morels come up in the West, how slicing one in half tells it 
 date: '2026-12-17'
 order: -1
 category: Grow & Forage
-hero: /images/journal/hunting-morels-and-cooking-them-right/morels-browned-in-a-cast-iron-pan.jpg
-heroAlt: Whole morels with honeycomb caps, browned and glossy, in a cast iron skillet with butter, minced shallot and thyme, beside a lemon wedge and a slice of toasted bread.
+hero: /images/journal/hunting-morels-and-cooking-them-right/omelette-with-morels-and-spring-greens.jpg
+heroAlt: Whole browned morels with honeycomb caps scattered over a soft golden omelette on a white plate, beside a salad of mixed greens, red lettuce and yellow pansies.
 ---
 
-*Morels browned in a cast iron pan with butter, shallot and thyme. AI-generated illustration for Mushroom Mob.*
+*Browned morels on a soft omelette with spring greens and pansies. Photo: Arnaud 25, CC BY-SA 4.0, via Wikimedia Commons.*
 
 Northern California morel hunters start watching the calendar in April. On the Mount Shasta and McCloud ranger districts of Shasta-Trinity National Forest, the 2026 spring mushroom season ran from April 7 through July 31, and the Forest Service named morels among the most popular finds. Personal-use picking there was free, up to a gallon a day and 5 gallons for the season. The same notice asked pickers never to rake the leaf litter, which wrecks the patch for years. Rules change from forest to forest and year to year, so call the ranger district before you head out.
 
