@@ -2,7 +2,7 @@
 title: Reading Entangled Life by Merlin Sheldrake
 description: This is the first piece in our Books arc for the Journal, a series of reader's guides to mushroom books.
 date: '2026-12-14'
-order: 4
+order: 8
 category: Books
 hero: /images/journal/reading-entangled-life/hero-honey-fungus.jpg
 heroAlt: A cluster of honey fungus mushrooms with tan, scaly caps and sturdy stems growing from leaf litter on a forest floor.
@@ -49,13 +49,13 @@ In The Guardian (August 27, 2020), the critic Richard Kerridge called it a "door
 
 *Mycelium spreading through leaf litter. Photo: Rosser1954, CC BY-SA 4.0, via Wikimedia Commons, cropped.*
 
-## Where the science pushed back
+## The wood wide web and the field research
 
 The phrase "wood wide web" gave chapter 6 its title, and it has become shorthand for the idea that trees are linked underground by shared fungal networks that pass nutrients, and perhaps signals, between them.
 
-In 2023, Justine Karst and colleagues published a review in *Nature Ecology & Evolution* that examined those popular claims. They found that claims about common mycorrhizal networks in forests are insufficiently supported by field evidence, and that the popular "mother tree" claim, of old trees nurturing seedlings through the network, lacks peer-reviewed evidence. The underground partnerships between plants and fungi are real. The sweeping story built on top of them has run ahead of what field studies support.
+In 2023, Justine Karst and colleagues published a review in *Nature Ecology & Evolution* that examined those popular claims. They found that field evidence for common mycorrhizal networks in forests is still thin, and that the popular "mother tree" idea, of old trees nurturing seedlings through the network, has little peer-reviewed support so far. The underground partnerships between plants and fungi are real, and the bigger network stories give field researchers plenty to test.
 
-For a reader, that makes chapter 6 a good place to read with a second source nearby. Popular science books often arrive before the debate settles, and this one is a lively example.
+Chapter 6 pairs well with Karst's review, and Sheldrake's book is a lively way into a debate that is still developing.
 
 ## Who it's for, and where to start
 

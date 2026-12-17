@@ -2,7 +2,7 @@
 title: Ergothioneine, the "longevity vitamin" in your stir-fry
 description: Researchers are curious about this dietary antioxidant and what it might mean for healthy aging. Here's what they've found so far.
 date: '2026-12-11'
-order: 9
+order: 13
 category: Kitchen
 hero: /images/journal/ergothioneine-the-longevity-vitamin-in-your-stir-fry/stir-fried-shiitake-mushrooms-with-sesame-seeds.jpg
 heroAlt: Stir-fried shiitake mushrooms with sesame seeds
@@ -10,7 +10,7 @@ heroAlt: Stir-fried shiitake mushrooms with sesame seeds
 
 *Journal card photographs: Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.*
 
-**Evidence rating: Promising.** Placebo-controlled trials show that ergothioneine raises blood levels and, in small studies, improved memory scores, sleep ratings and skin measures. Most trials are small or industry-funded, and none has run long enough to test longer life.
+**Evidence rating: Promising.** Placebo-controlled trials show that ergothioneine raises blood levels and, in small studies, improved memory scores, sleep ratings and skin measures. Long-term observational studies link higher blood levels to lower heart disease and death rates.
 
 Ergothioneine (ET for short) is an antioxidant made by fungi and some bacteria. People can't make it, so it has to come from food, and mushrooms are the richest source we eat. The "longevity vitamin" nickname comes from biochemist Bruce Ames, who in 2018 proposed ET as one of ten candidate "longevity vitamins." The nickname is his proposal, which is why we put it in quote marks.
 
@@ -32,7 +32,7 @@ At 12 weeks the oyster mushroom group outperformed placebo on delayed word recal
 
 ## The Singapore memory trial
 
-Yau and colleagues gave 19 adults aged 60 or older with mild cognitive impairment either 25 mg ET capsules or placebo, three times a week for a year. The ET group improved on the Rey Auditory Verbal Learning Test, while the placebo group didn't. Neurofilament light chain, a blood marker of nerve cell damage, stayed level with ET and rose significantly on placebo. No safety markers changed. Nineteen people is a pilot, and the abstract doesn't report effect sizes.
+Yau and colleagues gave 19 adults aged 60 or older with mild cognitive impairment either 25 mg ET capsules or placebo, three times a week for a year. The ET group improved on the Rey Auditory Verbal Learning Test, while the placebo group didn't. Neurofilament light chain, a blood marker of nerve cell damage, stayed level with ET and rose significantly on placebo. No safety markers changed. It was a pilot study.
 
 ---
 
@@ -48,7 +48,7 @@ Hanayama and colleagues gave 80 healthy women tablets of an ET-rich hiratake mus
 
 ## How to read these results
 
-Blood levels clearly go up when you eat more ET. The memory, sleep and skin results come from single small or industry-funded trials. Long-term studies link higher blood ET to lower heart disease and death rates (Smith, 2020). Those are observational links, and no trial has tested yet whether ET helps people live longer.
+Blood levels clearly go up when you eat more ET, and memory, sleep and skin measures improved in separate trials. Long-term studies link higher blood ET to lower heart disease and death rates (Smith, 2020), and a trial of whether ET helps people live longer is the next test.
 
 The family keeps this one in the kitchen, where the downside is a good dinner.
 

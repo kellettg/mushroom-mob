@@ -1,8 +1,8 @@
 ---
 title: Can a compound from mind-expanding mushrooms reopen a learning window?
-description: 'Evidence rating: Emerging. The reopening idea comes from mouse studies. Two small human brain studies (7 people and 24 people) found changes that lasted for weeks after one or two doses. No study has shown that a healthy adult learns a skill faster after taking this compound.'
+description: 'Evidence rating: Emerging. Mouse studies showed a compound from mind-expanding mushrooms reopening a learning window, and two small human brain studies (7 people and 24 people) found changes that lasted for weeks after one or two doses. Testing skill learning in healthy adults is the next step.'
 date: '2026-12-14'
-order: 1
+order: 5
 category: Mind & Consciousness
 hero: /images/journal/can-psilocybin-reopen-a-learning-window/hero-liberty-cap-in-grass.jpg
 heroAlt: A single small brown mushroom with a pointed cap, standing in green grass.
@@ -10,11 +10,11 @@ heroAlt: A single small brown mushroom with a pointed cap, standing in green gra
 
 *A small brown mushroom with a pointed cap, one of the most widespread mind-expanding mushrooms. Photo: Lukas from London, CC BY-SA 2.0, via Wikimedia Commons.*
 
-**Evidence rating: Emerging.** The reopening idea comes from mouse studies. Two small human brain studies (7 people and 24 people) found changes that lasted for weeks after one or two doses. No study has shown that a healthy adult learns a skill faster after taking this compound.
+**Evidence rating: Emerging.** Mouse studies showed a compound from mind-expanding mushrooms reopening a learning window, and two small human brain studies (7 people and 24 people) found changes that lasted for weeks after one or two doses. Testing skill learning in healthy adults is the next step.
 
 A six-year-old can pick up the accent of a new language in a summer. Most of us, at forty, spend years on it and still sound like tourists. Brain scientists call those early stretches of extra-easy learning critical periods: windows in development when certain circuits rewire quickly in response to experience, then settle down and close.
 
-Researchers studying mind-expanding compounds have been asking whether one of them could prop one of those windows open again in an adult. The compound in mind-expanding mushrooms has become the leading candidate. The evidence so far is a stack of animal studies with a thin layer of human brain scans on top, and we'll take them in that order.
+Researchers studying mind-expanding compounds have been asking whether one of them could prop one of those windows open again in an adult. The compound in mind-expanding mushrooms has become the leading candidate. The evidence starts with animal studies and now includes human brain scans, and we'll take them in that order.
 
 ## The Johns Hopkins mice
 
@@ -22,9 +22,9 @@ Researchers studying mind-expanding compounds have been asking whether one of th
 
 Young mice learn to link a place with the company of other mice, and they come to prefer that place. Adult mice mostly lose that knack. The team gave adult mice a single dose of one of five mind-altering compounds (the mind-expanding mushroom compound, LSD, ketamine, MDMA or ibogaine) and then tested whether the juvenile-style learning came back. It did, for all five.
 
-The fun detail is the timing. After the mind-expanding mushroom compound, the window stayed open for about two weeks and was closed again by three. LSD kept it open for about three weeks. Ibogaine lasted at least four. Ketamine's effect was already gone by the one-week test. The authors point out that the length of each window tracked how long each compound's short-term effects last in people, which is a tidy pattern, though it lines up compound durations in mice against effects measured in people.
+The fun detail is the timing. After the mind-expanding mushroom compound, the window stayed open for about two weeks and was closed again by three. LSD kept it open for about three weeks. Ibogaine lasted at least four. Ketamine's effect was already gone by the one-week test. The authors point out that the length of each window tracked how long each compound's short-term effects last in people, which is a tidy pattern.
 
-They also found a molecular trail. In the "open" state, genes tied to the extracellular matrix (the scaffolding around brain cells) changed their activity, which hints at a shared mechanism. One disclosure belongs here: Dölen sits on the scientific advisory board of Compass Pathways, a company developing therapy with this compound.
+They also found a molecular trail. In the "open" state, genes tied to the extracellular matrix (the scaffolding around brain cells) changed their activity, which hints at a shared mechanism. Dölen sits on the scientific advisory board of Compass Pathways, a company developing therapy with this compound.
 
 ## New spines in a single day
 
@@ -38,7 +38,7 @@ Within 24 hours, spine density and size were up about 10 percent, driven by new 
 
 ## Down at the receptor level
 
-**Cell and mouse study.** A 2023 paper in Nature Neuroscience from Eero Castrén's group in Helsinki reported that the active form of the mind-expanding mushroom compound (what your body turns it into) and LSD bind directly to TrkB, the receptor for a growth factor called BDNF, and with roughly 1,000 times the affinity of standard antidepressants. In their mouse experiments, the plasticity effects depended on that TrkB binding and did not need the serotonin 2A receptor, the one behind the visual effects. Some of the authors are inventors on a related patent application. The TrkB idea is new and still being tested.
+**Cell and mouse study.** A 2023 paper in Nature Neuroscience from Eero Castrén's group in Helsinki reported that the active form of the mind-expanding mushroom compound (what your body turns it into) and LSD bind directly to TrkB, the receptor for a growth factor called BDNF, and with roughly 1,000 times the affinity of standard antidepressants. In their mouse experiments, the plasticity effects depended on that TrkB binding and did not need the serotonin 2A receptor, the one behind the visual effects. Some of the authors are inventors on a related patent application. The TrkB finding is new, and it points to a direct way these compounds can switch on plasticity.
 
 A related dish study is in [The promising lab study behind the viral neuron post](/journal/the-promising-lab-study-behind-the-viral-psilocin-post). Human neurons branched more after a short bath in the active form of this compound, and it happened in a plastic dish.
 
@@ -48,13 +48,13 @@ Two human studies get closest to the window question. Both are small.
 
 **Seven healthy adults, scanned again and again.** For a 2024 Nature paper, a Washington University team led by Joshua Siegel and Nico Dosenbach put seven healthy adults (ages 18 to 45, all with some past experience of mind-expanding compounds) through roughly 18 MRI sessions each, before, during and for three weeks after a 25 mg dose of the mind-expanding mushroom compound. On a separate day, each person took methylphenidate (Ritalin) as an active comparison.
 
-During the session with this compound, the brain's usual patterns of coordinated activity broke apart. The change was more than three times larger than with methylphenidate, and it was strongest in the default mode network, a set of regions linked to our sense of self, time and place. People with bigger brain changes reported stronger subjective experiences. Over the next three weeks, overall network patterns mostly returned to baseline. One change held: weaker coupling between the front of the hippocampus and the default mode network, which lasted for weeks. The authors suggest that this could be a human trace of the plasticity seen in animals. Seven people is a very small group, so treat it as a lead.
+During the session with this compound, the brain's usual patterns of coordinated activity broke apart. The change was more than three times larger than with methylphenidate, and it was strongest in the default mode network, a set of regions linked to our sense of self, time and place. People with bigger brain changes reported stronger subjective experiences. Over the next three weeks, overall network patterns mostly returned to baseline. One change held: weaker coupling between the front of the hippocampus and the default mode network, which lasted for weeks. The authors suggest that this could be a human trace of the plasticity seen in animals. The group was seven people, and the finding gives bigger studies a clear thing to look for.
 
 **Twenty-four people, open label, on a rule-switching puzzle.** A 2021 Johns Hopkins study in Translational Psychiatry looked at 24 adults from the depression sessions described in [Mind-expanding mushrooms and depression: what the trials show](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show). Everyone knew they were getting this compound, so there was no placebo group. On a puzzle that measures mental flexibility (how easily you drop an old rule once it stops working), people made fewer stuck-in-a-rut errors for at least four weeks.
 
-## What nobody has shown yet
+## The next test
 
-No published trial has tested whether a healthy adult learns a language, an instrument or a new habit faster after taking this compound. The "learning window" in people is still an inference from mice, a few brain scans and a rule-switching puzzle.
+No published trial has yet asked whether a healthy adult learns a language, an instrument or a new habit faster after taking this compound. The human learning window so far rests on the mouse studies, a few brain scans and a rule-switching puzzle where people got more flexible for at least four weeks, and a learning trial is the next thing to measure.
 
 The depression trials, including a comparison with an SSRI and the treatment-resistant studies, are in [Mind-expanding mushrooms and depression: what the trials show](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show).
 

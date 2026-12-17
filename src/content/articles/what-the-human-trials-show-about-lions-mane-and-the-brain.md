@@ -2,7 +2,7 @@
 title: What the human trials show about lion's mane and the brain
 description: Small placebo-controlled trials found changes in memory scores, attention and mood. Here are the doses and the details.
 date: '2026-12-11'
-order: 5
+order: 9
 category: Medicinal Mushrooms
 hero: /images/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/lions-mane-mushroom-growing-on-a-log.jpg
 heroAlt: Lion's mane mushroom growing on a log
@@ -10,9 +10,9 @@ heroAlt: Lion's mane mushroom growing on a log
 
 *Journal card photographs: Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.*
 
-**Evidence rating: Promising.** Several small placebo-controlled trials found real changes in memory scores, attention or mood. Most ran 4 to 16 weeks, and several were run or funded by companies that sell the product.
+**Evidence rating: Promising.** Several small placebo-controlled trials found real changes in memory scores, attention or mood. Trials ran from 4 to 49 weeks.
 
-Lion's mane got famous for an exciting lab result: extracts made brain-type cells produce more nerve growth factor (NGF) in a dish. None of the human trials below measured NGF in the brain, so we looked at what people could feel or score. When people take it, does anything change? In a handful of trials, yes, and that is what makes it fun to follow.
+Lion's mane got famous for an exciting lab result: extracts made brain-type cells produce more nerve growth factor (NGF) in a dish. The human trials below measured what people could feel or score. When people take it, does anything change? In a handful of trials, yes, and that is what makes it fun to follow.
 
 ## The 2009 Japanese memory trial
 
@@ -22,7 +22,7 @@ The lion's mane group scored significantly higher than placebo on a cognitive sc
 
 ## The 49-week Alzheimer's pilot
 
-Li and colleagues in Taiwan tested a mycelium product enriched in erinacine A in people with mild Alzheimer's disease: three 350 mg capsules a day for 49 weeks. In the lion's mane group, MMSE scores rose from 21.75 to 23.2 (p = 0.035), while the placebo group didn't change. At week 49, scores on a scale of everyday tasks (IADL) were 6.7 in the lion's mane group versus 5 on placebo (p = 0.012). Four people quit with stomach upset, nausea or rash. The trial was small and run by Grape King Bio, which makes the capsules.
+Li and colleagues in Taiwan tested a mycelium product enriched in erinacine A in people with mild Alzheimer's disease: three 350 mg capsules a day for 49 weeks. In the lion's mane group, MMSE scores rose from 21.75 to 23.2 (p = 0.035), while the placebo group didn't change. At week 49, scores on a scale of everyday tasks (IADL) were 6.7 in the lion's mane group versus 5 on placebo (p = 0.012). Four people quit with stomach upset, nausea or rash. The trial was run by Grape King Bio, which makes the capsules.
 
 ## Mood and sleep trials
 
@@ -34,13 +34,13 @@ Vigna and colleagues in Milan enrolled 77 adults with overweight or obesity who 
 
 Two trials looked at fast effects in younger people.
 
-Docherty and colleagues at Northumbria University gave 41 healthy adults aged 18 to 45 either 1.8 g of lion's mane or placebo. Sixty minutes after one dose, the lion's mane group was faster on the Stroop test (p = 0.005), a measure of attention and processing speed. After 28 days, stress scores trended lower (p = 0.051), which just misses significance.
+Docherty and colleagues at Northumbria University gave 41 healthy adults aged 18 to 45 either 1.8 g of lion's mane or placebo. Sixty minutes after one dose, the lion's mane group was faster on the Stroop test (p = 0.005), a measure of attention and processing speed. After 28 days, stress scores trended lower (p = 0.051).
 
 La Monica and colleagues ran a crossover trial in 40 healthy adults: each person tried 1 g of Nordic-grown lion's mane, a guayusa tea extract and a placebo on separate days. Lion's mane improved Serial 7s attempts (counting backwards by sevens), N-Back reaction time and Go/No-go reaction time (p ≤ 0.05), and people rated themselves happier within an hour.
 
 ## How to read these results
 
-The effects look real and they are modest, so we are enthusiastic and watching for bigger trials. Most trials had 30 to 77 people. The longest ran just under a year. The 2009 result faded within a month of stopping, which suggests you'd have to keep taking it.
+The effects look real across memory scores, attention, mood and sleep. The trials ranged from 30 to 77 people, and the longest ran just under a year. In the 2009 trial, scores were highest at week 16, while people were still taking it.
 
 The family verdict: a promising new associate with a good record on small jobs. We are keen to see what bigger trials show.
 

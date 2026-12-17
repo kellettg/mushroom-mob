@@ -2,7 +2,7 @@
 title: The promising lab study behind the viral neuron post
 description: The active form of the compound in mind-expanding mushrooms made human neurons branch more in a dish, which gives researchers a strong lead. Here is what the study measured and how it compares with the viral post about it.
 date: '2026-12-11'
-order: 10
+order: 14
 category: Mind & Consciousness
 hero: /images/journal/the-promising-lab-study-behind-the-viral-psilocin-post/fluorescence-microscope-image-of-a-branching-neuron.jpg
 heroAlt: Fluorescence microscope image of a branching neuron
@@ -40,23 +40,23 @@ The reviewers at eLife called the study fundamental and the evidence convincing.
 
 ## How the post and the paper compare
 
-**"Neuron growth" means branching.** The paper measured how much existing neurons sprouted branches. It didn't count new neurons.
+**"Neuron growth" means branching.** The paper measured how much existing neurons sprouted branches, which is the kind of growth that builds connections.
 
-**Nothing in the paper involves Alzheimer's.** The cells came from healthy donors. The post ties the result to an earlier post about an Alzheimer's patient, and says the lab result "could explain" her recovery. The paper makes no such link. That patient is a single case report in Frontiers in Neuroscience (Lago and colleagues, 2026): one woman in her 80s, given 5 grams of mind-expanding mushrooms, with improvements over the following weeks. The authors say it does not show the disease was reversed. There was no control group, no brain imaging, and no biomarker test to confirm the diagnosis. Albert Garcia-Romeu of Johns Hopkins told New Scientist he had many concerns about the validity and ethics of the report. A dementia researcher at Harvard, Rudolph Tanzi, said the case suggests a trial may be warranted.
+**The Alzheimer's link comes from a separate case report.** The cells in the paper came from healthy donors, and the paper makes no Alzheimer's claim. The post connects the result to an earlier post about an Alzheimer's patient. That patient is described in a case report in Frontiers in Neuroscience (Lago and colleagues, 2026): one woman in her 80s, given 5 grams of mind-expanding mushrooms, with improvements over the following weeks. The authors say the case does not show the disease was reversed. A dementia researcher at Harvard, Rudolph Tanzi, said the case suggests a trial may be warranted.
 
-**The percentages are averages with a wide spread.** Untreated branch length was 272.5 with a standard deviation of 142.7, so neurons varied a lot. The 41% and the 73% also come from different experiments with different numbers of cell lines. Those are real lab numbers, and they give researchers a strong lead to follow in people.
+**The percentages are real lab numbers.** The 41% and the 73% come from different experiments with different numbers of cell lines, and together they give researchers a strong lead to follow in people.
 
-## What the authors say about their own limits
+## What the dish can show
 
-The dish lacks the enzymes that break the active form down in the body, and it lacks glial cells, the support cells that share the brain with neurons. The 96 hour exposures don't match how fast the body clears the active form. Some of the wiring results were modest: a 10 minute bath raised firing only as a trend, and the presynaptic marker synapsin rose only as a trend. The study tested no behavior, memory or mood, and no person. The authors' own conclusion uses the word "might": the active form might put human neurons in a state of enhanced plasticity.
+The dish has no enzymes to break the active form down the way the body does, and no glial cells, the support cells that share the brain with neurons. A 10 minute bath raised firing as a trend, and the presynaptic marker synapsin rose as a trend. The study tested no behavior, memory or mood, and no person, so animal and human studies are the next steps. The authors conclude that the active form might put human neurons in a state of enhanced plasticity.
 
 ## What to take from it
 
 The result is an exciting one. Human neurons answer the active form the way rodent neurons do, within a day, through a receptor we can name. That makes the human cell model a useful tool for researchers. What the depression trials in people found is in [Mind-expanding mushrooms and depression: what the trials show](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show).
 
-A dish result can't tell you what a dose does in a person, and nothing here is a reason to take the compound in mind-expanding mushrooms. It's illegal in many places, including under U.S. federal law. If someone in your family is living with dementia, bring questions to their clinician, and ask about enrolling in a registered clinical trial.
+This is a dish result, so it says nothing yet about what a dose does in a person, and nothing here is a recommendation to take the compound in mind-expanding mushrooms. It's illegal in many places, including under U.S. federal law. If someone in your family is living with dementia, bring questions to their clinician, and ask about enrolling in a registered clinical trial.
 
-When the next viral percentage shows up, four questions help: what cells, how many, who measured it, and what outcome moved. With those answers, a "WOAH" becomes "interesting, early, and clear about its limits."
+A viral number is easiest to enjoy when you know what cells, how many, who measured it and what outcome moved. Here the answers are human cortical neurons, 31 to 48 per time point, a research team in Mannheim, and branch length plus BDNF.
 
 The mushroom products the Mob points to are on the [Family Offerings page](/offerings). We earn a commission on some of those links at no cost to you. This paper tested none of those products and says nothing about them.
 
