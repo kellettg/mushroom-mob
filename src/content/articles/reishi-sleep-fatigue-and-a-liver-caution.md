@@ -1,8 +1,8 @@
 ---
 title: What the studies found about reishi, sleep and fatigue, plus a liver caution
-description: Small human trials looked at fatigue and well-being, and sleep is still waiting for human trials. We also cover why rare liver injury reports belong in the story.
+description: Small human trials found better fatigue scores, well-being and fitness measures with reishi, and sleep is the next thing to test in people. We also cover a liver caution.
 date: '2026-12-11'
-order: 8
+order: 12
 category: Medicinal Mushrooms
 hero: /images/journal/reishi-sleep-fatigue-and-a-liver-caution/glossy-red-and-orange-reishi-mushroom-on-pine-needles.jpg
 heroAlt: Glossy red and orange reishi mushroom on pine needles
@@ -10,9 +10,9 @@ heroAlt: Glossy red and orange reishi mushroom on pine needles
 
 *Journal card photographs: Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.*
 
-**Evidence rating:** Emerging for sleep in humans, with human trials still to come. Promising for fatigue and well-being, based on a few small placebo-controlled trials. Rare but serious liver injury has been reported with reishi powder.
+**Evidence rating:** Promising for fatigue and well-being, based on a few small placebo-controlled trials. Emerging for sleep, where rat studies are encouraging and human trials are the next step. Rare but serious liver injury has been reported with reishi powder.
 
-Reishi, also called lingzhi, turns up in bedtime teas and "sleep stacks." We didn't find a placebo-controlled human trial that measured sleep as its main outcome with reishi alone. The sleep idea comes from rat studies and tradition: in China, reishi has long been used as a calming herb for restlessness and insomnia.
+Reishi, also called lingzhi, turns up in bedtime teas and "sleep stacks." The sleep idea comes from rat studies and a long tradition: in China, reishi has been used as a calming herb for restlessness and insomnia. Human trials with sleep as the main outcome are still to come.
 
 What reishi does have is a set of small human trials where fatigue, mood or fitness improved, and that is the good news we cover here.
 
@@ -44,9 +44,9 @@ Two case reports can't tell us how often this happens, and it appears rare. The 
 
 ## How to read these results
 
-The fatigue and well-being trials are small, short and run in specific groups: people with neurasthenia, cancer patients, students, women with fibromyalgia. Each used a different product. None tested sleep directly.
+The fatigue and well-being trials ran in four different groups: people with neurasthenia, women with cancer-related fatigue, college students and women with fibromyalgia. Each used a different reishi product, and each group improved on its own measures.
 
-The family's view: reishi has earned a seat at the table for fatigue. Sleep is the next question for researchers to test in people, and until then a label shouldn't promise better sleep.
+The family's view: reishi has earned a seat at the table for fatigue. Sleep is the next question for researchers to test in people.
 
 ## Dose and preparation used
 

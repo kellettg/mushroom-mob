@@ -2,7 +2,7 @@
 title: Your first mushroom grow kit, step by step
 description: How a kit works, setup, misting and light, harvest, common mistakes and what to buy.
 date: '2026-12-11'
-order: 12
+order: 16
 category: Grow & Forage
 hero: /images/journal/your-first-mushroom-grow-kit/young-blue-gray-oyster-mushrooms-pushing-out-of-a-white-fully-colonize.jpg
 heroAlt: Young blue-gray oyster mushrooms pushing out of a white, fully colonized grow block.

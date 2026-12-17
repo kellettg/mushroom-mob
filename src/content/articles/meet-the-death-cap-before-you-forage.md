@@ -2,7 +2,7 @@
 title: Meet the death cap before you forage
 description: Safety first. If you think you or someone else ate a wild mushroom that might be toxic, call Poison Control at 1-800-222-1222 right away, even if nobody feels sick yet. Don't wait for symptoms.
 date: '2026-12-14'
-order: 3
+order: 7
 category: Grow & Forage
 hero: /images/journal/meet-the-death-cap-before-you-forage/hero-death-caps.jpg
 heroAlt: Two death cap mushrooms on a mossy forest floor, a young one with a rounded olive-green cap and an older one with a flat pale cap, white gills, a skirt on the stem, and a white cup at the base.
