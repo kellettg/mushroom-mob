@@ -29,6 +29,8 @@ const soonId = "signup-soon";
     class="signup-form"
     method={open ? newsletter.method : undefined}
     action={open ? newsletter.action : undefined}
+    data-sv-form={open ? newsletter.formId : undefined}
+    data-uid={open ? newsletter.uid : undefined}
   >
     <div>
       <label for={emailId}>Email address</label>

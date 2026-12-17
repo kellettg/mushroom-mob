@@ -96,13 +96,21 @@ for (const needle of [
 
 const newsletterSource = readFileSync("src/config/newsletter.ts", "utf8");
 const action = newsletterSource.match(/export const newsletterAction = "([^"]+)"/)?.[1];
+const formId = newsletterSource.match(/export const newsletterFormId = "([^"]+)"/)?.[1];
+const formUid = newsletterSource.match(/export const newsletterUid = "([^"]+)"/)?.[1];
 if (!action) fail("newsletterAction constant is missing from src/config/newsletter.ts");
+if (formId !== "10348749") fail(`newsletterFormId should be 10348749, got ${formId ?? "nothing"}`);
+if (formUid !== "e91ce60829") fail(`newsletterUid should be e91ce60829, got ${formUid ?? "nothing"}`);
 const signupOpen = /^https:\/\/app\.kit\.com\/forms\/\d+\/subscriptions$/.test(action ?? "");
 const privacy = "One note a month. Unsubscribe anytime. We never sell your email.";
+const cheatSheetOffer = "what human trials show, and what is still early lab research";
 if (home.includes("mushroom-mob.kit.com")) fail("Homepage still links the old Kit landing page");
 if (!home.includes(privacy)) fail("Homepage missing the privacy line");
+if (!home.includes(cheatSheetOffer)) fail("Homepage signup is missing the cheat sheet offer");
+if (!home.includes("Monthly Mushroom Mob updates")) fail("Homepage signup is missing monthly updates");
 if (!home.includes('type="email"')) fail("Homepage email field is missing type=email");
 if (!home.includes('name="email_address"')) fail("Homepage form is missing email_address");
+if (!home.includes("required")) fail("Homepage email field is missing required");
 if (!home.includes('for="newsletter-email"')) fail("Homepage email field is missing its label");
 if (!home.includes('href="/#newsletter"')) fail("Footer is missing the cheat sheet link");
 const linkLabels = (className) => {
@@ -131,14 +139,28 @@ if (merchHref("nav") !== shopUrl) {
 if (merchHref("footer-nav") !== shopUrl) {
   fail(`Footer Merch link points at ${merchHref("footer-nav") ?? "nothing"}`);
 }
+function signupForm(html) {
+  const forms = html.match(/<form\b[\s\S]*?<\/form>/g) ?? [];
+  return forms.find((form) => form.includes('name="email_address"')) ?? "";
+}
+
+const homeForm = signupForm(home);
+if (!homeForm) fail("Homepage signup form is missing");
 if (signupOpen) {
-  if (!home.includes(`action="${action}"`)) fail("Homepage form is missing the Kit action");
-  if (!home.includes('method="post"')) fail("Homepage form should POST");
+  if (!homeForm.includes(`action="${action}"`)) fail("Homepage form is missing the Kit action");
+  if (!homeForm.includes('method="post"')) fail("Homepage form should POST");
+  if (!homeForm.includes(`data-sv-form="${formId}"`)) fail("Homepage form is missing data-sv-form");
+  if (!homeForm.includes(`data-uid="${formUid}"`)) fail("Homepage form is missing data-uid");
+  if (!homeForm.includes('type="email"') || !homeForm.includes("required")) {
+    fail("Homepage email field is not a required email input");
+  }
+  if (!homeForm.includes('type="submit"')) fail("Homepage signup button does not submit");
+  if (homeForm.includes("disabled")) fail("Live signup form is still disabled");
   if (home.includes("Signup opens soon")) fail("Live form still says Signup opens soon");
 } else {
   if (!home.includes("Signup opens soon")) fail("Placeholder form should say Signup opens soon");
   if (action && home.includes(action)) fail("Placeholder Kit action was rendered");
-  if (!home.includes("disabled")) fail("Placeholder form should be disabled");
+  if (!homeForm.includes("disabled")) fail("Placeholder form should be disabled");
 }
 
 if (pages.some((path) => path.endsWith("/merch/index.html") || path.endsWith("/merch.html"))) {
@@ -153,20 +175,28 @@ else {
   const html = readFileSync(thanks, "utf8");
   if (!html.includes('name="robots" content="noindex"')) fail("Thanks page is missing noindex");
   if (!html.includes("Check your inbox to confirm")) fail("Thanks page missing headline");
-  if (!html.includes("/downloads/mushroom-evidence-cheat-sheet.pdf")) {
-    fail("Thanks page missing cheat sheet link");
+  if (!html.includes("gregory@mushroommob.org")) fail("Thanks page missing the confirmation sender");
+  if (!html.includes("Confirm your spot and grab the Mushroom Evidence Cheat Sheet")) {
+    fail("Thanks page missing the confirmation subject");
   }
-  if (!html.includes("/downloads/first-home-grow-checklist.pdf")) {
-    fail("Thanks page missing checklist link");
+  if (!html.includes("confirmation button")) fail("Thanks page missing the confirmation step");
+  if (!html.includes("Mushroom Evidence Cheat Sheet")) fail("Thanks page missing the cheat sheet");
+  if (!html.includes("within a minute") || !html.includes("spam") || !html.includes("promotions")) {
+    fail("Thanks page missing the spam or promotions note");
   }
+  if (!html.includes('href="/journal"')) fail("Thanks page missing the journal link");
+  if (html.includes("/downloads/")) fail("Thanks page still links a download");
   if (html.includes("<form")) fail("Thanks page should not include a signup form");
+  if (/grow checklist|First Home-Grow Checklist|first-home-grow-checklist/i.test(html)) {
+    fail("Thanks page still mentions the grow checklist");
+  }
 }
 
 for (const file of [
   "downloads/mushroom-evidence-cheat-sheet.pdf",
   "downloads/first-home-grow-checklist.pdf",
 ]) {
-  if (!existsSync(join(dist, file))) fail(`Missing ${file}`);
+  if (existsSync(join(dist, file))) fail(`Held download is still published: ${file}`);
 }
 
 const cheatSheetArticle = pages.find((path) => path.includes("what-the-human-trials-show"));
@@ -177,8 +207,21 @@ if (cheatSheetArticle) {
   if (!html.includes("Curious how strong the evidence is?")) {
     fail("Article is missing the cheat sheet signup");
   }
-  if (!html.includes("rating 8 popular mushrooms on the evidence from human studies")) {
+  if (!html.includes("10 popular mushrooms, what human trials show, and what is still early lab research")) {
     fail("Article signup is missing the cheat sheet blurb");
+  }
+  if (!html.includes("Monthly Mushroom Mob updates")) {
+    fail("Article signup is missing monthly updates");
+  }
+  const articleForm = signupForm(html);
+  if (signupOpen) {
+    if (!articleForm.includes(`action="${action}"`) || !articleForm.includes('method="post"')) {
+      fail("Article signup form is not posting to Kit");
+    }
+    if (!articleForm.includes(`data-sv-form="${formId}"`) || !articleForm.includes(`data-uid="${formUid}"`)) {
+      fail("Article signup form is missing Kit embed attributes");
+    }
+    if (articleForm.includes("disabled")) fail("Article signup form is still disabled");
   }
 }
 
@@ -199,6 +242,28 @@ else {
 }
 
 const allHtml = pages.map((path) => readFileSync(path, "utf8")).join("\n");
+for (const path of pages) {
+  const html = readFileSync(path, "utf8");
+  const form = signupForm(html);
+  if (!form) continue;
+  if (!signupOpen) continue;
+  if (!form.includes(`action="${action}"`) || !form.includes('method="post"')) {
+    fail(`Signup form is not posting to Kit on ${path}`);
+  }
+  if (!form.includes(`data-sv-form="${formId}"`) || !form.includes(`data-uid="${formUid}"`)) {
+    fail(`Signup form is missing Kit embed attributes on ${path}`);
+  }
+  if (!form.includes('type="submit"') || form.includes("disabled")) {
+    fail(`Signup form is not submittable on ${path}`);
+  }
+}
+if (/\/downloads\//.test(allHtml)) fail("Built site still links /downloads/");
+if (/first-home-grow-checklist|First Home-Grow Checklist|grow checklist/i.test(allHtml)) {
+  fail("Built site still mentions the held grow checklist");
+}
+if (allHtml.includes("Signup opens soon") && signupOpen) {
+  fail("A live page still says Signup opens soon");
+}
 if (allHtml.includes("mushroommob0c-20")) fail("Retired Amazon tag mushroommob0c-20 is present");
 if (allHtml.includes("rfsn=")) fail("Retired FreshCap affiliate code rfsn is present");
 if (allHtml.includes("if-cdn.com")) fail("Gamma iframe proxy was copied into the site");
