@@ -79,6 +79,7 @@ const home = readFileSync(join(dist, "index.html"), "utf8");
 for (const needle of [
   'rel="alternate" type="application/rss+xml"',
   'name="description"',
+  '<meta name="p:domain_verify" content="39c4b9ffb77fa9eb434c51d9dd2eeb71">',
   'property="og:image"',
   'name="twitter:image"',
   "Get the Mushroom Evidence Cheat Sheet",
