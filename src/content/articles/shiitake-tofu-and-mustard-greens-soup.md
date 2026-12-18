@@ -1,6 +1,6 @@
 ---
 title: Shiitake, tofu, and mustard greens soup
-description: This is a brothy, gingery bowl with a peppery bite from the mustard greens. Most of the flavor comes from a long simmer of onion, ginger, garlic, fresh shiitake stems and a small handful of dried shiitake. Once the broth is strained, the sliced caps, tofu and greens go in for a short finish.
+description: "A brothy, gingery soup. Dried shiitake, onion, ginger, and garlic simmer into the broth, then caps, tofu, and mustard greens finish the bowl."
 date: '2026-12-14'
 order: 6
 category: Kitchen

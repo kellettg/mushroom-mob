@@ -3,6 +3,8 @@ import { getCollection, getEntry } from "astro:content";
 import Base from "../../layouts/Base.astro";
 import ArticleCards from "../../components/ArticleCards.astro";
 import { sortArticles } from "../../lib/content";
+import { crumbsJsonLd, homeUrl } from "../../lib/jsonld";
+import { site } from "../../site";
 
 const home = await getEntry("pages", "home");
 const articles = sortArticles(await getCollection("articles"));
@@ -15,6 +17,10 @@ const lead = articles[0];
   image={lead?.data.hero}
   imageAlt={lead?.data.heroAlt}
   photoCredits={home?.data.photoCredits}
+  jsonLd={crumbsJsonLd([
+    { name: "Home", url: homeUrl() },
+    { name: "Journal", url: new URL("/journal", site.url).href },
+  ])}
 >
   <section class="section">
     <div class="wrap">

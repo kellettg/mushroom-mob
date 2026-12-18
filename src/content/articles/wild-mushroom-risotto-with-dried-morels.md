@@ -1,6 +1,6 @@
 ---
 title: Wild mushroom risotto with dried morels
-description: Dried morels steeped in boiling water turn the cooking broth dark and woodsy, while fresh porcini or cremini, pancetta, shallots, saffron, and Parmesan carry the pot to a glossy finish. Adapted from Ina Garten's Wild Mushroom Risotto.
+description: "Dried morels steep into a dark cooking broth, then fresh mushrooms, shallot, saffron, and Parmesan carry a wild mushroom risotto to a glossy finish."
 date: '2026-12-17'
 order: -4
 category: Kitchen

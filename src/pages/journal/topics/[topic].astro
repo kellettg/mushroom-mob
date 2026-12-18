@@ -1,0 +1,51 @@
+---
+import { getCollection, getEntry } from "astro:content";
+import Base from "../../../layouts/Base.astro";
+import ArticleCards from "../../../components/ArticleCards.astro";
+import { sortArticles } from "../../../lib/content";
+import { topicJsonLd } from "../../../lib/jsonld";
+import { topics } from "../../../lib/topics";
+
+export function getStaticPaths() {
+  return topics.map((topic) => ({
+    params: { topic: topic.slug },
+    props: { topic },
+  }));
+}
+
+const { topic } = Astro.props;
+const home = await getEntry("pages", "home");
+const articles = sortArticles(await getCollection("articles")).filter(
+  (article) => article.data.category === topic.name,
+);
+const lead = articles[0];
+---
+
+<Base
+  title={topic.name}
+  description={topic.description}
+  image={lead?.data.hero}
+  imageAlt={lead?.data.heroAlt}
+  photoCredits={home?.data.photoCredits}
+  jsonLd={topicJsonLd(topic, articles)}
+>
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">
+        <a href="/journal">The journal</a>
+      </p>
+      <h1>{topic.name}</h1>
+      <p class="deck">{topic.intro}</p>
+      {articles.length > 0 ? <ArticleCards articles={articles} /> : <p>Guides in this topic will show up here.</p>}
+      <p class="topic-back">
+        <a href="/journal">All articles</a>
+      </p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .topic-back {
+    margin: 1.4rem 0 0;
+  }
+</style>

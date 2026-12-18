@@ -1,6 +1,6 @@
 ---
 title: Growing shiitake on logs, step by step
-description: Cut hardwood logs in the dormant season, plug them with spawn, keep them shaded and damp, and in six to 18 months they start fruiting for years. A step-by-step guide from university extension guides and spawn suppliers.
+description: "Cut fresh hardwood logs in the dormant season, plug them with shiitake spawn, then keep the logs shaded and damp until they fruit for years."
 date: '2026-12-16'
 order: 2
 category: Grow & Forage

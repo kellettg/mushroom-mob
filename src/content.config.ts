@@ -5,6 +5,7 @@ const articles = defineCollection({
   loader: glob({ base: "./src/content/articles", pattern: "**/*.md" }),
   schema: z.object({
     title: z.string(),
+    seoTitle: z.string().optional(),
     description: z.string(),
     date: z.coerce.date(),
     order: z.number(),

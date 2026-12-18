@@ -1,6 +1,6 @@
 ---
 title: 'Offers you can''t refuse: the family''s picks'
-description: Three places the family actually sends people. Two extract shops that put fruiting-body content and beta-glucan numbers on the label. One membership community for education and guidance about mind-expanding mushrooms, in places where that work is legal.
+description: "Two fruiting-body extract shops that print beta-glucan numbers, and a membership for mind-expanding mushroom education where that work is legal."
 hero: /images/offerings/mushrooms.jpg
 heroAlt: Mushrooms
 ---

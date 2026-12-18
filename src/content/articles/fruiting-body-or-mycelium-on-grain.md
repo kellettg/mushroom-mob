@@ -1,5 +1,6 @@
 ---
 title: Fruiting body or mycelium on grain? The iodine test you can do at home
+seoTitle: "Fruiting body or mycelium on grain"
 description: A drop of iodine can show whether a powder carries starch from grain. It's a two-minute kitchen check, and it can't identify a mushroom or measure its beta-glucans.
 date: '2026-12-11'
 order: 10

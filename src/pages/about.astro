@@ -1,13 +1,24 @@
 ---
 import { getEntry, render } from "astro:content";
 import Base from "../layouts/Base.astro";
+import { crumbsJsonLd, homeUrl } from "../lib/jsonld";
+import { site } from "../site";
 
 const page = await getEntry("pages", "about");
 if (!page) throw new Error("Missing about page");
 const { Content } = await render(page);
 ---
 
-<Base title={page.data.title} description={page.data.description} image={page.data.hero} imageAlt={page.data.heroAlt}>
+<Base
+  title={page.data.title}
+  description={page.data.description}
+  image={page.data.hero}
+  imageAlt={page.data.heroAlt}
+  jsonLd={crumbsJsonLd([
+    { name: "Home", url: homeUrl() },
+    { name: "About", url: new URL("/about", site.url).href },
+  ])}
+>
   <section class="section">
     <div class="wrap prose">
       <Content />

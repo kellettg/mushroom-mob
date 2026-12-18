@@ -72,6 +72,11 @@ for (const slug of [
   "/journal/why-maitake-makes-people-dance",
   "/journal/grow-wine-caps-in-a-bed-of-wood-chips",
   "/journal/hunting-morels-and-cooking-them-right",
+  "/journal/topics/medicinal-mushrooms",
+  "/journal/topics/grow-and-forage",
+  "/journal/topics/kitchen",
+  "/journal/topics/mind-and-consciousness",
+  "/journal/topics/books",
   "/offerings",
   "/reading-list",
   "/about",
@@ -125,13 +130,27 @@ if (!home.includes('name="email_address"')) fail("Homepage form is missing email
 if (!home.includes("required")) fail("Homepage email field is missing required");
 if (!home.includes('for="newsletter-email"')) fail("Homepage email field is missing its label");
 if (!home.includes('href="/#newsletter"')) fail("Footer is missing the cheat sheet link");
-const linkLabels = (className) => {
-  const block = home.match(new RegExp(`<nav class="${className}"[\\s\\S]*?<\\/nav>`));
-  if (!block) return [];
-  return [...block[0].matchAll(/<a\b[^>]*>([^<]*)<\/a>/g)].map((match) => match[1].trim());
-};
-const headerLabels = linkLabels("nav");
-const footerLabels = linkLabels("footer-nav");
+const decode = (value) =>
+  value.replace(/&#39;/g, "'").replace(/&#x27;/g, "'").replace(/&amp;/g, "&").replace(/&quot;/g, '"');
+const anchorLabels = (html) =>
+  [...html.matchAll(/<a\b[^>]*>([^<]*)<\/a>/g)].map((match) => decode(match[1].trim()));
+const headerNav = home.match(/<nav class="nav"[\s\S]*?<\/nav>/)?.[0] ?? "";
+const footerNav = home.match(/<nav class="footer-nav"[\s\S]*?<\/nav>/)?.[0] ?? "";
+const journalMenu = headerNav.match(/<ul\b[^>]*class="journal-menu"[^>]*>[\s\S]*?<\/ul>/)?.[0] ?? "";
+const headerLabels = anchorLabels(journalMenu ? headerNav.replace(journalMenu, "") : headerNav);
+const footerLabels = anchorLabels(footerNav);
+const menuLabels = anchorLabels(journalMenu);
+const expectedMenu = [
+  "All articles",
+  "Medicinal Mushrooms",
+  "Grow & Forage",
+  "Kitchen",
+  "Mind & Consciousness",
+  "Books",
+];
+if (menuLabels.join("|") !== expectedMenu.join("|")) {
+  fail(`Journal menu is [${menuLabels.join(", ")}]`);
+}
 if (headerLabels.length === 0) fail("Header nav is missing");
 if (headerLabels.join("|") !== footerLabels.join("|")) {
   fail(`Footer nav [${footerLabels.join(", ")}] does not match header [${headerLabels.join(", ")}]`);
@@ -293,6 +312,127 @@ if (!readFileSync(join(dist, "admin/index.html"), "utf8").includes("sveltia-cms.
 if (!readFileSync(join(dist, "admin/config.yml"), "utf8").includes("name: github")) {
   fail("CMS config is missing the GitHub backend");
 }
+
+if (!home.includes('href="https://x.com/TheMushroomMob"')) {
+  fail("Homepage footer is missing the X link");
+}
+const homeTitle = home.match(/<title>([^<]*)<\/title>/)?.[1] ?? "";
+if (homeTitle !== "Mushroom Mob: the family business is your health") {
+  fail(`Homepage title is "${homeTitle}"`);
+}
+if ((homeTitle.match(/Mushroom Mob/g) ?? []).length !== 1) {
+  fail("Homepage title still repeats the brand");
+}
+
+function jsonLd(html) {
+  return html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1] ?? "";
+}
+
+for (const path of pages) {
+  if (!path.includes("/journal/")) continue;
+  const html = readFileSync(path, "utf8");
+  const title = decode(html.match(/<title>([^<]*)<\/title>/)?.[1] ?? "");
+  const description = decode(html.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? "");
+  if (!title) fail(`Missing title on ${path}`);
+  if (title.length > 70) fail(`Title is ${title.length} characters: ${title}`);
+  if (!description) fail(`Missing description on ${path}`);
+  if (description.length > 165) fail(`Description is ${description.length} characters on ${path}`);
+  if (description.startsWith("Safety first")) {
+    fail(`Search description still leads with the safety notice on ${path}`);
+  }
+}
+
+for (const slug of ["how-to-recognize-chanterelles", "meet-the-death-cap-before-you-forage"]) {
+  const file = pages.find((path) => path.includes(slug));
+  if (!file) fail(`Missing ${slug}`);
+  else if (!readFileSync(file, "utf8").includes("1-800-222-1222")) {
+    fail(`Poison Control notice missing from the body of ${slug}`);
+  }
+}
+const morelPage = pages.find((path) => path.includes("hunting-morels-and-cooking-them-right"));
+if (!morelPage || !readFileSync(morelPage, "utf8").includes("Cook every morel")) {
+  fail("Morel article lost the cooking guidance");
+}
+
+const css = readFileSync("src/styles/global.css", "utf8");
+if (
+  !css.includes(
+    ".video-frame {\n  margin: 1.2rem 0 0.6rem;\n  aspect-ratio: 16 / 9;\n  background: #000;",
+  )
+) {
+  fail("Homepage video frame size changed");
+}
+
+if (!robots.includes("User-agent: *") || !robots.includes("Allow: /") || robots.includes("Disallow")) {
+  fail("robots.txt no longer welcomes every crawler");
+}
+if (/GPTBot|ClaudeBot|Google-Extended|PerplexityBot|CCBot|Applebot/.test(robots)) {
+  fail("robots.txt names an AI crawler");
+}
+
+const lionsHtml = readFileSync(article, "utf8");
+const lionsLd = jsonLd(lionsHtml);
+if (!lionsLd.includes('"@type":"Article"')) fail("Lion's mane article is missing Article JSON-LD");
+if (!lionsLd.includes('"datePublished":"2026-12-11"')) fail("Lion's mane datePublished is missing");
+if (lionsLd.includes("dateModified")) fail("Article JSON-LD invented a dateModified");
+if (!lionsLd.includes('"author":{"@type":"Organization","name":"Mushroom Mob"')) {
+  fail("Article author is not the Mushroom Mob organization");
+}
+if (lionsHtml.includes("<time")) fail("A visible date was added to an article");
+
+function expectRecipe(slug, time, ingredient) {
+  const file = pages.find((path) => path.includes(slug));
+  if (!file) {
+    fail(`Missing recipe page ${slug}`);
+    return;
+  }
+  const html = readFileSync(file, "utf8");
+  const data = jsonLd(html);
+  if (!data.includes('"@type":"Recipe"')) fail(`${slug} is missing Recipe JSON-LD`);
+  if (!data.includes(`"totalTime":"${time}"`)) fail(`${slug} recipe time is not ${time}`);
+  if (!data.includes(ingredient)) fail(`${slug} recipe JSON-LD is missing an ingredient from the page`);
+  if (!html.includes(ingredient)) fail(`${slug} page is missing ${ingredient}`);
+  if (data.includes("dateModified")) fail(`${slug} recipe invented a dateModified`);
+}
+expectRecipe("wild-mushroom-risotto-with-dried-morels", "PT1H15M", "1 ounce dried morel mushrooms");
+expectRecipe("shiitake-tofu-and-mustard-greens-soup", "PT1H45M", "14 oz firm tofu");
+expectRecipe(
+  "seared-oyster-mushrooms-with-garlic-and-onion",
+  "PT20M",
+  "8 oz (225 g) oyster mushrooms",
+);
+
+const topicPage = pages.find((path) => path.includes("medicinal-mushrooms"));
+if (!topicPage) fail("Medicinal Mushrooms topic page was not built");
+else {
+  const html = readFileSync(topicPage, "utf8");
+  const data = jsonLd(html);
+  if (!data.includes('"@type":"CollectionPage"')) fail("Topic page is missing CollectionPage JSON-LD");
+  if (!html.includes("What the human trials show about lion")) {
+    fail("Medicinal topic page is missing its lion's mane card");
+  }
+  if (!html.includes('href="/journal/topics/medicinal-mushrooms"')) {
+    fail("Medicinal topic label does not link to the topic page");
+  }
+}
+
+const llmsPath = join(dist, "llms.txt");
+if (!existsSync(llmsPath)) fail("llms.txt was not built");
+else {
+  const llms = readFileSync(llmsPath, "utf8");
+  if (!llms.startsWith("# Mushroom Mob")) fail("llms.txt is missing the site name");
+  if (!llms.includes("https://mushroommob.org/journal/topics/grow-and-forage")) {
+    fail("llms.txt is missing a topic URL");
+  }
+  if (!llms.includes("https://mushroommob.org/journal/what-the-human-trials-show-about-lions-mane-and-the-brain")) {
+    fail("llms.txt is missing a journal URL");
+  }
+  if (llms.includes("amatoxins account for more than 90 percent")) {
+    fail("llms.txt includes article body text");
+  }
+  if (llms.length > 20000) fail(`llms.txt is ${llms.length} characters`);
+}
+if (sitemap.includes("/llms.txt")) fail("Sitemap includes llms.txt");
 
 if (failures.length) {
   console.error(failures.join("\n"));

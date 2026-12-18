@@ -1,6 +1,6 @@
 ---
 title: Why maitake makes people dance
-description: 'Evidence rating: Promising. Small human trials of maitake extracts found measurable immune changes, fewer severe side effects during chemoradiotherapy for throat cancers, and ovulation in women with PCOS. In 2026, older adults who ate bread made with one maitake strain scored better on a memory test. This is research reporting, and it is not treatment advice.'
+description: "Promising evidence. Small human trials of maitake extracts found immune changes, and a 2026 study of older adults tracked scores on a memory test."
 date: '2026-12-17'
 order: -3
 category: Medicinal Mushrooms

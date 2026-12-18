@@ -18,6 +18,9 @@ const { photoCredits } = Astro.props;
     <nav class="footer-subnav" aria-label="Newsletter">
       <a href={newsletterLink.href}>{newsletterLink.label}</a>
     </nav>
+    <nav class="footer-social" aria-label="Social">
+      <a href="https://x.com/TheMushroomMob" rel="noopener noreferrer">Mushroom Mob on X</a>
+    </nav>
     <p class="fine">
       Contact: <a href={`mailto:${site.email}`}>{site.email}</a>
     </p>
@@ -51,6 +54,19 @@ const { photoCredits } = Astro.props;
   }
 
   .footer-subnav a:hover {
+    color: var(--orange);
+  }
+
+  .footer-social {
+    margin: 0 0 0.9rem;
+  }
+
+  .footer-social a {
+    color: var(--muted);
+    text-decoration: none;
+  }
+
+  .footer-social a:hover {
     color: var(--orange);
   }
 </style>
