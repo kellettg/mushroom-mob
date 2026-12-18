@@ -15,7 +15,7 @@ The Mushroom Mob is an open source hub for all things mushroom. We're a small co
 
 We lead with human trials. When the evidence comes from mice or a dish, we say so, and we share why researchers are excited about it.
 
-## How the site makes money
+## How the site sustains itself
 
 Some links on the Offerings and Reading List pages are affiliate links to brands we'd use ourselves. If you buy through one, a little comes back to keep the site going. No brand pays for a spot in the journal.
 
