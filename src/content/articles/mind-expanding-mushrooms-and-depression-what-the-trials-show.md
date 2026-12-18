@@ -1,16 +1,16 @@
 ---
-title: 'Mind-expanding mushrooms and depression: what the trials show'
-seoTitle: "Mind-expanding mushrooms and depression"
+title: 'Psychoactive mushrooms and depression: what the trials show'
+seoTitle: "Psychoactive mushrooms and depression"
 description: 'Evidence rating: Promising. Randomized trials have followed depression scores for weeks to a year after supervised sessions, and several found larger drops than a waiting list, a niacin capsule, or a very small dose. This is not an approved medicine.'
 seoDescription: "Promising evidence. Randomized trials followed depression scores for weeks to a year after supervised sessions. This is not an approved medicine."
 date: '2026-12-15'
 order: 4
 category: Mind & Consciousness
-hero: /images/journal/can-psilocybin-reopen-a-learning-window/hero-liberty-cap-in-grass.jpg
-heroAlt: A single small brown mushroom with a pointed cap, standing in green grass.
+hero: /images/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show/psilocybe-cubensis-in-grass.jpg
+heroAlt: Psilocybe cubensis mushrooms with golden-brown caps in green grass, one lying on its side to show dark gills.
 ---
 
-*A small brown mushroom with a pointed cap, one of the most widespread mind-expanding mushrooms. Photo: Lukas from London, CC BY-SA 2.0, via Wikimedia Commons.*
+*Psilocybe cubensis in grass at Coyopolan, Veracruz, Mexico. Photo: Alan Rockefeller, CC BY-SA 3.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cubensis.natural.habitat-2.jpg).*
 
 **Evidence rating: Promising.** Randomized trials have followed depression scores for weeks to a year after supervised sessions with a compound from mind-expanding mushrooms. Several found larger drops than a waiting list, a niacin capsule, or a very small dose of the same compound. In the comparison with an SSRI, both treatments lowered depression scores, and response and remission rates were higher with the mushroom compound. This is not an approved medicine.
 
