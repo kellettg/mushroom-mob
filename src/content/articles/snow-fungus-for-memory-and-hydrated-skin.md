@@ -9,7 +9,7 @@ hero: /images/journal/snow-fungus-for-memory-and-hydrated-skin/snow-fungus-treme
 heroAlt: A translucent, ruffled white cluster of wild snow fungus (Tremella fuciformis) growing on a dark mossy hardwood log beside small orange bracket fungi and pale green lichen.
 ---
 
-*Wild snow fungus (Tremella fuciformis) on a mossy log. Photo: bloodworm (via Mushroom Observer), CC BY-SA 3.0, via Wikimedia Commons.*
+*Wild snow fungus (Tremella fuciformis) on a mossy log. bloodworm, CC BY-SA 3.0.*
 
 **Evidence rating: Promising.** In an eight-week randomized, double-blind, placebo-controlled trial of 75 adults with subjective memory complaints, daily snow fungus extract significantly improved short-term memory, executive function, and self-reported memory scores compared with placebo. On the skin side, laboratory studies in human skin cells and a 2024 mouse study show strong moisture-binding and wound-healing activity, though dedicated human dermatology trials are still ahead. For educational purposes only. Nothing here is medical advice.
 
@@ -56,4 +56,4 @@ For educational purposes only. Nothing here is medical advice.
 5. Wolosik K, et al. *Tremella fuciformis* extract evokes similar effect as hyaluronic acid on wound healing but through different mechanisms in human dermal fibroblasts. *Molecules*. 2026;31(13). [https://pubmed.ncbi.nlm.nih.gov/42451721/](https://pubmed.ncbi.nlm.nih.gov/42451721/)
 6. Uberti F, et al. Absorption, stability, and bioactivity of fungal-derived hyaluronic acid from *Tremella fuciformis* in a sequential in vitro multi-barrier model. *Foods*. 2026;15(7). [https://pubmed.ncbi.nlm.nih.gov/41976431/](https://pubmed.ncbi.nlm.nih.gov/41976431/)
 7. Wang Y, et al. Comparative transcriptome analyses and CRISPR/Cas9-mediated functional study of *Tfsdh1* reveal insights into the interaction between *Tremella fuciformis* and *Annulohypoxylon stygium*. *Front Microbiol*. 2025. [https://pubmed.ncbi.nlm.nih.gov/41602764/](https://pubmed.ncbi.nlm.nih.gov/41602764/)
-8. Photo credit: *Tremella fuciformis* by bloodworm (Mushroom Observer), CC BY-SA 3.0, via Wikimedia Commons: [https://commons.wikimedia.org/wiki/File:2012-02-27_Tremella_fuciformis_Berk_201457.jpg](https://commons.wikimedia.org/wiki/File:2012-02-27_Tremella_fuciformis_Berk_201457.jpg)
+8. bloodworm, CC BY-SA 3.0.

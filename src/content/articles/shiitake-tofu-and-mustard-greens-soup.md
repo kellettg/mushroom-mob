@@ -9,7 +9,7 @@ hero: /images/journal/shiitake-tofu-and-mustard-greens-soup/hero-fresh-shiitake.
 heroAlt: A big pile of fresh shiitake mushrooms with tan-brown caps, some flipped to show their pale gills, and thick pale stems.
 ---
 
-*Fresh shiitake. Pull off the stems and save them for the broth. Photo: Fumikas Sagisavas, CC0, via Wikimedia Commons.*
+*Fresh shiitake. Pull off the stems and save them for the broth. Fumikas Sagisavas, CC0.*
 
 This is a brothy, gingery bowl with a peppery bite from the mustard greens. Most of the flavor comes from a long simmer of onion, ginger, garlic, fresh shiitake stems and a small handful of dried shiitake. Once the broth is strained, the sliced caps, tofu and greens go in for a short finish.
 
@@ -45,7 +45,7 @@ The recipe is adapted from ["Shiitake, Tofu, and Mustard Greens Soup" by Nicole 
 
 ![A pile of dried shiitake mushrooms with wrinkled brown caps, some turned over to show golden-tan gills and short pale stems.](/images/journal/shiitake-tofu-and-mustard-greens-soup/inline-dried-shiitake.jpg)
 
-*Dried shiitake. This recipe uses half an ounce to flavor the broth, and the pieces are strained out before serving. Photo: Imacat, CC BY 4.0, via Wikimedia Commons.*
+*Dried shiitake. This recipe uses half an ounce to flavor the broth, and the pieces are strained out before serving. Imacat, CC BY 4.0.*
 
 ## A note on cooking shiitake thoroughly
 

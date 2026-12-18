@@ -9,7 +9,7 @@ heroAlt: Plate of stir-fried oyster mushrooms with sliced onion.
 pinImage: /images/journal/seared-oyster-mushrooms-with-garlic-and-onion/cluster-of-fresh-oyster-mushrooms-with-gray-white-caps-and-pale-gills.jpg
 ---
 
-Photo: Hyeon-Jeong Suk, CC BY 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Neutaribokkeum_(stir-fried_oyster_mushrooms).jpg)
+Hyeon-Jeong Suk, CC BY 2.0
 
 Twenty minutes, one pan, and a handful of ingredients. Oyster mushrooms tear into soft, meaty strips that brown quickly, and they take on garlic and soy sauce well. Serve them over rice, on toast, or straight from the skillet.
 
@@ -33,7 +33,7 @@ You can find oysters at most grocery stores and farmers markets, and you can gro
 
 *Fresh oyster mushrooms. Look for firm, dry caps with no slime.*
 
-Photo: Zinnmann, CC BY-SA 3.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20210719_Pleurotus_ostreatus_001-016.jpg)
+Zinnmann, CC BY-SA 3.0
 
 ## How to make it
 

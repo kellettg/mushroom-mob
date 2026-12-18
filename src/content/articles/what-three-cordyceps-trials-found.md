@@ -8,7 +8,7 @@ hero: /images/journal/what-three-cordyceps-trials-found/orange-cordyceps-militar
 heroAlt: Orange Cordyceps militaris fruiting bodies
 ---
 
-*Journal card photographs: Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.*
+*Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.*
 
 **Evidence rating: Promising.** A few small placebo-controlled trials found measurable gains in exercise threshold, VO2max, time to exhaustion or blood markers, in older adults, young adults, distance runners and men training at altitude.
 

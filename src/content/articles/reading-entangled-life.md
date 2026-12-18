@@ -8,7 +8,7 @@ hero: /images/journal/reading-entangled-life/hero-honey-fungus.jpg
 heroAlt: A cluster of honey fungus mushrooms with tan, scaly caps and sturdy stems growing from leaf litter on a forest floor.
 ---
 
-*Honey fungus (Armillaria). Sheldrake's introduction describes the giant Oregon honey fungus, one of the largest living organisms known. Photo: George Chernilevsky, public domain, via Wikimedia Commons.*
+*Honey fungus (Armillaria). Sheldrake's introduction describes the giant Oregon honey fungus, one of the largest living organisms known. George Chernilevsky, public domain.*
 
 This is the first piece in our Books arc for the Journal, a series of reader's guides to mushroom books.
 
@@ -47,7 +47,7 @@ In The Guardian (August 27, 2020), the critic Richard Kerridge called it a "door
 
 ![White, branching threads of mycelium spreading in fans and fine strands across dark, damp leaf litter and decaying wood.](/images/journal/reading-entangled-life/inline-mycelium-on-beech-leaves.jpg)
 
-*Mycelium spreading through leaf litter. Photo: Rosser1954, CC BY-SA 4.0, via Wikimedia Commons, cropped.*
+*Mycelium spreading through leaf litter. Rosser1954, CC BY-SA 4.0, cropped.*
 
 ## The wood wide web and the field research
 
