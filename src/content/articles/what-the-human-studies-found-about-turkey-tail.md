@@ -1,6 +1,7 @@
 ---
 title: What the human studies found about turkey tail
-description: "Promising evidence. Pooled trials of PSK, a turkey tail extract used with cancer treatment in Japan, found better survival. This is research reporting."
+description: 'Evidence rating: Promising. Japan has given a turkey tail extract called PSK alongside cancer treatment since the mid-1970s, and pooled randomized trials covering thousands of patients found better survival when it was added. Smaller trials looked at immune cells and gut bacteria. This is research reporting, and it is not treatment advice.'
+seoDescription: "Promising evidence. Pooled trials of PSK, a turkey tail extract used with cancer treatment in Japan, found better survival. This is research reporting."
 date: '2026-12-16'
 order: 0
 category: Medicinal Mushrooms

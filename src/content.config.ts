@@ -7,6 +7,7 @@ const articles = defineCollection({
     title: z.string(),
     seoTitle: z.string().optional(),
     description: z.string(),
+    seoDescription: z.string().optional(),
     date: z.coerce.date(),
     order: z.number(),
     category: z.string(),

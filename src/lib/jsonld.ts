@@ -58,12 +58,13 @@ export function articleJsonLd(article: Article) {
   if (topic) crumbs.push({ name: topic.name, url: new URL(topicHref(topic.slug), site.url).href });
   crumbs.push({ name: article.data.title, url });
 
+  const summary = article.data.seoDescription || article.data.description;
   const image = new URL(article.data.hero, site.url).href;
   const graph: Record<string, unknown>[] = [
     {
       "@type": "Article",
       headline: article.data.title,
-      description: article.data.description,
+      description: summary,
       image,
       author: author(),
       publisher: publisher(),
@@ -78,7 +79,7 @@ export function articleJsonLd(article: Article) {
     graph.push({
       "@type": "Recipe",
       name: article.data.title,
-      description: article.data.description,
+      description: summary,
       image,
       author: author(),
       datePublished: isoDate(article.data.date),

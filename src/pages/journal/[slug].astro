@@ -26,7 +26,7 @@ const topic = topicByName(article.data.category);
 <Base
   title={article.data.title}
   seoTitle={article.data.seoTitle}
-  description={article.data.description}
+  description={article.data.seoDescription || article.data.description}
   image={article.data.hero}
   imageAlt={article.data.heroAlt}
   type="article"

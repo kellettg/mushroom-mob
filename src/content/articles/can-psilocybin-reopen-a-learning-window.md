@@ -1,7 +1,8 @@
 ---
 title: Can a compound from mind-expanding mushrooms reopen a learning window?
 seoTitle: "Can a mushroom compound reopen learning?"
-description: "Emerging evidence. Mouse studies and two small human brain studies found changes lasting weeks after a compound from mind-expanding mushrooms."
+description: 'Evidence rating: Emerging. Mouse studies showed a compound from mind-expanding mushrooms reopening a learning window, and two small human brain studies (7 people and 24 people) found changes that lasted for weeks after one or two doses. Testing skill learning in healthy adults is the next step.'
+seoDescription: "Emerging evidence. Mouse studies and two small human brain studies found changes lasting weeks after a compound from mind-expanding mushrooms."
 date: '2026-12-14'
 order: 5
 category: Mind & Consciousness

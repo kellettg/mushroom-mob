@@ -1,6 +1,7 @@
 ---
 title: Grow wine caps in a bed of wood chips
-description: "Layer wine cap spawn between hardwood chips or straw, keep the bed damp, and the first fruiting can show up in about two months and return for years."
+description: Spread spawn between layers of hardwood chips or straw, keep the bed damp, and wine caps can fruit in as little as two months and keep coming back for years. A step-by-step guide from spawn growers and a three-year farm study.
+seoDescription: "Layer wine cap spawn between hardwood chips or straw, keep the bed damp, and the first fruiting can show up in about two months and return for years."
 date: '2026-12-17'
 order: -2
 category: Grow & Forage

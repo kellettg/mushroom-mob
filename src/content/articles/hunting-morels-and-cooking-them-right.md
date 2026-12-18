@@ -1,6 +1,7 @@
 ---
 title: Hunting morels and cooking them right
-description: "Where morels come up in the West, how a lengthwise slice sets them apart from false morels and verpas, and why every morel goes in a hot pan."
+description: Where morels come up in the West, how slicing one in half tells it apart from false morels and verpas, and why every morel goes in a hot pan before it goes in your mouth. Drawn from MushroomExpert, a CDC outbreak report, a Michigan poison center study and Forest Service rules.
+seoDescription: "Where morels come up in the West, how a lengthwise slice sets them apart from false morels and verpas, and why every morel goes in a hot pan."
 date: '2026-12-17'
 order: -1
 category: Grow & Forage

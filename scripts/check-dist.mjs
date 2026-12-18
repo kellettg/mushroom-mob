@@ -349,6 +349,31 @@ for (const slug of ["how-to-recognize-chanterelles", "meet-the-death-cap-before-
     fail(`Poison Control notice missing from the body of ${slug}`);
   }
 }
+const snowBlurb =
+  "Evidence rating: Promising. In an eight-week double-blind human trial of 75 adults with memory complaints";
+const snowSearch =
+  "Promising evidence. An eight-week trial of 75 adults found better memory scores with snow fungus, and lab work points toward skin hydration.";
+if (!home.includes(snowBlurb)) fail("Homepage card lost the original snow fungus blurb");
+const journalIndex = pages.find((path) => path.endsWith("/journal/index.html") || path.endsWith("/journal.html"));
+if (!journalIndex || !readFileSync(journalIndex, "utf8").includes(snowBlurb)) {
+  fail("Journal card lost the original snow fungus blurb");
+}
+if (!rss.includes(snowBlurb)) fail("RSS lost the original snow fungus description");
+const snowPage = pages.find((path) => path.includes("snow-fungus-for-memory-and-hydrated-skin"));
+if (!snowPage) fail("Snow fungus article was not built");
+else {
+  const snowHtml = readFileSync(snowPage, "utf8");
+  const snowMeta = decode(snowHtml.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? "");
+  if (snowMeta !== snowSearch) fail(`Snow fungus search description is "${snowMeta}"`);
+  const snowLd = jsonLd(snowHtml);
+  if (!snowLd.includes(snowSearch)) fail("Snow fungus structured data is missing the short description");
+  if (snowLd.includes("double-blind")) fail("Snow fungus structured data uses the card blurb");
+}
+const topicCards = pages.find((path) => path.includes("medicinal-mushrooms"));
+if (!topicCards || !readFileSync(topicCards, "utf8").includes(snowBlurb)) {
+  fail("Topic page card lost the original snow fungus blurb");
+}
+
 const morelPage = pages.find((path) => path.includes("hunting-morels-and-cooking-them-right"));
 if (!morelPage || !readFileSync(morelPage, "utf8").includes("Cook every morel")) {
   fail("Morel article lost the cooking guidance");
