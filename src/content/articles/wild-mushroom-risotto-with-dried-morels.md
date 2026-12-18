@@ -11,7 +11,7 @@ heroAlt: A slate-blue ceramic bowl of creamy golden mushroom risotto topped with
 
 *Creamy mushroom risotto topped with browned mushrooms and thyme. Photo: spurekar, CC BY 2.0, via Wikimedia Commons.*
 
-Most mushroom risottos rely on fresh mushrooms for their flavor, so the rice itself tastes mild. Steeping an ounce of dried morels in boiling water fixes that in half an hour. You strain out the grit, pour that dark amber soaking liquid straight into your simmering stock, and suddenly every single grain of Arborio rice cooks in mushroom tea.
+Fresh mushrooms give this risotto its flavor and bite. The soaking liquid from dried morels does something extra, seasoning the rice itself as it cooks. Steeping an ounce of dried morels in boiling water fixes that in half an hour. You strain out the grit, pour that dark amber soaking liquid straight into your simmering stock, and suddenly every single grain of Arborio rice cooks in mushroom tea.
 
 This recipe is adapted from ["Wild Mushroom Risotto" by Ina Garten](https://www.foodnetwork.com/recipes/ina-garten/wild-mushroom-risotto-recipe-1920717) (originally published in *Barefoot Contessa Back to Basics*, Clarkson Potter, 2008). The ingredient proportions follow hers, while our notes and cooking steps are written in our own words.
 
