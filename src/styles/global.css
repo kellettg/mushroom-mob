@@ -195,24 +195,9 @@ h3 {
   border: 0;
 }
 
-.home-photo,
 .home-video {
   width: min(1100px, calc(100% - 2rem));
   margin-inline: auto;
-}
-
-.home-photo {
-  padding-top: 0;
-  padding-bottom: 1.5rem;
-}
-
-.home-photo img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.home-video {
   padding-top: 0;
   text-align: center;
 }
