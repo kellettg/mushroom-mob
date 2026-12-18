@@ -1,13 +1,13 @@
 ---
-title: Can a compound from mind-expanding mushrooms reopen a learning window?
+title: Can a compound from psychoactive mushrooms reopen a learning window?
 seoTitle: "Can a mushroom compound reopen learning?"
-description: 'Evidence rating: Emerging. Mouse studies showed a compound from mind-expanding mushrooms reopening a learning window, and two small human brain studies (7 people and 24 people) found changes that lasted for weeks after one or two doses. Testing skill learning in healthy adults is the next step.'
-seoDescription: "Emerging evidence. Mouse studies and two small human brain studies found changes lasting weeks after a compound from mind-expanding mushrooms."
+description: 'Evidence rating: Emerging. Mouse studies showed a compound from psychoactive mushrooms reopening a learning window, and two small human brain studies (7 people and 24 people) found changes that lasted for weeks after one or two doses. Testing skill learning in healthy adults is the next step.'
+seoDescription: "Emerging evidence. Mouse studies and two small human brain studies found changes lasting weeks after a compound from psychoactive mushrooms."
 date: '2026-12-14'
 order: 5
 category: Mind & Consciousness
 hero: /images/journal/can-psilocybin-reopen-a-learning-window/hero-liberty-cap-in-grass.jpg
-heroAlt: A single small brown mushroom with a pointed cap, standing in green grass.
+heroAlt: A liberty cap (Psilocybe semilanceata) with a pointed brown cap, standing in green grass.
 ---
 
 *A small brown mushroom with a pointed cap, one of the most widespread mind-expanding mushrooms. Photo: Lukas from London, CC BY-SA 2.0, via Wikimedia Commons.*
