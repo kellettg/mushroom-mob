@@ -1,6 +1,6 @@
 ---
 title: About
-description: The Mushroom Mob is an open source hub for all things mushroom. We're a small collective of people and organizations exploring and sharing the ways fungi make life better.
+description: "An open source hub for mushrooms, from a small collective exploring and sharing the ways fungi make life better in the kitchen and the woods."
 hero: /images/home/brown-mushrooms-on-a-forest-floor.jpg
 heroAlt: Brown mushrooms on a forest floor
 ---

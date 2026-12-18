@@ -1,5 +1,6 @@
 ---
 title: What the human trials show about lion's mane and the brain
+seoTitle: "Lion's mane trials and the brain"
 description: Small placebo-controlled trials found changes in memory scores, attention and mood. Here are the doses and the details.
 date: '2026-12-11'
 order: 9

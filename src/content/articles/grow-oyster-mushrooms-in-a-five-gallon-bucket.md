@@ -1,6 +1,7 @@
 ---
 title: Grow oyster mushrooms in a five-gallon bucket
 description: Drill a food-grade bucket, pasteurize chopped straw or aspen shavings, layer in oyster spawn, and harvest your first clusters in three to four weeks. Step-by-step instructions from North Spore and Field & Forest Products.
+seoDescription: "Drill a food-grade bucket, pasteurize straw or aspen shavings, layer in oyster spawn, and harvest the first clusters in three to four weeks."
 date: '2026-12-17'
 order: -5
 category: Grow & Forage

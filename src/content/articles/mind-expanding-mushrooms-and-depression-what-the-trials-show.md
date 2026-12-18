@@ -1,6 +1,8 @@
 ---
 title: 'Mind-expanding mushrooms and depression: what the trials show'
+seoTitle: "Mind-expanding mushrooms and depression"
 description: 'Evidence rating: Promising. Randomized trials have followed depression scores for weeks to a year after supervised sessions, and several found larger drops than a waiting list, a niacin capsule, or a very small dose. This is not an approved medicine.'
+seoDescription: "Promising evidence. Randomized trials followed depression scores for weeks to a year after supervised sessions. This is not an approved medicine."
 date: '2026-12-15'
 order: 4
 category: Mind & Consciousness

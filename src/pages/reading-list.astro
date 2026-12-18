@@ -4,6 +4,8 @@ import Base from "../layouts/Base.astro";
 import Disclosure from "../components/Disclosure.astro";
 import BookCard from "../components/BookCard.astro";
 import { bookSections } from "../lib/content";
+import { crumbsJsonLd, homeUrl } from "../lib/jsonld";
+import { site } from "../site";
 
 const page = await getEntry("pages", "reading-list");
 if (!page) throw new Error("Missing reading list page");
@@ -11,7 +13,16 @@ const { Content } = await render(page);
 const sections = bookSections(await getCollection("reading"));
 ---
 
-<Base title={page.data.title} description={page.data.description} image={page.data.hero} imageAlt={page.data.heroAlt}>
+<Base
+  title={page.data.title}
+  description={page.data.description}
+  image={page.data.hero}
+  imageAlt={page.data.heroAlt}
+  jsonLd={crumbsJsonLd([
+    { name: "Home", url: homeUrl() },
+    { name: "Reading list", url: new URL("/reading-list", site.url).href },
+  ])}
+>
   <section class="section">
     <div class="reading">
     <div class="prose">

@@ -1,6 +1,7 @@
 ---
 title: How to recognize chanterelles
 description: Safety first. If you think you or someone else ate a wild mushroom that might be toxic, call Poison Control at 1-800-222-1222 right away, even if nobody feels sick yet. How to know a California chanterelle, and how to tell it from the jack-o'-lantern.
+seoDescription: "How to know a California golden chanterelle by its forked ridges, color, and oak habitat, and how to tell it from the toxic jack-o'-lantern."
 date: '2026-12-16'
 order: 3
 category: Grow & Forage

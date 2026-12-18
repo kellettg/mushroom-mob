@@ -1,0 +1,173 @@
+---
+import { nav } from "../site";
+import { topics, topicHref } from "../lib/topics";
+
+const path = Astro.url.pathname.replace(/\/$/, "") || "/";
+const onTopic = path.startsWith("/journal/topics/");
+
+function current(href: string) {
+  if (href === "/journal") return path === "/journal" || (path.startsWith("/journal/") && !onTopic);
+  return path === href;
+}
+---
+
+{
+  nav.map((item) =>
+    item.href === "/journal" ? (
+      <div class="nav-drop">
+        <a href={item.href} aria-current={current(item.href) ? "page" : onTopic ? "true" : undefined}>
+          {item.label}
+        </a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="journal-menu" aria-label="Journal topics">
+          <svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true">
+            <path
+              d="M1 1.5 6 6.5 11 1.5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"></path>
+          </svg>
+        </button>
+        <ul id="journal-menu" class="journal-menu">
+          <li>
+            <a href="/journal" aria-current={path === "/journal" ? "page" : undefined}>
+              All articles
+            </a>
+          </li>
+          {
+            topics.map((topic) => {
+              const href = topicHref(topic.slug);
+              return (
+                <li>
+                  <a href={href} aria-current={path === href ? "page" : undefined}>
+                    {topic.name}
+                  </a>
+                </li>
+              );
+            })
+          }
+        </ul>
+      </div>
+    ) : (
+      <a href={item.href} aria-current={current(item.href) ? "page" : undefined}>
+        {item.label}
+      </a>
+    ),
+  )
+}
+
+<script is:inline>
+  document.querySelectorAll(".nav-drop").forEach((drop) => {
+    const button = drop.querySelector(".nav-toggle");
+    if (!button) return;
+    const setOpen = (open) => {
+      drop.classList.toggle("is-open", open);
+      button.setAttribute("aria-expanded", open ? "true" : "false");
+    };
+    button.addEventListener("click", () => setOpen(button.getAttribute("aria-expanded") !== "true"));
+    document.addEventListener("click", (event) => {
+      if (!drop.contains(event.target)) setOpen(false);
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") setOpen(false);
+    });
+  });
+</script>
+
+<style>
+  .nav-drop {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .nav-drop > a[aria-current="true"] {
+    color: #6b245f;
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0.4rem;
+    background: transparent;
+    color: #2a1228;
+    font: inherit;
+    line-height: 0;
+    cursor: pointer;
+    filter: none;
+  }
+
+  .nav-toggle:hover,
+  .nav-drop:hover .nav-toggle {
+    color: #8a3d12;
+    background: transparent;
+    filter: none;
+  }
+
+  .nav-drop:hover .nav-toggle svg,
+  .nav-drop:focus-within .nav-toggle svg,
+  .nav-drop.is-open .nav-toggle svg {
+    transform: rotate(180deg);
+  }
+
+  @media (max-width: 640px) {
+    .nav-toggle {
+      min-width: 1.35rem;
+      min-height: 1.75rem;
+    }
+  }
+
+  .journal-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 0.45rem);
+    left: 0;
+    z-index: 8;
+    min-width: 16.5rem;
+    max-width: calc(100vw - 2rem);
+    margin: 0;
+    padding: 0.4rem;
+    list-style: none;
+    background: #1f3a2c;
+    border: 1px solid #4d6b58;
+    border-radius: 0.7rem;
+    box-shadow: 0 12px 28px rgb(12 24 18 / 28%);
+  }
+
+  .nav-drop:hover .journal-menu,
+  .nav-drop:focus-within .journal-menu,
+  .nav-drop.is-open .journal-menu {
+    display: grid;
+  }
+
+  .journal-menu a {
+    display: block;
+    color: #fff4f7;
+    padding: 0.55rem 0.75rem;
+    border-radius: 0.45rem;
+    text-decoration: none;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+  }
+
+  .journal-menu a:hover,
+  .journal-menu a:focus-visible {
+    color: #f49ac1;
+    background: #162a20;
+  }
+
+  .journal-menu a[aria-current="page"] {
+    color: #f49ac1;
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
+</style>

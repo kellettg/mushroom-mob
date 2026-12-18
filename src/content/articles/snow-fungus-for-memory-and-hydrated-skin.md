@@ -1,6 +1,7 @@
 ---
 title: Snow fungus for memory and hydrated skin
 description: 'Evidence rating: Promising. In an eight-week double-blind human trial of 75 adults with memory complaints, snow fungus (Tremella fuciformis) significantly improved short-term memory and executive function, with MRI changes in four brain regions. Lab and mouse studies also back its hyaluronic-acid-like skin hydration. For educational purposes only. Nothing here is medical advice.'
+seoDescription: "Promising evidence. An eight-week trial of 75 adults found better memory scores with snow fungus, and lab work points toward skin hydration."
 date: '2026-12-17'
 order: -6
 category: Medicinal Mushrooms

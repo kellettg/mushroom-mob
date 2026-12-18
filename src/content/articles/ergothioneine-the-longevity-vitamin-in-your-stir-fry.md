@@ -1,5 +1,6 @@
 ---
 title: Ergothioneine, the "longevity vitamin" in your stir-fry
+seoTitle: "Ergothioneine in your stir-fry"
 description: Researchers are curious about this dietary antioxidant and what it might mean for healthy aging. Here's what they've found so far.
 date: '2026-12-11'
 order: 13

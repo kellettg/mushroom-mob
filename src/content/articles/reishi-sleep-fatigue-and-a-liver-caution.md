@@ -1,6 +1,8 @@
 ---
 title: What the studies found about reishi, sleep and fatigue, plus a liver caution
+seoTitle: "Reishi, sleep, fatigue, and a liver caution"
 description: Small human trials found better fatigue scores, well-being and fitness measures with reishi, and sleep is the next thing to test in people. We also cover a liver caution.
+seoDescription: "Small human trials found better fatigue, well-being, and fitness scores with reishi. Sleep still needs a human test, and there is a liver caution."
 date: '2026-12-11'
 order: 12
 category: Medicinal Mushrooms

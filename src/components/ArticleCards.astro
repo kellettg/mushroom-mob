@@ -1,6 +1,7 @@
 ---
 import type { Article } from "../lib/content";
 import { imageSize } from "../lib/image-size";
+import { topicByName, topicHref } from "../lib/topics";
 
 interface Props {
   articles: Article[];
@@ -13,20 +14,28 @@ const { articles } = Astro.props;
   {
     articles.map((article) => {
       const size = imageSize(article.data.hero);
+      const href = `/journal/${article.id}`;
+      const topic = topicByName(article.data.category);
       return (
-        <a class="card" href={`/journal/${article.id}`}>
-          <img
-            src={article.data.hero}
-            alt={article.data.heroAlt}
-            width={size?.width}
-            height={size?.height}
-          />
+        <article class="card">
+          <a href={href}>
+            <img
+              src={article.data.hero}
+              alt={article.data.heroAlt}
+              width={size?.width}
+              height={size?.height}
+            />
+          </a>
           <div>
-            <p class="eyebrow">{article.data.category}</p>
-            <h3>{article.data.title}</h3>
+            <p class="eyebrow">
+              {topic ? <a href={topicHref(topic.slug)}>{article.data.category}</a> : article.data.category}
+            </p>
+            <h3>
+              <a href={href}>{article.data.title}</a>
+            </h3>
             <p>{article.data.description}</p>
           </div>
-        </a>
+        </article>
       );
     })
   }

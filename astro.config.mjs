@@ -23,7 +23,11 @@ function linkRels() {
 export default defineConfig({
   site: "https://mushroommob.org",
   trailingSlash: "never",
-  integrations: [sitemap({ filter: (page) => !/\/thanks\/?$/.test(page) })],
+  integrations: [
+    sitemap({
+      filter: (page) => !/\/thanks\/?$/.test(page) && !page.endsWith("/llms.txt"),
+    }),
+  ],
   markdown: {
     rehypePlugins: [linkRels],
   },

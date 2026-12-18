@@ -37,10 +37,20 @@ collections:
       - label: Title
         name: title
         widget: string
+      - label: Search title
+        name: seoTitle
+        widget: string
+        required: false
+        hint: Optional shorter title for the browser tab and search results. The headline on the page stays as Title.
       - label: Description
         name: description
         widget: text
-        hint: Shown on the journal card, in search results, and in the RSS feed.
+        hint: Shown on the journal card and in the RSS feed.
+      - label: Search description
+        name: seoDescription
+        widget: text
+        required: false
+        hint: Optional shorter text for search results and social cards. Aim for 140 to 160 characters. If empty, the description is used.
       - label: Date
         name: date
         widget: datetime

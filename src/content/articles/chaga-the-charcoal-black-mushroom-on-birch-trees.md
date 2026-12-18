@@ -1,6 +1,7 @@
 ---
 title: Chaga, the charcoal-black mushroom on birch trees
 description: 'Evidence rating: Emerging. So far chaga has been tested in lab dishes and mice, where it protected cells from oxidative damage, improved memory scores and lengthened swim times. Human trials are the next step. Read the kidney note before brewing a daily pot.'
+seoDescription: "Emerging evidence. Lab and mouse studies of chaga found antioxidant effects and changes in memory and swim time. Human trials are still ahead."
 date: '2026-12-16'
 order: 1
 category: Medicinal Mushrooms

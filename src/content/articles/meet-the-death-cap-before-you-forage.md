@@ -1,6 +1,7 @@
 ---
 title: Meet the death cap before you forage
 description: Safety first. If you think you or someone else ate a wild mushroom that might be toxic, call Poison Control at 1-800-222-1222 right away, even if nobody feels sick yet. Don't wait for symptoms.
+seoDescription: "How to recognize the death cap before a forage, from the white cup at the base of the stem to the field marks that set it apart from lookalikes."
 date: '2026-12-14'
 order: 7
 category: Grow & Forage
