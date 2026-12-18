@@ -8,7 +8,7 @@ hero: /images/journal/your-first-mushroom-grow-kit/young-blue-gray-oyster-mushro
 heroAlt: Young blue-gray oyster mushrooms pushing out of a white, fully colonized grow block.
 ---
 
-Photo: Zinnmann, CC BY-SA 3.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20210718_Pleurotus_ostreatus_116-138.jpg)
+Zinnmann, CC BY-SA 3.0
 
 How we sourced this: the advice here comes from a University of Florida extension guide and the instructions of kit sellers, and we say where they disagree. Kit sellers sell kits, so treat their numbers as starting points.
 
@@ -34,7 +34,7 @@ The mushrooms you eat are the fruit. Cutting the bag open lets in air and light,
 
 *A home oyster kit in fruit.*
 
-Photo: Chatama, public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pleurotus_pulmonarius_of_private_cultivation.jpg)
+Chatama, public domain
 
 1. **Check the block.** Shroom Labs says to open a kit that is fully white, and to follow your kit's own card first. If you can't start right away, Midway says an unopened kit keeps for at least a week in moderate conditions, or up to a month in the fridge. Don't freeze it or let it sit above 90°F.
 2. **Choose the spot.** Pick a place with indirect light, steady room temperature and a bit of airflow. Keep it away from heating or cooling vents. Midway warns against placing a block next to an active vent.

@@ -9,7 +9,7 @@ hero: /images/journal/what-the-human-studies-found-about-turkey-tail/turkey-tail
 heroAlt: Overlapping rosettes of turkey tail fungus, banded in gray, brown and cream, growing over a mossy stump.
 ---
 
-*Turkey tail (Trametes versicolor) growing in overlapping rosettes over a mossy stump. Photo: Björn Sothmann, CC BY-SA 4.0, via Wikimedia Commons.*
+*Turkey tail (Trametes versicolor) growing in overlapping rosettes over a mossy stump. Björn Sothmann, CC BY-SA 4.0.*
 
 **Evidence rating: Promising.** Japan has given a turkey tail extract called PSK alongside cancer treatment since the mid-1970s. Pooled randomized trials covering thousands of patients found better survival when PSK was added to chemotherapy after surgery. Smaller trials looked at immune cells in women who had just finished breast cancer treatment, and at gut bacteria in healthy volunteers. This is research reporting, and it is not treatment advice.
 

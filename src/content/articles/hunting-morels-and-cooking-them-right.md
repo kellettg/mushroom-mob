@@ -9,7 +9,7 @@ hero: /images/journal/hunting-morels-and-cooking-them-right/omelette-with-morels
 heroAlt: Whole browned morels with honeycomb caps scattered over a soft golden omelette on a white plate, beside a salad of mixed greens, red lettuce and yellow pansies.
 ---
 
-*Browned morels on a soft omelette with spring greens and pansies. Photo: Arnaud 25, CC BY-SA 4.0, via Wikimedia Commons.*
+*Browned morels on a soft omelette with spring greens and pansies. Arnaud 25, CC BY-SA 4.0.*
 
 Northern California morel hunters start watching the calendar in April. On the Mount Shasta and McCloud ranger districts of Shasta-Trinity National Forest, the 2026 spring mushroom season ran from April 7 through July 31, and the Forest Service named morels among the most popular finds. Personal-use picking there was free, up to a gallon a day and 5 gallons for the season. The same notice asked pickers never to rake the leaf litter, which wrecks the patch for years. Rules change from forest to forest and year to year, so call the ranger district before you head out.
 

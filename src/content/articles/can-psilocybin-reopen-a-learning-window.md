@@ -10,7 +10,7 @@ hero: /images/journal/can-psilocybin-reopen-a-learning-window/hero-liberty-cap-i
 heroAlt: A single liberty cap mushroom (Psilocybe semilanceata) with a pointed brown cap, standing in green grass.
 ---
 
-*A liberty cap (Psilocybe semilanceata), one of the most widespread psilocybin mushrooms. Photo: Lukas from London, CC BY-SA 2.0, via Wikimedia Commons.*
+*A liberty cap (Psilocybe semilanceata), one of the most widespread psilocybin mushrooms. Lukas from London, CC BY-SA 2.0.*
 
 **Evidence rating: Emerging.** Mouse studies showed a compound from mind-expanding mushrooms reopening a learning window, and two small human brain studies (7 people and 24 people) found changes that lasted for weeks after one or two doses. Testing skill learning in healthy adults is the next step.
 
@@ -36,7 +36,7 @@ Within 24 hours, spine density and size were up about 10 percent, driven by new 
 
 ![Black-and-white microscope image of a branching pyramidal neuron, its branches dotted with tiny bumps.](/images/journal/can-psilocybin-reopen-a-learning-window/inline-golgi-stained-neuron.jpg)
 
-*A Golgi-stained pyramidal neuron from human hippocampal tissue, magnified 40 times. The fuzzy bumps along the branches are dendritic spines, the structures the Yale team counted in mice. Photo: MethoxyRoxy, CC BY-SA 2.5, via Wikimedia Commons.*
+*A Golgi-stained pyramidal neuron from human hippocampal tissue, magnified 40 times. The fuzzy bumps along the branches are dendritic spines, the structures the Yale team counted in mice. MethoxyRoxy, CC BY-SA 2.5.*
 
 ## Down at the receptor level
 

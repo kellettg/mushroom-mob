@@ -10,7 +10,7 @@ hero: /images/journal/the-promising-lab-study-behind-the-viral-psilocin-post/flu
 heroAlt: Fluorescence microscope image of a branching neuron
 ---
 
-*Journal card photographs: Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.*
+*Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.*
 
 **Evidence rating: Emerging, from lab work.** Human neurons grown from skin cells branched out more and made more BDNF after a 10 minute bath in the active form of the compound in mind-expanding mushrooms. Cells in a dish only. No people were tested.
 

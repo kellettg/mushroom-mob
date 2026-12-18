@@ -9,7 +9,7 @@ hero: /images/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/
 heroAlt: Lion's mane mushroom growing on a log
 ---
 
-*Journal card photographs: Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.*
+*Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.*
 
 **Evidence rating: Promising.** Several small placebo-controlled trials found real changes in memory scores, attention or mood. Trials ran from 4 to 49 weeks.
 

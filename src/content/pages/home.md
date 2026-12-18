@@ -45,7 +45,7 @@ offeringsImage: /images/home/basket-of-edible-mushrooms.jpg
 offeringsImageAlt: Basket of edible mushrooms
 newsletterImage: /images/home/oyster-mushrooms.jpg
 newsletterImageAlt: Oyster mushrooms
-photoCredits: 'Photo credits. Photographs: Olympic National Park, public domain; Albarubescens, CC BY-SA 4.0; Smilla Heckel, CC BY-SA 4.0; George Chernilevsky, public domain; Goose Green Photography, CC BY 4.0; Journal cards: Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.'
+photoCredits: 'Photo credits. Olympic National Park, public domain; Albarubescens, CC BY-SA 4.0; Smilla Heckel, CC BY-SA 4.0; George Chernilevsky, public domain; Goose Green Photography, CC BY 4.0; Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.'
 ---
 
 

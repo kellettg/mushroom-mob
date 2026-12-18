@@ -9,7 +9,7 @@ hero: /images/journal/grow-wine-caps-in-a-bed-of-wood-chips/wine-cap-mushrooms-i
 heroAlt: Five wine cap mushrooms with burgundy caps and thick cream stems rising from dark mulch and twigs, one tipped over to show gray gills and a ring under the cap.
 ---
 
-*Wine caps (Stropharia rugosoannulata) pushing up through dark, woody mulch. Photo: Ann F. Berger, CC BY-SA 3.0, via Wikimedia Commons.*
+*Wine caps (Stropharia rugosoannulata) pushing up through dark, woody mulch. Ann F. Berger, CC BY-SA 3.0.*
 
 How we sourced this: the steps come from North Spore's growing guide and spawn instructions, a spawn-rate trial that Field & Forest Products ran in Wisconsin, and a USDA SARE farmer grant report on wine caps grown alongside vegetables. The nematode detail comes from a 2006 lab study.
 

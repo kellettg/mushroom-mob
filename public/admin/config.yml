@@ -86,6 +86,7 @@ collections:
       - label: Body
         name: body
         widget: markdown
+        hint: Keep photo credits short. Name the photographer and the license only, as in "Lukas from London, CC BY-SA 2.0." Leave off "Photo:" and "via Wikimedia Commons." Note a crop only when the license requires saying the image was changed.
 
   - name: reading
     label: Reading list
@@ -192,7 +193,10 @@ collections:
           - { label: Offerings photo description, name: offeringsImageAlt, widget: string }
           - { label: Newsletter photo, name: newsletterImage, widget: image }
           - { label: Newsletter photo description, name: newsletterImageAlt, widget: string }
-          - { label: Photo credits, name: photoCredits, widget: text }
+          - label: Photo credits
+            name: photoCredits
+            widget: text
+            hint: Keep each credit short. Name the photographer and the license only, as in "Lukas from London, CC BY-SA 2.0."
       - label: About
         name: about
         file: src/content/pages/about.md

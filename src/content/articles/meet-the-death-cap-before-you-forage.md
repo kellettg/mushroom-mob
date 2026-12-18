@@ -9,7 +9,7 @@ hero: /images/journal/meet-the-death-cap-before-you-forage/hero-death-caps.jpg
 heroAlt: Two death cap mushrooms on a mossy forest floor, a young one with a rounded olive-green cap and an older one with a flat pale cap, white gills, a skirt on the stem, and a white cup at the base.
 ---
 
-*Two death caps (Amanita phalloides) on the forest floor. Notice the white cup, or volva, around the base of the younger mushroom on the left. Photo: Holger Krisp, CC BY-SA 4.0, via Wikimedia Commons.*
+*Two death caps (Amanita phalloides) on the forest floor. Notice the white cup, or volva, around the base of the younger mushroom on the left. Holger Krisp, CC BY-SA 4.0.*
 
 **Safety first.** If you think you or someone else ate a wild mushroom that might be toxic, call Poison Control at 1-800-222-1222 right away, even if nobody feels sick yet. Don't wait for symptoms.
 
@@ -39,7 +39,7 @@ The CDC notes that patients seen early may be sent home, only to come back later
 
 ![A row of death cap mushrooms dug up and laid out by age, from small egg-like buttons wrapped in white tissue on the left to a tall mature mushroom with a flat greenish cap on the right, each with a swollen white base.](/images/journal/meet-the-death-cap-before-you-forage/inline-death-cap-life-stages.jpg)
 
-*Death caps dug up and lined up from button to mature mushroom. At every stage the base is swollen and wrapped in white tissue, which is why identifiers dig out the whole mushroom. Photo: Justin Pierce (JPierce) via Mushroom Observer, CC BY-SA 3.0, via Wikimedia Commons.*
+*Death caps dug up and lined up from button to mature mushroom. At every stage the base is swollen and wrapped in white tissue, which is why identifiers dig out the whole mushroom. Justin Pierce (JPierce), CC BY-SA 3.0.*
 
 ## How to recognize it
 
