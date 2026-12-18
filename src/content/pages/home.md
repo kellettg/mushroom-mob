@@ -1,5 +1,6 @@
 ---
 title: 'Mushroom Mob: the family business is your health'
+headline: 'MushroomMob-Where the "family business" is your health.'
 description: Functional and culinary mushrooms for people who like to track, test and tune their wellness.
 eyebrow: A journal for the mushroom-curious
 lede: 'Functional and culinary mushrooms for people who like to track, test and tune their wellness.
