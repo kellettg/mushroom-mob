@@ -1,8 +1,8 @@
 ---
 title: The promising lab study behind the viral neuron post
 seoTitle: "The lab study behind a viral neuron post"
-description: The active form of the compound in mind-expanding mushrooms made human neurons branch more in a dish, which gives researchers a strong lead. Here is what the study measured and how it compares with the viral post about it.
-seoDescription: "A lab study found that the active compound in mind-expanding mushrooms made human neurons branch more in a dish. Here is what the study measured."
+description: The active form of the compound in psychoactive mushrooms made human neurons branch more in a dish, which gives researchers a strong lead. Here is what the study measured and how it compares with the viral post about it.
+seoDescription: "A lab study found that the active compound in psychoactive mushrooms made human neurons branch more in a dish. Here is what the study measured."
 date: '2026-12-11'
 order: 14
 category: Mind & Consciousness
