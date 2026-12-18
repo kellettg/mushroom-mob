@@ -26,40 +26,39 @@ const basketSize = data.offeringsImage ? imageSize(data.offeringsImage) : null;
   <section class="hero-band">
     <div class="wrap">
       <p class="eyebrow">{data.eyebrow}</p>
-      <h1>{data.title}</h1>
+      <h1>{data.headline ?? data.title}</h1>
       <div class="lede">
         {data.lede?.split("\n\n").map((paragraph) => <p>{paragraph}</p>)}
       </div>
     </div>
   </section>
 
-  <section class="section" style="padding-top: 0;">
-    <div class="wrap split">
-      {
-        data.forestImage && (
-          <img
-            src={data.forestImage}
-            alt={data.forestAlt ?? ""}
-            width={forestSize?.width}
-            height={forestSize?.height}
-          />
-        )
-      }
-      <div>
-        <div class="video-frame">
-          <iframe
-            src={data.videoEmbed}
-            title={data.videoTitle}
-            allow="fullscreen"
-            allowfullscreen
-            loading="lazy"></iframe>
-        </div>
-        <p class="thanks">
-          {data.videoThanks}{" "}
-          <a href={data.videoChannelUrl}>{data.videoChannelLabel}</a>
-        </p>
-      </div>
+  <section class="section home-photo">
+    {
+      data.forestImage && (
+        <img
+          src={data.forestImage}
+          alt={data.forestAlt ?? ""}
+          width={forestSize?.width}
+          height={forestSize?.height}
+        />
+      )
+    }
+  </section>
+
+  <section class="section home-video" aria-label={data.videoTitle}>
+    <div class="video-frame">
+      <iframe
+        src={data.videoEmbed}
+        title={data.videoTitle}
+        allow="fullscreen"
+        allowfullscreen
+        loading="lazy"></iframe>
     </div>
+    <p class="thanks">
+      {data.videoThanks}{" "}
+      <a href={data.videoChannelUrl}>{data.videoChannelLabel}</a>
+    </p>
   </section>
 
   <section class="section">

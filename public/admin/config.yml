@@ -149,7 +149,8 @@ collections:
         name: home
         file: src/content/pages/home.md
         fields:
-          - { label: Title, name: title, widget: string }
+          - { label: Title, name: title, widget: string, hint: Browser tab and search title. The visible heading is Headline. }
+          - { label: Headline, name: headline, widget: string, required: false, hint: Visible homepage heading. Leave empty to use Title. }
           - { label: Description, name: description, widget: text }
           - { label: Eyebrow, name: eyebrow, widget: string }
           - { label: Opening, name: lede, widget: text }
