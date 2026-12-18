@@ -9,7 +9,7 @@ hero: /images/journal/grow-oyster-mushrooms-in-a-five-gallon-bucket/blue-oyster-
 heroAlt: Tight clusters of dark blue-gray oyster mushroom pins on thick white stems emerging from a home grow container.
 ---
 
-*Blue oyster mushroom (Pleurotus ostreatus) pins forming in a home cultivation setup. Photo: Zinnmann, CC BY-SA 3.0, via Wikimedia Commons.*
+*Blue oyster mushroom (Pleurotus ostreatus) pins forming in a home cultivation setup. Zinnmann, CC BY-SA 3.0.*
 
 How we sourced this: the straw-and-lime steps come from [North Spore's container growing guide](https://northspore.com/blogs/the-black-trumpet/growing-mushrooms-in-buckets-containers) (the method they used when they started as an urban bucket farm), and the boiling-water aspen shavings option comes from [Field & Forest Products' aspen bucket guide](https://fieldforest.net/oyster-mushrooms-growing-on-aspen-shavings/).
 
@@ -66,4 +66,4 @@ Cook them that night (our [seared oyster mushrooms with garlic and onion](/journ
 
 1. McInnis M. How to grow mushrooms in buckets and containers. North Spore. April 21, 2023. [https://northspore.com/blogs/the-black-trumpet/growing-mushrooms-in-buckets-containers](https://northspore.com/blogs/the-black-trumpet/growing-mushrooms-in-buckets-containers)
 2. Field & Forest Products. How to grow oyster mushrooms on aspen shavings. [https://fieldforest.net/oyster-mushrooms-growing-on-aspen-shavings/](https://fieldforest.net/oyster-mushrooms-growing-on-aspen-shavings/)
-3. Photo credit: *Pleurotus ostreatus* by Zinnmann, CC BY-SA 3.0, via Wikimedia Commons: [https://commons.wikimedia.org/wiki/File:20210717_Pleurotus_ostreatus115-164.jpg](https://commons.wikimedia.org/wiki/File:20210717_Pleurotus_ostreatus115-164.jpg)
+3. Zinnmann, CC BY-SA 3.0.

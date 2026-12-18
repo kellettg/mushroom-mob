@@ -10,7 +10,7 @@ hero: /images/journal/mind-expanding-mushrooms-and-depression-what-the-trials-sh
 heroAlt: Psilocybe cubensis mushrooms with golden-brown caps in green grass, one lying on its side to show dark gills.
 ---
 
-*Psilocybe cubensis in grass at Coyopolan, Veracruz, Mexico. Photo: Alan Rockefeller, CC BY-SA 3.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cubensis.natural.habitat-2.jpg).*
+*Psilocybe cubensis in grass at Coyopolan, Veracruz, Mexico. Alan Rockefeller, CC BY-SA 3.0.*
 
 **Evidence rating: Promising.** Randomized trials have followed depression scores for weeks to a year after supervised sessions with a compound from mind-expanding mushrooms. Several found larger drops than a waiting list, a niacin capsule, or a very small dose of the same compound. In the comparison with an SSRI, both treatments lowered depression scores, and response and remission rates were higher with the mushroom compound. This is not an approved medicine.
 

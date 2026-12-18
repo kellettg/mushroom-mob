@@ -10,7 +10,7 @@ hero: /images/journal/reishi-sleep-fatigue-and-a-liver-caution/glossy-red-and-or
 heroAlt: Glossy red and orange reishi mushroom on pine needles
 ---
 
-*Journal card photographs: Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.*
+*Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.*
 
 **Evidence rating:** Promising for fatigue and well-being, based on a few small placebo-controlled trials. Emerging for sleep, where rat studies are encouraging and human trials are the next step. Rare but serious liver injury has been reported with reishi powder.
 

@@ -9,7 +9,7 @@ hero: /images/journal/wild-mushroom-risotto-with-dried-morels/creamy-wild-mushro
 heroAlt: A slate-blue ceramic bowl of creamy golden mushroom risotto topped with deeply browned roasted mushrooms and fresh thyme sprigs on a warm wooden table.
 ---
 
-*Creamy mushroom risotto topped with browned mushrooms and thyme. Photo: spurekar, CC BY 2.0, via Wikimedia Commons.*
+*Creamy mushroom risotto topped with browned mushrooms and thyme. spurekar, CC BY 2.0.*
 
 Fresh mushrooms give this risotto its flavor and bite. The soaking liquid from dried morels does something extra, seasoning the rice itself as it cooks. Steeping an ounce of dried morels in boiling water takes half an hour. You strain out the grit, pour that dark amber soaking liquid straight into your simmering stock, and suddenly every single grain of Arborio rice cooks in mushroom tea.
 
@@ -50,4 +50,4 @@ Dried morels are always thoroughly cooked in this pot (first steeped in boiling 
 ## Sources
 
 1. Garten I. Wild Mushroom Risotto. *Barefoot Contessa Back to Basics*. Clarkson Potter; 2008. Published on Food Network: [https://www.foodnetwork.com/recipes/ina-garten/wild-mushroom-risotto-recipe-1920717](https://www.foodnetwork.com/recipes/ina-garten/wild-mushroom-risotto-recipe-1920717)
-2. Photo credit: *Mushroom and Leek Risotto* by spurekar, CC BY 2.0, via Wikimedia Commons: [https://commons.wikimedia.org/wiki/File:Mushroom_and_Leek_Risotto_(49535206656).jpg](https://commons.wikimedia.org/wiki/File:Mushroom_and_Leek_Risotto_(49535206656).jpg)
+2. spurekar, CC BY 2.0.

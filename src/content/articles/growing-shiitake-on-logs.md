@@ -9,7 +9,7 @@ hero: /images/journal/growing-shiitake-on-logs/shiitake-fruiting-on-oak-logs.jpg
 heroAlt: Brown shiitake caps with pale cracked patterns growing from the bark of upright oak logs.
 ---
 
-*Home-grown shiitake fruiting on konara oak logs in Japan. Photo: Sakurai Midori, CC BY-SA 3.0, via Wikimedia Commons.*
+*Home-grown shiitake fruiting on konara oak logs in Japan. Sakurai Midori, CC BY-SA 3.0.*
 
 How we sourced this: the steps come from extension guides at Ohio State University and Virginia Tech, plus the Northeast best-practices manual from Cornell Small Farms and the University of Vermont, and product pages from two spawn suppliers. Where the guides disagree, we say so.
 

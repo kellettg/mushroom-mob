@@ -9,7 +9,7 @@ hero: /images/journal/how-to-recognize-chanterelles/california-golden-chanterell
 heroAlt: A cluster of egg-yolk yellow California chanterelles in oak leaf litter, one turned over to show blunt, forking ridges running down the stem.
 ---
 
-*California golden chanterelles (Cantharellus californicus) photographed under coast live oak in Oakland. Photo: Alan Rockefeller, CC BY-SA 4.0, via Wikimedia Commons.*
+*California golden chanterelles (Cantharellus californicus) photographed under coast live oak in Oakland. Alan Rockefeller, CC BY-SA 4.0.*
 
 **Safety first.** If you think you or someone else ate a wild mushroom that might be toxic, call Poison Control at 1-800-222-1222 right away, even if nobody feels sick yet. Don't wait for symptoms. Never eat a wild mushroom unless an experienced identifier has checked it in person.
 

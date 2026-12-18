@@ -9,7 +9,7 @@ hero: /images/journal/chaga-the-charcoal-black-mushroom-on-birch-trees/chaga-con
 heroAlt: A black, deeply cracked chaga conk bulging from the white bark of a birch trunk.
 ---
 
-*A chaga conk on a birch in Nova Scotia. Photo: David McCorquodale, CC BY 4.0, via Wikimedia Commons.*
+*A chaga conk on a birch in Nova Scotia. David McCorquodale, CC BY 4.0.*
 
 **Evidence rating: Emerging.** So far chaga has been tested in lab dishes and in mice. In those studies it protected cells from oxidative damage, improved memory scores and lengthened swim times. Memorial Sloan Kettering notes that chaga's safety and effects haven't yet been tested in clinical studies, so the first human trials are still ahead. Read the kidney note near the end before you brew a daily pot.
 

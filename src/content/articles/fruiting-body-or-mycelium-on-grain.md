@@ -9,7 +9,7 @@ hero: /images/journal/fruiting-body-or-mycelium-on-grain/bag-of-mushroom-spawn-c
 heroAlt: Bag of mushroom spawn colonized by white mycelium
 ---
 
-*Journal card photographs: Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.*
+*Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.*
 
 **Evidence rating:** Well supported for what it does. Iodine reliably flags starch. It can't name a species or measure beta-glucans.
 
