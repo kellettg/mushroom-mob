@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mushroommob.org/sitemap.xml
+Sitemap: https://mushroommob.org/sitemap-index.xml

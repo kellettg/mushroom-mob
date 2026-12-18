@@ -49,6 +49,12 @@ for (const source of ["/merch", "/merch/"]) {
   if (!redirects.split("\n").includes(line)) fail(`Missing permanent redirect: ${line}`);
 }
 
+const robots = readFileSync(join(dist, "robots.txt"), "utf8");
+if (!robots.includes("Sitemap: https://mushroommob.org/sitemap-index.xml")) {
+  fail("robots.txt does not point at sitemap-index.xml");
+}
+if (!existsSync(join(dist, "sitemap-index.xml"))) fail("sitemap-index.xml was not built");
+
 const sitemapFiles = readdirSync(dist).filter((name) => name.startsWith("sitemap"));
 if (sitemapFiles.length === 0) fail("No sitemap file");
 const sitemap = sitemapFiles.map((name) => readFileSync(join(dist, name), "utf8")).join("\n");
