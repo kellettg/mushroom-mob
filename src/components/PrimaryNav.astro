@@ -61,22 +61,75 @@ function current(href: string) {
   document.querySelectorAll(".nav-drop").forEach((drop) => {
     const button = drop.querySelector(".nav-toggle");
     if (!button) return;
+    let pointerKind = "";
+    let closeTimer = 0;
     const setOpen = (open) => {
       drop.classList.toggle("is-open", open);
       button.setAttribute("aria-expanded", open ? "true" : "false");
     };
-    button.addEventListener("click", () => setOpen(button.getAttribute("aria-expanded") !== "true"));
+    const cancelClose = () => window.clearTimeout(closeTimer);
+    const scheduleClose = () => {
+      cancelClose();
+      // The panel is wider than the Journal control, so a path onto an item
+      // can cross a sibling link. Keep the panel up briefly so that path lands.
+      closeTimer = window.setTimeout(() => {
+        if (drop.contains(document.activeElement)) return;
+        setOpen(false);
+      }, 450);
+    };
+    const rememberPointer = (event) => {
+      if (event.pointerType) pointerKind = event.pointerType;
+    };
+    const openFromHover = () => {
+      cancelClose();
+      setOpen(true);
+    };
+    const dismiss = () => {
+      cancelClose();
+      setOpen(false);
+      const active = document.activeElement;
+      if (active instanceof HTMLElement && drop.contains(active)) active.blur();
+    };
+    if (window.PointerEvent) {
+      drop.addEventListener("pointerenter", (event) => {
+        rememberPointer(event);
+        if (event.pointerType !== "mouse") return;
+        openFromHover();
+      });
+      drop.addEventListener("pointerleave", (event) => {
+        if (event.pointerType !== "mouse") return;
+        scheduleClose();
+      });
+      drop.addEventListener("pointerdown", rememberPointer);
+    } else {
+      drop.addEventListener("mouseenter", openFromHover);
+      drop.addEventListener("mouseleave", scheduleClose);
+    }
+    button.addEventListener("click", (event) => {
+      const fromKeyboard = event.detail === 0;
+      if (!fromKeyboard && pointerKind === "mouse") {
+        openFromHover();
+        return;
+      }
+      if (button.getAttribute("aria-expanded") !== "true") {
+        cancelClose();
+        setOpen(true);
+        return;
+      }
+      dismiss();
+    });
     document.addEventListener("click", (event) => {
-      if (!drop.contains(event.target)) setOpen(false);
+      if (!drop.contains(event.target)) dismiss();
     });
     document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") setOpen(false);
+      if (event.key === "Escape") dismiss();
     });
   });
 </script>
 
 <style>
   .nav-drop {
+    --menu-gap: 0.45rem;
     position: relative;
     display: inline-flex;
     align-items: center;
@@ -113,7 +166,6 @@ function current(href: string) {
     filter: none;
   }
 
-  .nav-drop:hover .nav-toggle svg,
   .nav-drop:focus-within .nav-toggle svg,
   .nav-drop.is-open .nav-toggle svg {
     transform: rotate(180deg);
@@ -129,7 +181,7 @@ function current(href: string) {
   .journal-menu {
     display: none;
     position: absolute;
-    top: calc(100% + 0.45rem);
+    top: calc(100% + var(--menu-gap));
     left: 0;
     z-index: 8;
     min-width: 16.5rem;
@@ -143,10 +195,30 @@ function current(href: string) {
     box-shadow: 0 12px 28px rgb(12 24 18 / 28%);
   }
 
-  .nav-drop:hover .journal-menu,
   .nav-drop:focus-within .journal-menu,
   .nav-drop.is-open .journal-menu {
     display: grid;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .nav-drop:hover .nav-toggle svg {
+      transform: rotate(180deg);
+    }
+
+    .nav-drop:hover .journal-menu {
+      display: grid;
+    }
+  }
+
+  /* The panel is offset below the control. This invisible strip is the offset,
+     so the pointer stays on the menu while it moves down onto an item. */
+  .journal-menu::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: calc(var(--menu-gap) * -1 - 2px);
+    height: calc(var(--menu-gap) + 3px);
   }
 
   .journal-menu a {
