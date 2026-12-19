@@ -7,10 +7,10 @@ date: '2026-12-14'
 order: 5
 category: Mind & Consciousness
 hero: /images/journal/can-psilocybin-reopen-a-learning-window/hero-liberty-cap-in-grass.jpg
-heroAlt: A liberty cap (Psilocybe semilanceata) with a pointed brown cap, standing in green grass.
+heroAlt: A single liberty cap mushroom (Psilocybe semilanceata) with a pointed brown cap, standing in green grass.
 ---
 
-*A small brown mushroom with a pointed cap, one of the most widespread mind-expanding mushrooms. Lukas from London, CC BY-SA 2.0.*
+*A liberty cap (Psilocybe semilanceata), one of the most widespread psilocybin mushrooms. Lukas from London, CC BY-SA 2.0.*
 
 **Evidence rating: Emerging.** Mouse studies showed a compound from mind-expanding mushrooms reopening a learning window, and two small human brain studies (7 people and 24 people) found changes that lasted for weeks after one or two doses. Testing skill learning in healthy adults is the next step.
 
