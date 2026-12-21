@@ -52,19 +52,19 @@ Two human studies get closest to the window question. Both are small.
 
 During the session with this compound, the brain's usual patterns of coordinated activity broke apart. The change was more than three times larger than with methylphenidate, and it was strongest in the default mode network, a set of regions linked to our sense of self, time and place. People with bigger brain changes reported stronger subjective experiences. Over the next three weeks, overall network patterns mostly returned to baseline. One change held: weaker coupling between the front of the hippocampus and the default mode network, which lasted for weeks. The authors suggest that this could be a human trace of the plasticity seen in animals. The group was seven people, and the finding gives bigger studies a clear thing to look for.
 
-**Twenty-four people, open label, on a rule-switching puzzle.** A 2021 Johns Hopkins study in Translational Psychiatry looked at 24 adults from the depression sessions described in [Mind-expanding mushrooms and depression: what the trials show](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show). Everyone knew they were getting this compound, so there was no placebo group. On a puzzle that measures mental flexibility (how easily you drop an old rule once it stops working), people made fewer stuck-in-a-rut errors for at least four weeks.
+**Twenty-four people, open label, on a rule-switching puzzle.** A 2021 Johns Hopkins study in Translational Psychiatry looked at 24 adults from the depression sessions described in [What the psilocybin trials found about depression](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show). Everyone knew they were getting this compound, so there was no placebo group. On a puzzle that measures mental flexibility (how easily you drop an old rule once it stops working), people made fewer stuck-in-a-rut errors for at least four weeks.
 
 ## The next test
 
 No published trial has yet asked whether a healthy adult learns a language, an instrument or a new habit faster after taking this compound. The human learning window so far rests on the mouse studies, a few brain scans and a rule-switching puzzle where people got more flexible for at least four weeks, and a learning trial is the next thing to measure.
 
-The depression trials, including a comparison with an SSRI and the treatment-resistant studies, are in [Mind-expanding mushrooms and depression: what the trials show](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show).
+The depression trials, including a comparison with an SSRI and the treatment-resistant studies, are in [What the psilocybin trials found about depression](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show).
 
 If a window does open, what you put through it probably counts. The abstract of the Hopkins mouse paper ends by saying that the results have important implications for clinical practice. In the depression trials, the compound came with preparation, a guided session, and follow-up support. That package is described in the article linked above.
 
 ## The legal and safety part
 
-In the human studies above, sessions happened with trained staff in the room. Wild mind-expanding mushrooms also have deadly look-alikes, which is the subject of our foraging article. US federal status, the Oregon and Colorado programs, and a longer safety note, including crisis lines, are in [Mind-expanding mushrooms and depression: what the trials show](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show).
+In the human studies above, sessions happened with trained staff in the room. Wild mind-expanding mushrooms also have deadly look-alikes, which is the subject of our foraging article. US federal status, the Oregon and Colorado programs, and a longer safety note, including crisis lines, are in [What the psilocybin trials found about depression](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show).
 
 None of this is medical advice.
 
@@ -86,4 +86,4 @@ If this sent you down the rabbit hole, Michael Pollan's How to Change Your Mind 
 
 ## Keep reading
 
-Want the depression trials? Read [Mind-expanding mushrooms and depression: what the trials show](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show). Want to see the dish study? Read [The promising lab study behind the viral neuron post](/journal/the-promising-lab-study-behind-the-viral-psilocin-post). Curious about a mushroom you can legally buy for your brain? Read [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain).
+Want the depression trials? Read [What the psilocybin trials found about depression](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show). Want to see the dish study? Read [The promising lab study behind the viral neuron post](/journal/the-promising-lab-study-behind-the-viral-psilocin-post). Curious about a mushroom you can legally buy for your brain? Read [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain).
