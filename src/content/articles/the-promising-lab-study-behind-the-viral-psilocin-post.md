@@ -54,7 +54,7 @@ The dish has no enzymes to break the active form down the way the body does, and
 
 ## What to take from it
 
-The result is an exciting one. Human neurons answer the active form the way rodent neurons do, within a day, through a receptor we can name. That makes the human cell model a useful tool for researchers. What the depression trials in people found is in [Mind-expanding mushrooms and depression: what the trials show](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show).
+The result is an exciting one. Human neurons answer the active form the way rodent neurons do, within a day, through a receptor we can name. That makes the human cell model a useful tool for researchers. What the depression trials in people found is in [What the psilocybin trials found about depression](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show).
 
 This is a dish result, so it says nothing yet about what a dose does in a person, and nothing here is a recommendation to take the compound in mind-expanding mushrooms. It's illegal in many places, including under U.S. federal law. If someone in your family is living with dementia, bring questions to their clinician, and ask about enrolling in a registered clinical trial.
 

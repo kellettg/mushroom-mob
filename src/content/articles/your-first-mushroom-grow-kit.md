@@ -85,6 +85,14 @@ Mature oysters release a lot of spores. A 1998 case report in Occupational Medic
 
 These are the kits we would start with.
 
+### Mushroom Grow Kit Co. oyster and lion's mane kits
+
+Mushroom Grow Kit Co. sells beginner spray-and-grow kits and fruiting blocks for oysters and lion's mane. Use code MUSHMOB at checkout for 10% off.
+
+[Shop Mushroom Grow Kit Co.](https://www.mushroomgrowkitco.com/MUSHMOB) (affiliate link)
+
+*Disclosure: The Mushroom Grow Kit Co. link is an affiliate link. If you buy through it, Mushroom Mob earns a commission at no extra cost to you. Code MUSHMOB takes 10% off.*
+
 ### North Spore Organic Pink Oyster "Spray & Grow" Mushroom Growing Kit
 
 The product page calls it a beginner-friendly best seller, made with organic, non-GMO ingredients from New England and North American farms, and the company says it guarantees your first flush. It was listed at $34.99 when we checked on December 10, 2026, and prices change.
@@ -113,6 +121,7 @@ You may already own a spray bottle. If not, a bottle with a fine mist setting is
 6. Mori S, et al. Mushroom worker's lung resulting from indoor cultivation of Pleurotus osteatus. Occup Med (Lond). 1998;48(7):465-8. [https://pubmed.ncbi.nlm.nih.gov/10024747/](https://pubmed.ncbi.nlm.nih.gov/10024747/)
 7. North Spore. Organic Pink Oyster 'Spray & Grow' Mushroom Growing Kit. [https://northspore.com/products/grow-your-own-pink-oyster-mushrooms](https://northspore.com/products/grow-your-own-pink-oyster-mushrooms)
 8. North Spore. The BlocksBox Organic Mushroom Growing Kit Subscription. [https://northspore.com/products/blocksbox-monthly-mushroom-kit-subscription](https://northspore.com/products/blocksbox-monthly-mushroom-kit-subscription)
+9. Mushroom Grow Kit Co. Shop all mushroom growing kits. [https://www.mushroomgrowkitco.com/MUSHMOB](https://www.mushroomgrowkitco.com/MUSHMOB)
 
 ## Keep reading
 

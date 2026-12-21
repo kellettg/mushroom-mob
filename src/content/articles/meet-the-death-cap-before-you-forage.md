@@ -90,4 +90,4 @@ Each of these is on our [Reading List](/reading-list). Pair a regional guide wit
 
 ## Keep reading
 
-Prefer to grow your mushrooms where you know exactly what they are? Read [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit). Curious about the research on mind-expanding mushrooms? The brain studies are in [Can a compound from mind-expanding mushrooms reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window), and the depression trials are in [Mind-expanding mushrooms and depression: what the trials show](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show).
+Prefer to grow your mushrooms where you know exactly what they are? Read [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit). Curious about the research on mind-expanding mushrooms? The brain studies are in [Can a compound from mind-expanding mushrooms reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window), and the depression trials are in [What the psilocybin trials found about depression](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show).
