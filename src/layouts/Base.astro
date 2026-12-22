@@ -9,6 +9,7 @@ import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import Signup from "../components/Signup.astro";
 import JsonLd from "../components/JsonLd.astro";
+import { siteJsonLd } from "../lib/jsonld";
 import { site } from "../site";
 
 interface Props {
@@ -68,6 +69,7 @@ const pageTitle =
     <meta property="og:image:alt" content={imageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={documentTitle} />
+    <JsonLd data={siteJsonLd()} />
     {jsonLd && <JsonLd data={jsonLd} />}
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={imageUrl} />

@@ -1,5 +1,5 @@
 ---
-import { disclosures, site } from "../site";
+import { disclosures, profiles, site } from "../site";
 import { newsletterLink } from "../config/newsletter";
 import NavLinks from "./NavLinks.astro";
 
@@ -19,7 +19,9 @@ const { photoCredits } = Astro.props;
       <a href={newsletterLink.href}>{newsletterLink.label}</a>
     </nav>
     <nav class="footer-social" aria-label="Social">
-      <a href="https://x.com/TheMushroomMob" rel="noopener noreferrer">Mushroom Mob on X</a>
+      <a href={profiles.x} rel="noopener noreferrer">Mushroom Mob on X</a>
+      <a href={profiles.pinterest} rel="noopener noreferrer">Mushroom Mob on Pinterest</a>
+      <a href={profiles.facebook} rel="noopener noreferrer">Mushroom Mob on Facebook</a>
     </nav>
     <p class="fine">
       Contact: <a href={`mailto:${site.email}`}>{site.email}</a>
@@ -58,6 +60,9 @@ const { photoCredits } = Astro.props;
   }
 
   .footer-social {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 0.85rem;
     margin: 0 0 0.9rem;
   }
 

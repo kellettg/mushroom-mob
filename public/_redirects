@@ -24,3 +24,7 @@
 # Merch is the shop. Cloudflare matches /merch and /merch/ as different paths.
 /merch https://shop.mushroommob.org 301
 /merch/ https://shop.mushroommob.org 301
+
+# Crawlers that probe /sitemap.xml should land on the Astro sitemap index.
+/sitemap.xml /sitemap-index.xml 301
+/sitemap.xml/ /sitemap-index.xml 301
