@@ -48,6 +48,10 @@ for (const source of ["/merch", "/merch/"]) {
   const line = `${source} ${shopUrl} 301`;
   if (!redirects.split("\n").includes(line)) fail(`Missing permanent redirect: ${line}`);
 }
+for (const source of ["/sitemap.xml", "/sitemap.xml/"]) {
+  const line = `${source} /sitemap-index.xml 301`;
+  if (!redirects.split("\n").includes(line)) fail(`Missing permanent redirect: ${line}`);
+}
 
 const robots = readFileSync(join(dist, "robots.txt"), "utf8");
 if (!robots.includes("Sitemap: https://mushroommob.org/sitemap-index.xml")) {
@@ -316,6 +320,12 @@ if (!readFileSync(join(dist, "admin/config.yml"), "utf8").includes("name: github
 if (!home.includes('href="https://x.com/TheMushroomMob"')) {
   fail("Homepage footer is missing the X link");
 }
+if (!home.includes('href="https://www.pinterest.com/MushroomMob"')) {
+  fail("Homepage footer is missing the Pinterest link");
+}
+if (!home.includes('href="https://facebook.com/1525941237267174"')) {
+  fail("Homepage footer is missing the Facebook link");
+}
 const homeTitle = home.match(/<title>([^<]*)<\/title>/)?.[1] ?? "";
 if (homeTitle !== "Mushroom Mob: the family business is your health") {
   fail(`Homepage title is "${homeTitle}"`);
@@ -325,7 +335,27 @@ if ((homeTitle.match(/Mushroom Mob/g) ?? []).length !== 1) {
 }
 
 function jsonLd(html) {
-  return html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1] ?? "";
+  return [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+    .map((match) => match[1])
+    .join("\n");
+}
+
+const homeLd = jsonLd(home);
+if (!homeLd.includes('"@type":"Organization"')) fail("Homepage is missing Organization JSON-LD");
+if (!homeLd.includes('"@type":"WebSite"')) fail("Homepage is missing WebSite JSON-LD");
+if (!homeLd.includes('"url":"https://mushroommob.org/"')) {
+  fail("Homepage JSON-LD is missing the site URL");
+}
+if (!homeLd.includes('"logo":"https://mushroommob.org/images/logo.jpg"')) {
+  fail("Homepage Organization JSON-LD is missing the logo");
+}
+for (const profile of [
+  "https://x.com/TheMushroomMob",
+  "https://www.pinterest.com/MushroomMob",
+  "https://facebook.com/1525941237267174",
+  "https://shop.mushroommob.org",
+]) {
+  if (!homeLd.includes(profile)) fail(`Homepage Organization JSON-LD is missing ${profile}`);
 }
 
 for (const path of pages) {

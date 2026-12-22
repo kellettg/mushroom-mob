@@ -12,6 +12,13 @@ export const site = {
   tagline: "A journal for the mushroom-curious",
 } as const;
 
+/** Official profiles used in the footer and in Organization JSON-LD. */
+export const profiles = {
+  x: "https://x.com/TheMushroomMob",
+  pinterest: "https://www.pinterest.com/MushroomMob",
+  facebook: "https://facebook.com/1525941237267174",
+} as const;
+
 export const disclosures = {
   footer:
     "We earn a commission on some links, at no cost to you. For educational purposes only, not medical advice.",

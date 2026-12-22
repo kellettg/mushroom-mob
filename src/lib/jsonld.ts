@@ -1,6 +1,7 @@
 import type { Article } from "./content";
 import { recipes } from "./recipes";
-import { site } from "../site";
+import { shopUrl } from "../config/shop";
+import { profiles, site } from "../site";
 import { topicByName, topicHref, type Topic } from "./topics";
 
 export function isoDate(date: Date): string {
@@ -46,6 +47,39 @@ export function crumbsJsonLd(items: { name: string; url: string }[]) {
 
 export function homeUrl(): string {
   return new URL("/", site.url).href;
+}
+
+function organizationId(): string {
+  return `${homeUrl()}#organization`;
+}
+
+function websiteId(): string {
+  return `${homeUrl()}#website`;
+}
+
+/** Site-wide brand entities. Page graphs should reference these by @id. */
+export function siteJsonLd() {
+  const url = homeUrl();
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": organizationId(),
+        name: site.name,
+        url,
+        logo: new URL("/images/logo.jpg", site.url).href,
+        sameAs: [profiles.x, profiles.pinterest, profiles.facebook, shopUrl],
+      },
+      {
+        "@type": "WebSite",
+        "@id": websiteId(),
+        name: site.name,
+        url,
+        publisher: { "@id": organizationId() },
+      },
+    ],
+  };
 }
 
 export function articleJsonLd(article: Article) {
@@ -106,11 +140,7 @@ export function topicJsonLd(topic: Topic, articles: Article[]) {
         name: topic.name,
         description: topic.description,
         url,
-        isPartOf: {
-          "@type": "WebSite",
-          name: site.name,
-          url: site.url,
-        },
+        isPartOf: { "@id": websiteId() },
         mainEntity: {
           "@type": "ItemList",
           itemListElement: articles.map((article, index) => ({
