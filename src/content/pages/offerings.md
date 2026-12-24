@@ -1,13 +1,13 @@
 ---
 title: 'Offers you can''t refuse: the family''s picks'
-description: "Two fruiting-body extract shops that print beta-glucan numbers, and a membership for mind-expanding mushroom education where that work is legal."
+description: "Two fruiting-body extract shops that print beta-glucan numbers, a grow-kit shop for oysters and lion's mane, and a membership for mind-expanding mushroom education where that work is legal."
 hero: /images/offerings/mushrooms.jpg
 heroAlt: Mushrooms
 ---
 
 # Offers you can't refuse: the family's picks
 
-Three places the family actually sends people. Two extract shops that put fruiting-body content and beta-glucan numbers on the label. One membership community for education and guidance about mind-expanding mushrooms, in places where that work is legal.
+Four places the family actually sends people. Two extract shops that put fruiting-body content and beta-glucan numbers on the label. One shop for beginner oyster and lion's mane grow kits. One membership community for education and guidance about mind-expanding mushrooms, in places where that work is legal.
 
 *We earn a commission on some links, at no cost to you.*
 
@@ -35,7 +35,7 @@ We look for third-party testing for potency and contaminants.
 
 No disease claims, ever.
 
-Real Mushrooms and FreshCap made this list because they meet that standard in public, on the label. SoulCybin is a different kind of invitation, and we say so plainly below.
+Real Mushrooms and FreshCap made this list because they meet that standard in public, on the label. Mushroom Grow Kit Co. is here for growing kits. SoulCybin is a different kind of invitation, and we say so plainly below.
 
 <div id="picks"></div>
 
@@ -58,6 +58,16 @@ Organic fruiting-body extracts, CCOF organic, with third-party beta-glucan testi
 **Who it's for:** For anyone who wants a straightforward extract shop and likes seeing the test results on the packaging.
 
 [Shop FreshCap](https://freshcap.com/)
+
+### Mushroom Grow Kit Co.
+
+![Mushroom Grow Kit Co. logo](/images/offerings/mushroom-grow-kit-co-logo.png)
+
+Beginner spray-and-grow kits and fruiting blocks for oysters and lion's mane. The kits arrive ready to mist, with instructions, and the company guarantees the first flush. Use code MUSHMOB at checkout for 10% off.
+
+**Who it's for:** For anyone who wants fresh gourmet mushrooms from a kit on the kitchen counter.
+
+[Shop Mushroom Grow Kit Co.](https://www.mushroomgrowkitco.com/MUSHMOB)
 
 ### SoulCybin
 

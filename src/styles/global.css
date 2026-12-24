@@ -415,6 +415,12 @@ button:hover {
   max-width: 18rem;
 }
 
+.prose img[alt="Mushroom Grow Kit Co. logo"] {
+  height: auto;
+  width: min(100%, 16rem);
+  max-width: 16rem;
+}
+
 .prose img[alt="SoulCybin logo"] {
   height: auto;
   width: min(100%, 26rem);
