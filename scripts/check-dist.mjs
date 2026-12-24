@@ -310,6 +310,29 @@ if (allHtml.includes('href="/merch"') || allHtml.includes('href="/merch/"')) {
   fail("Built site still links /merch");
 }
 if (!allHtml.includes("soulcybin.org/mage")) fail("SoulCybin link missing");
+const offeringsPage = pages.find(
+  (path) => path.endsWith("/offerings/index.html") || path.endsWith("/offerings.html"),
+);
+if (!offeringsPage) fail("Offerings page was not built");
+else {
+  const offeringsHtml = readFileSync(offeringsPage, "utf8");
+  if (!offeringsHtml.includes("https://www.mushroomgrowkitco.com/MUSHMOB")) {
+    fail("Offerings page is missing the Mushroom Grow Kit Co. affiliate link");
+  }
+  if (!offeringsHtml.includes("/images/offerings/mushroom-grow-kit-co-logo.png")) {
+    fail("Offerings page is missing the Mushroom Grow Kit Co. logo");
+  }
+  if (
+    !offeringsHtml.includes(
+      'href="https://www.mushroomgrowkitco.com/MUSHMOB" rel="sponsored noopener noreferrer"',
+    ) &&
+    !offeringsHtml.includes(
+      'rel="sponsored noopener noreferrer" href="https://www.mushroomgrowkitco.com/MUSHMOB"',
+    )
+  ) {
+    fail("Offerings Mushroom Grow Kit Co. link is missing sponsored rel");
+  }
+}
 if (!readFileSync(join(dist, "admin/index.html"), "utf8").includes("sveltia-cms.js")) {
   fail("Admin page is missing");
 }
