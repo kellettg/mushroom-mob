@@ -1,5 +1,5 @@
 ---
-title: Mushroom coffee claims about focus and the afternoon crash, checked against the research
+title: Why mushroom coffee feels smoother than a regular cup
 seoTitle: "Mushroom coffee focus claims, checked"
 description: No study has tested mushroom coffee itself. The lion's mane and cordyceps trials behind the focus and energy claims used gram-level doses, and a cup with less coffee carries less caffeine.
 seoDescription: "No study has tested mushroom coffee itself. Lion's mane and cordyceps trials used gram-level doses, and a cup with less coffee carries less caffeine."
