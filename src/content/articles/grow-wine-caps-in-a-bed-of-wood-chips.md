@@ -11,7 +11,7 @@ heroAlt: Five wine cap mushrooms with burgundy caps and thick cream stems rising
 
 *Wine caps (Stropharia rugosoannulata) pushing up through dark, woody mulch. Ann F. Berger, CC BY-SA 3.0.*
 
-How we sourced this: the steps come from North Spore's growing guide and spawn instructions, a spawn-rate trial that Field & Forest Products ran in Wisconsin, and a USDA SARE farmer grant report on wine caps grown alongside vegetables. The nematode detail comes from a 2006 lab study.
+How we sourced this: the steps come from North Spore's growing guide and spawn instructions, [a spawn-rate trial that Field & Forest Products ran](https://fieldforest.net/blog/how-much-spawn-do-i-need-to-plant-a-wine-cap-bed/) in Wisconsin, and a USDA SARE farmer grant report on wine caps grown alongside vegetables. The nematode detail comes from a 2006 lab study.
 
 If our [shiitake log guide](/journal/growing-shiitake-on-logs) made you wince at the six-to-18-month wait, try wine caps. You sprinkle spawn between layers of wood chips, water it when you water the tomatoes, and the bed can fruit the same year you build it (as little as two months, North Spore's spawn page says). North Spore calls it perhaps the easiest mushroom to grow outdoors. Its other names are king stropharia and garden giant, because a cap left alone can reach the size of a dinner plate.
 
@@ -67,9 +67,9 @@ Always cook wine caps. North Spore notes that some people get an upset stomach a
 
 ## What a wine cap bed does for the garden
 
-In a 2006 lab study, Hong Luo and colleagues watched wine cap cultures immobilize a free-living nematode within minutes and the pine wilt nematode within hours. The first kind was completely digested in 24 to 48 hours. The fungus attacks with spiky cells called acanthocytes, and the team's soil tests suggested the spikes work in soil too. Those results come from lab dishes and soil samples, and no one has measured yet how much pest control a backyard bed adds.
+[In a 2006 lab study, Hong Luo and colleagues](https://pubmed.ncbi.nlm.nih.gov/16598005/) watched wine cap cultures immobilize a free-living nematode within minutes and the pine wilt nematode within hours. The first kind was completely digested in 24 to 48 hours. The fungus attacks with spiky cells called acanthocytes, and the team's soil tests suggested the spikes work in soil too. Those results come from lab dishes and soil samples, and no one has measured yet how much pest control a backyard bed adds.
 
-The farm trial points the same hopeful way. With a USDA SARE grant, Field & Forest Products grew tomatoes, corn and black beans in plots with and without wine caps over three years. They consistently measured larger, healthier crop plants in the wine cap plots, and tomato yields were higher on average than in the straw-only and control plots. The fungus also broke the mulch down faster and warmed the bed.
+The farm trial points the same hopeful way. [With a USDA SARE grant, Field & Forest Products grew tomatoes](https://projects.sare.org/project-reports/fnc20-1208/), corn and black beans in plots with and without wine caps over three years. They consistently measured larger, healthier crop plants in the wine cap plots, and tomato yields were higher on average than in the straw-only and control plots. The fungus also broke the mulch down faster and warmed the bed.
 
 Top the bed up with fresh chips each year and it keeps fruiting for several seasons.
 

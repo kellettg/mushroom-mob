@@ -56,6 +56,10 @@ Over the next 10 to 21 days, white cobwebby mycelium will weave through the subs
 
 ## Fruit, harvest, and get a second flush
 
+![Cultivated oyster mushrooms (Pleurotus ostreatus) with pale gray caps growing from a wood chip substrate.](/images/journal/grow-oyster-mushrooms-in-a-five-gallon-bucket/oyster-pleurotus-ostreatus-on-wood-chips.jpg)
+
+*Cultivated oyster mushrooms (Pleurotus ostreatus) on wood chips. Zinnmann, CC BY-SA 3.0.*
+
 Once tiny knots of pins start poking through the drilled holes, move the bucket into its fruiting spot: a shady, wind-sheltered corner of a porch, a cool garage, or a humid fruiting room (50 to 80°F for most oysters, with Field & Forest calling 60 to 70°F and 80% humidity the sweet spot). Pull off the trash bag so the mushrooms get fresh air, and mist the outside of the holes with a spray bottle a few times a day so the baby pins don't dry out and stall.
 
 Within about a week of pinning, full clusters will fan out. Slice each whole cluster flush against the bucket with a sharp knife right as the cap edges begin to flatten and curl upward, just before they drop a heavy cloud of white spores.

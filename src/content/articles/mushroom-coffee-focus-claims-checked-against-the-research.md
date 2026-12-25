@@ -12,7 +12,7 @@ heroAlt: A white, shaggy lion's mane mushroom (Hericium erinaceus) on burlap at 
 
 *Lion's mane (Hericium erinaceus) at a USDA farmers market. USDA, public domain.*
 
-Mushroom coffee is having a big moment, and the ads promise sharper focus and no afternoon crash. When PolitiFact checked five of those selling points on November 18, 2026, its reporters found no scientific studies that tested mushroom coffee itself. The research behind the claims comes from trials of lion's mane (*Hericium erinaceus*), cordyceps and other mushrooms taken on their own, usually as capsules. Several of those trials found real changes in attention and memory scores.
+Mushroom coffee is having a big moment, and the ads promise sharper focus and no afternoon crash. When [PolitiFact checked five of those selling points](https://politifact.com/article/2026/nov/18/mushroom-coffee-health-studies-research-gut-health/) on November 18, 2026, its reporters found no scientific studies that tested mushroom coffee itself. The research behind the claims comes from trials of lion's mane (*Hericium erinaceus*), cordyceps and other mushrooms taken on their own, usually as capsules. Several of those trials found real changes in attention and memory scores.
 
 ## What goes into the cup
 
@@ -20,14 +20,18 @@ Most mushroom coffees mix instant coffee with powdered mushroom extracts. Lion's
 
 The price runs higher than plain instant coffee. PolitiFact put a 7- or 8-ounce container of instant coffee at under $10, and a similar amount of mushroom coffee at $15 to $35.
 
+![Range bars comparing the price of a 7- or 8-ounce container: instant coffee under $10, and mushroom coffee from $15 to $35.](/images/journal/mushroom-coffee-focus-claims-checked-against-the-research/price-instant-vs-mushroom-coffee.svg)
+
+*Price of instant coffee and mushroom coffee, from [PolitiFact, November 2026](https://politifact.com/article/2026/nov/18/mushroom-coffee-health-studies-research-gut-health/).*
+
 ## The focus claim and the lion's mane trials
 
-Lion's mane is the mushroom most often tied to focus. A systematic review published in *Nutrients* on December 16, 2026 gathered 15 randomized trials of medicinal mushrooms for cognition and mood, and nine of them tested lion's mane. The reviewers found the most encouraging results in older adults with mild cognitive impairment, people with Alzheimer's disease, and healthy older adults.
+Lion's mane is the mushroom most often tied to focus. [A systematic review published in *Nutrients* on December 16, 2026](/journal/what-a-december-review-of-15-trials-found-about-mushrooms-memory-and-mood) gathered 15 randomized trials of medicinal mushrooms for cognition and mood, and nine of them tested lion's mane. The reviewers found the most encouraging results in older adults with mild cognitive impairment, people with Alzheimer's disease, and healthy older adults.
 
 Two trials looked at quick effects in younger adults:
 
-- Docherty and colleagues (2023) gave 41 healthy adults aged 18 to 45 either 1.8 g of a lion's mane blend or a placebo. An hour after one dose, the lion's mane group was faster on the Stroop test, which measures attention. The same group recalled fewer words on an immediate recall task.
-- La Monica and colleagues (2023) ran a crossover trial in 40 healthy adults, with each person trying 1 g of lion's mane, a guayusa tea extract and a placebo on separate days. After lion's mane, reaction times improved on the N-Back and Go/No-go tasks, and people attempted more Serial 7s.
+- [Docherty and colleagues (2023)](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain) gave 41 healthy adults aged 18 to 45 either 1.8 g of a lion's mane blend or a placebo. An hour after one dose, the lion's mane group was faster on the Stroop test than it had been before the dose (688 ms vs. 738 ms). The same group recalled fewer words on an immediate recall task than it had before the dose.
+- [La Monica and colleagues (2023)](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain) ran a crossover trial in 40 healthy adults, with each person trying 1 g of lion's mane, a guayusa tea extract and a placebo on separate days. After lion's mane, reaction times on the Go/No-go task were quicker at 2 hours than before the dose, N-Back reaction time was quicker at 2 hours than at 1 hour, and people attempted more Serial 7s at 2 hours than before the dose.
 
 Our article on [what the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain) walks through the doses and results trial by trial.
 

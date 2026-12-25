@@ -19,35 +19,39 @@ That plain-looking bracket also has decades of human trials behind it, most of t
 
 ## How turkey tail became a medicine in Japan
 
-The National Cancer Institute's summary for health professionals describes polysaccharide-K (PSK, also called krestin) as a purified hot water extract of cultivated turkey tail mycelium, made by the Kureha Corporation. PSK is an approved product used in cancer treatment in Japan. It has been given alongside standard treatment to thousands of patients since the mid-1970s, and few adverse events have been reported. China makes a related extract called polysaccharopeptide, or PSP.
+[The National Cancer Institute's summary](https://www.cancer.gov/about-cancer/treatment/cam/hp/mushrooms-pdq) for health professionals describes polysaccharide-K (PSK, also called krestin) as a purified hot water extract of cultivated turkey tail mycelium, made by the Kureha Corporation. PSK is an approved product used in cancer treatment in Japan. It has been given alongside standard treatment to thousands of patients since the mid-1970s, and few adverse events have been reported. China makes a related extract called polysaccharopeptide, or PSP.
 
-In the United States, the FDA has not approved either extract as a cancer treatment, as Memorial Sloan Kettering's herb guide points out. Most of the trial numbers below come from PSK.
+In the United States, the FDA has not approved either extract as a cancer treatment, as [Memorial Sloan Kettering's herb guide](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/coriolus-versicolor) points out. Most of the trial numbers below come from PSK.
+
+![A rosette of turkey tail (Trametes versicolor) with banded gray, cream and brown edges growing on a mossy stump.](/images/journal/what-the-human-studies-found-about-turkey-tail/turkey-tail-trametes-versicolor-on-mossy-stump.jpg)
+
+*Turkey tail (Trametes versicolor) on a mossy stump. AnRo0002, CC0.*
 
 ## The colorectal cancer trials
 
-Sakamoto and colleagues pooled three randomized trials with 1,094 patients who'd had surgery for colorectal cancer, each followed for at least five years. Everyone received chemotherapy, and half also took PSK.
+[Sakamoto and colleagues](https://pubmed.ncbi.nlm.nih.gov/16133112/) pooled three randomized trials with 1,094 patients who'd had surgery for colorectal cancer, each followed for at least five years. Everyone received chemotherapy, and half also took PSK.
 
 The risk ratio for death was 0.71 (p = 0.006), so the PSK groups had about 29 percent lower risk of dying during follow-up. The risk ratio for disease-free survival was 0.72 (p = 0.003).
 
-In 2022 a Cochrane team led by Karen Pilkington reviewed seven randomized trials of turkey tail extracts in 1,569 people with colorectal cancer, six of them in Japan. Five-year survival was higher with the extract (risk ratio 1.08), which works out to one extra person alive at five years for every 16 people treated. In three small studies with 133 people, low white blood cell counts (neutropenia) were less common with the extract (risk ratio 0.41). The reviewers rated the evidence as low to very low certainty and pointed out that the chemotherapy in these trials is older than what's used today.
+In 2022 a [Cochrane team led by Karen Pilkington](https://pubmed.ncbi.nlm.nih.gov/36445793/) reviewed seven randomized trials of turkey tail extracts in 1,569 people with colorectal cancer, six of them in Japan. Five-year survival was higher with the extract (risk ratio 1.08), which works out to one extra person alive at five years for every 16 people treated. In three small studies with 133 people, low white blood cell counts (neutropenia) were less common with the extract (risk ratio 0.41). The reviewers rated the evidence as low to very low certainty and pointed out that the chemotherapy in these trials is older than what's used today.
 
 ## The stomach cancer trials
 
-Oba and colleagues pooled eight randomized trials with 8,009 patients who'd had curative surgery for gastric cancer. They compared chemotherapy alone with chemotherapy plus PSK. The hazard ratio for death was 0.88 (p = 0.018), about 12 percent lower risk, and the results were consistent across the eight trials.
+[Oba and colleagues](https://pubmed.ncbi.nlm.nih.gov/17106715/) pooled eight randomized trials with 8,009 patients who'd had curative surgery for gastric cancer. They compared chemotherapy alone with chemotherapy plus PSK. The hazard ratio for death was 0.88 (p = 0.018), about 12 percent lower risk, and the results were consistent across the eight trials.
 
 ## Thirteen trials across several cancers
 
-A 2012 meta-analysis by Eliza, Fai and Chung pulled together 13 randomized trials of yun zhi preparations. People randomized to yun zhi had a 9 percent absolute reduction in five-year mortality, or one additional person alive for every 11 treated. The effect was clearest in breast, stomach and colorectal cancer treated with chemotherapy.
+A 2012 meta-analysis by [Eliza, Fai and Chung](https://pubmed.ncbi.nlm.nih.gov/22185453/) pulled together 13 randomized trials of yun zhi preparations. People randomized to yun zhi had a 9 percent absolute reduction in five-year mortality, or one additional person alive for every 11 treated. The effect was clearest in breast, stomach and colorectal cancer treated with chemotherapy.
 
 ## Nine women after breast cancer treatment
 
-Torkelson and colleagues ran a two-center phase 1 trial with women who had just finished radiotherapy for breast cancer. Nine women took 3, 6 or 9 grams a day of a turkey tail preparation for six weeks, three women at each dose.
+[Torkelson and colleagues](https://pubmed.ncbi.nlm.nih.gov/22701186/) ran a two-center phase 1 trial with women who had just finished radiotherapy for breast cancer. Nine women took 3, 6 or 9 grams a day of a turkey tail preparation for six weeks, three women at each dose.
 
 The preparation was well tolerated: nine adverse events were reported, seven mild, one moderate and one severe. The immune numbers moved in a hopeful direction. Lymphocyte counts trended up at 6 and 9 grams a day, natural killer cell activity rose at 6 grams, and CD8 T cells and B cells rose with dose. This was a safety study with three people per dose, built to set up larger trials.
 
 ## Gut bacteria in healthy volunteers
 
-Pallav and colleagues randomized 24 healthy volunteers to PSP from turkey tail, the antibiotic amoxicillin, or no treatment, and tracked their stool microbiome for eight weeks. Twenty-two finished.
+[Pallav and colleagues](https://pubmed.ncbi.nlm.nih.gov/25006989/) randomized 24 healthy volunteers to PSP from turkey tail, the antibiotic amoxicillin, or no treatment, and tracked their stool microbiome for eight weeks. Twenty-two finished.
 
 PSP produced clear and consistent changes in gut bacteria that fit the pattern of a prebiotic, a food for helpful microbes. Amoxicillin shifted the microbiome too, and those changes were still there 42 days after the antibiotic ended. Each person's starting microbiome stayed fairly stable throughout and outweighed the treatment effects.
 

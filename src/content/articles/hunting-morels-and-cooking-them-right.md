@@ -17,11 +17,15 @@ What you're after is a honeycomb cap on a hollow stem, and for our money the bes
 
 ## Where morels come up
 
-North America has more kinds of morels than the older field guides listed. In 2012, Michael Kuo and colleagues used DNA to sort out 19 species in Canada and the United States, 14 of them new to science. The key on Kuo's MushroomExpert site gives a few habits worth knowing out West.
+North America has more kinds of morels than the older field guides listed. In 2012, [Michael Kuo and colleagues used DNA](https://pubmed.ncbi.nlm.nih.gov/22495449/) to sort out 19 species in Canada and the United States, 14 of them new to science. The key on Kuo's MushroomExpert site gives a few habits worth knowing out West.
 
 Burn morels (Morchella tomentosa, M. capitata, M. sextelata and M. septimelata) come up in western conifer forests that have burned, usually within a year or two of the fire. Landscaping morels, M. rufobrunnea and M. importuna, show up in wood chip mulch along the West Coast in winter and spring, so the flower beds outside an office park are fair game to look at (ask before you pick). M. populiphila grows under black cottonwoods along western rivers.
 
 The DNA work also retired a few campfire names. The eastern "gray morel" turned out to be a young yellow morel, and the "pickles" and "greenies" of western commercial pickers aren't separate species.
+
+![A yellow morel (Morchella esculenta) with a honeycomb cap growing among wild garlic leaves in a riverside forest.](/images/journal/hunting-morels-and-cooking-them-right/morel-morchella-esculenta-with-wild-garlic.jpg)
+
+*A common morel (Morchella esculenta) among wild garlic. Achim Lammerts, CC BY-SA 4.0.*
 
 ## Slice every one in half
 
@@ -35,11 +39,11 @@ False morels (Gyromitra) look more like a brain than a honeycomb. Gyromitra escu
 
 ## Why false morels are trouble
 
-False morels contain gyromitrin, which the body breaks down into monomethylhydrazine. Researchers at the Michigan Poison & Drug Information Center went through 19 years of calls, 2002 through 2020, and found 118 cases of people who'd eaten gyromitrin mushrooms, 108 of them G. esculenta. Of the 83 who got sick, about three in four had stomach and gut symptoms, about one in four had neurological symptoms, and 14 had liver injury. Nobody died, and most recovered with supportive care. Some people still cook and eat false morels on purpose, which is how these calls keep coming in. Brainy or chambered, leave it in the woods.
+False morels contain gyromitrin, which the body breaks down into monomethylhydrazine. [Researchers at the Michigan Poison & Drug Information Center](https://pubmed.ncbi.nlm.nih.gov/38908526/) went through 19 years of calls, 2002 through 2020, and found 118 cases of people who'd eaten gyromitrin mushrooms, 108 of them G. esculenta. Of the 83 who got sick, about three in four had stomach and gut symptoms, about one in four had neurological symptoms, and 14 had liver injury. Nobody died, and most recovered with supportive care. Some people still cook and eat false morels on purpose, which is how these calls keep coming in. Brainy or chambered, leave it in the woods.
 
 ## Cook every morel, even store-bought ones
 
-In the spring of 2023, 51 people got sick after eating at one restaurant in Bozeman, Montana. Three were hospitalized and two died, both of whom had chronic health conditions. The CDC's report in MMWR traced the outbreak to a special sushi roll made with morels that had been cultivated in China and shipped in fresh. On some days the morels were served raw and cold-marinated, and on one day a hot sauce was poured over them before marinating.
+In the spring of 2023, 51 people got sick after eating at one restaurant in Bozeman, Montana. Three were hospitalized and two died, both of whom had chronic health conditions. [The CDC's report in MMWR](https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm) traced the outbreak to a special sushi roll made with morels that had been cultivated in China and shipped in fresh. On some days the morels were served raw and cold-marinated, and on one day a hot sauce was poured over them before marinating.
 
 People who ate raw morels were more likely to get sick than people who ate partly cooked ones, and the more morels someone ate, the higher the risk. Testing never found the culprit. The CDC advises cooking morels before eating them, and we do it every time.
 

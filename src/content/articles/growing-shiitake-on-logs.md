@@ -29,6 +29,10 @@ How soon to inoculate after cutting is an open question. Some growers wait four 
 
 ## Step 2. Choose the logs
 
+![Wild shiitake (Lentinula edodes) with brown, cracked caps growing from a moss-covered fallen log.](/images/journal/growing-shiitake-on-logs/wild-shiitake-lentinula-edodes-on-mossy-log.jpg)
+
+*Wild shiitake (Lentinula edodes) on a fallen birch log in Hokkaido, Japan. Ezonokuma, CC BY-SA 3.0.*
+
 White oak, freshly cut from a living tree, is the gold standard in both guides. Ohio State prefers white oaks (white, bur, chinquapin) over red oaks and also rates American beech, ironwood, sugar maple and sweetgum as excellent. Virginia Tech adds other oaks, hornbeams, birch and hickories. Ohio State says to skip elm, soft hardwoods like cottonwood and aspen, evergreens and fruit trees.
 
 The classic log is 3 to 4 feet long and 4 to 6 inches across. That's small enough to lift and big enough not to dry out fast. Keep the bark intact and the logs off the dirt.
@@ -87,7 +91,7 @@ Strain makes a huge difference. Ohio State found an 11-fold difference in yield 
 
 ## Why bother
 
-Log-grown shiitake taste wonderful, and eating them may do you good. In a University of Florida study, Dai and colleagues had 52 healthy adults aged 21 to 41 eat 5 or 10 grams of dried shiitake every day for four weeks. Compared with their own blood samples from before, their gamma delta T cells multiplied 60 percent more in lab tests and their NK-T cells twice as much. Saliva IgA, a gut-immunity marker, went up, and C-reactive protein, an inflammation marker, went down. There was no placebo group.
+Log-grown shiitake taste wonderful, and eating them may do you good. In a University of Florida study, [Dai and colleagues](/journal/shiitake-tofu-and-mustard-greens-soup) had 52 healthy adults aged 21 to 41 eat 5 or 10 grams of dried shiitake every day for four weeks. Compared with their own blood samples from before, their gamma delta T cells multiplied 60 percent more in lab tests and their NK-T cells twice as much. Saliva IgA, a gut-immunity marker, went up, and C-reactive protein, an inflammation marker, went down. There was no placebo group.
 
 When your first flush comes in, try our [shiitake, tofu and mustard greens soup](/journal/shiitake-tofu-and-mustard-greens-soup), and read why shiitake are rich in [ergothioneine](/journal/ergothioneine-the-longevity-vitamin-in-your-stir-fry).
 

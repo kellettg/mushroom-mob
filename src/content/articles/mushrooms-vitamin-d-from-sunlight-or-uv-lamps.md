@@ -12,19 +12,23 @@ heroAlt: Sliced white button mushrooms (Agaricus bisporus) on a cutting board, w
 
 *Sliced white button mushrooms (Agaricus bisporus), with the gills showing. Brooke Ottley, CC BY 3.0.*
 
-Mushrooms are one of the few foods that can make vitamin D, and they do it the way our skin does, with ultraviolet light. In a 2015 study, Paul Urbain and colleagues left sliced white button mushrooms (*Agaricus bisporus*) in the sun. After just 15 minutes, the vitamin D2 content had climbed to the equivalent of 17.6 μg, or 704 IU, per 100 g of fresh mushrooms, which the authors compared to levels in Atlantic salmon.
+Mushrooms are one of the few foods that can make vitamin D, and they do it the way our skin does, with ultraviolet light. [In a 2015 study, Paul Urbain and colleagues](https://doi.org/10.1021/acs.jafc.5b02945) left sliced white button mushrooms (*Agaricus bisporus*) in the sun. After just 15 minutes, the vitamin D2 content had climbed to the equivalent of 17.6 μg, or 704 IU, per 100 g of fresh mushrooms, which the authors compared to levels in Atlantic salmon.
 
 ## How a mushroom makes vitamin D2
 
 Mushrooms contain ergosterol, a compound in their cell walls that works much like the cholesterol in human skin. When UVB light (wavelengths from 280 to 315 nm) hits ergosterol, it converts to vitamin D2, also called ergocalciferol. Mushrooms grown in the dark have very little vitamin D2.
 
-The gills hold the most ergosterol. In shiitake (*Lentinula edodes*), the gills have about twice the ergosterol of the cap, and under UVB they produced up to four times as much vitamin D2 as the cap, according to a 2018 review in *Nutrients*. That's why sliced mushrooms, with more surface exposed, make more vitamin D2 than whole ones under the same light.
+The gills hold the most ergosterol. In shiitake (*Lentinula edodes*), the gills have about twice the ergosterol of the cap, and under UVB they produced up to four times as much vitamin D2 as the cap, [according to a 2018 review in *Nutrients*](https://doi.org/10.3390/nu10101498). That's why sliced mushrooms, with more surface exposed, make more vitamin D2 than whole ones under the same light.
 
 ## Sun on the counter
 
 Urbain's team tracked sliced white button mushrooms through sun-drying. Vitamin D2 rose steadily through the first hour, leveled off over the next few hours, and then dropped after two more hours of exposure. How much you get depends on the season, the latitude, the weather and the time of day.
 
 A 2018 review in *Nutrients* summed up the practical side. Fresh button mushrooms set out in midday sun for 15 to 120 minutes usually produced more than 10 μg of vitamin D2 per 100 g. At midday in midsummer in Germany, sliced mushrooms reached 17.5 μg per 100 g after 15 minutes and 32.5 μg per 100 g after 60 minutes.
+
+![Bar chart of vitamin D2 in sliced white button mushrooms after midday sun: 17.5 μg per 100 g after 15 minutes and 32.5 μg per 100 g after 60 minutes, with a dashed line at the 15 μg adult daily intake up to age 70.](/images/journal/mushrooms-vitamin-d-from-sunlight-or-uv-lamps/vitamin-d2-after-midday-sun.svg)
+
+*Vitamin D2 in sliced white button mushrooms after midday sun. [Cardwell et al., 2018 review](https://doi.org/10.3390/nu10101498).*
 
 For comparison, the recommended daily intake of vitamin D is 600 IU (15 μg) for adults up to age 70, and 800 IU (20 μg) after that.
 
@@ -38,15 +42,15 @@ Growers use UV lamps after harvest for the same effect, and some stores sell mus
 
 ## What happened in people's blood
 
-A German trial published in 2011 gave 26 young adults with low vitamin D a soup made from UVB-treated button mushrooms, a vitamin D2 supplement, or a placebo, over 5 weeks in winter. Blood vitamin D rose by 3.9 nmol/L per week in the mushroom group and 4.7 nmol/L per week in the supplement group, a similar result. The placebo group didn't rise.
+[A German trial published in 2011](https://pubmed.ncbi.nlm.nih.gov/21540874/) gave 26 young adults with low vitamin D a soup made from UVB-treated button mushrooms, a vitamin D2 supplement, or a placebo, over 5 weeks in winter. Blood vitamin D rose by 3.9 nmol/L per week in the mushroom group and 4.7 nmol/L per week in the supplement group, a similar result. The placebo group didn't rise.
 
-Researchers at Purdue University ran a winter trial with 41 adults classified as overweight or with class I obesity, published in *Foods* on May 2, 2026. Half ate 84 g of fresh UV-exposed cremini twice a day for 6 weeks, and half ate a teaspoon of breadcrumbs twice a day. The mushroom group saw vitamin D2 in the blood rise by 2.4 ng/mL, compared with 0.1 ng/mL in the control group. Vitamin D3, the form the body makes from sunlight, fell by 4.9 ng/mL in the mushroom group and 2.3 ng/mL in the control group. Total vitamin D declined over the winter in both groups by about the same amount.
+Researchers at Purdue University ran a winter trial with 41 adults classified as overweight or with class I obesity, [published in *Foods* on May 2, 2026](https://doi.org/10.3390/foods15091572). Half ate 84 g of fresh UV-exposed cremini twice a day for 6 weeks, and half ate a teaspoon of breadcrumbs twice a day. The mushroom group saw vitamin D2 in the blood rise by 2.4 ng/mL, compared with 0.1 ng/mL in the control group. Vitamin D3, the form the body makes from sunlight, fell by 4.9 ng/mL in the mushroom group and 2.3 ng/mL in the control group. Total vitamin D declined over the winter in both groups by about the same amount.
 
 The Purdue team also found that 7 of 21 mushroom samples, all collected from January 2024 onward, contained almost no vitamin D2, so the mushrooms people ate varied a lot from week to week.
 
 ## Inflammation and immune markers
 
-On December 21, 2026, the same Purdue group published a second paper in *Foods* on the same trial, this time looking at inflammation and immune function. They measured a panel of inflammatory proteins, the antibodies IgA, IgM and IgG, the mix of immune cell types in the blood, and how those cells responded when stimulated in the lab. After adjusting for multiple testing, there were no differences between the mushroom and control groups from the start to week 6. People eating the mushrooms also reported slightly fewer headaches and stuffy noses, though the difference wasn't statistically significant. The study was funded by the Mushroom Council, and the authors reported no conflicts of interest.
+On December 21, 2026, the same Purdue group published [a second paper in *Foods*](https://doi.org/10.3390/foods15244625) on the same trial, this time looking at inflammation and immune function. They measured a panel of inflammatory proteins, the antibodies IgA, IgM and IgG, the mix of immune cell types in the blood, and how those cells responded when stimulated in the lab. After adjusting for multiple testing, there were no differences between the mushroom and control groups from the start to week 6. People eating the mushrooms also reported slightly fewer headaches and stuffy noses, though the difference wasn't statistically significant. The study was funded by the Mushroom Council, and the authors reported no conflicts of interest.
 
 So the clearest finding across these trials is that vitamin D2 from UV-exposed mushrooms gets absorbed. Mushrooms also bring their own nutrients, including the antioxidant ergothioneine, which we cover in [Ergothioneine, the "longevity vitamin" in your stir-fry](/journal/ergothioneine-the-longevity-vitamin-in-your-stir-fry).
 

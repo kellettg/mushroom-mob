@@ -23,11 +23,11 @@ In late November 2016, members of the Bay Area Mycological Society told the Cali
 
 Three of those patients needed liver transplants. One was an 18-month-old girl who had eaten half a cap. She developed liver failure, had a transplant, and was left with permanent neurologic impairment. The other patients recovered.
 
-Four of the cases were men aged 19 to 22 who ate the mushrooms thinking they were mind-expanding mushrooms picked from the wild. That mix-up is one reason we keep identification at the center of our Mind & Consciousness articles too.
+Four of the cases were men aged 19 to 22 who ate the mushrooms thinking they were psychoactive mushrooms picked from the wild. That mix-up is one reason we keep identification at the center of our Mind & Consciousness articles too.
 
 ## Why the poison is so dangerous
 
-Death caps carry toxins called amatoxins, mainly alpha-amanitin. The CDC report on the 2016 outbreak notes that amatoxins account for more than 90 percent of deaths from mushroom poisoning worldwide. They are heat stable, so cooking does not destroy them. A lethal dose can be as low as 0.1 mg per kilogram of body weight, and a single mushroom can hold up to 15 mg.
+Death caps carry toxins called amatoxins, mainly alpha-amanitin. [The CDC report on the 2016 outbreak](https://pubmed.ncbi.nlm.nih.gov/28570504/) notes that amatoxins account for more than 90 percent of deaths from mushroom poisoning worldwide. They are heat stable, so cooking does not destroy them. A lethal dose can be as low as 0.1 mg per kilogram of body weight, and a single mushroom can hold up to 15 mg.
 
 The course of amatoxin poisoning comes in three phases, and the middle one is the cruel part:
 
@@ -53,7 +53,7 @@ A photo and a field guide can narrow down what you've found. Neither can confirm
 
 ## A newcomer that spread
 
-Death caps are native to Europe. A 2009 genetic study led by Anne Pringle found strong evidence that North American populations came from Europe. The first California collections the team confirmed as death caps were made in Monterey in 1938 and on the UC Berkeley campus in 1945. The species is now established from Los Angeles County to Vancouver Island.
+Death caps are native to Europe. [A 2009 genetic study led by Anne Pringle](https://pubmed.ncbi.nlm.nih.gov/19207260/) found strong evidence that North American populations came from Europe. The first California collections the team confirmed as death caps were made in Monterey in 1938 and on the UC Berkeley campus in 1945. The species is now established from Los Angeles County to Vancouver Island.
 
 ## How to learn safely
 
@@ -90,4 +90,4 @@ Each of these is on our [Reading List](/reading-list). Pair a regional guide wit
 
 ## Keep reading
 
-Prefer to grow your mushrooms where you know exactly what they are? Read [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit). Curious about the research on mind-expanding mushrooms? The brain studies are in [Can a compound from mind-expanding mushrooms reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window), and the depression trials are in [What the psilocybin trials found about depression](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show).
+Prefer to grow your mushrooms where you know exactly what they are? Read [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit). Curious about the research on psychoactive mushrooms? The brain studies are in [Can a compound from psychoactive mushrooms reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window), and the depression trials are in [What the psilocybin trials found about depression](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show).

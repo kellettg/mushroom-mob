@@ -15,7 +15,7 @@ heroAlt: A cluster of egg-yolk yellow California chanterelles in oak leaf litter
 
 Our [death cap guide](/journal/meet-the-death-cap-before-you-forage) opened the Grow & Forage safety arc with the mushroom you need to know so you can avoid it. This one is the mushroom most people go looking for.
 
-Coastal California foragers have a nickname for the big local chanterelle: the mud puppy. Michael Kuo of MushroomExpert.com describes it as a messy, egg-yolk yellow mushroom that shoves up through mud and leaf litter under live oaks after heavy rains, often leaving lumps in the forest floor before it breaks the surface. For years people called it *Cantharellus cibarius*, the European chanterelle. In 2008 a paper by Arora and Dunham finally gave it its own name, *Cantharellus californicus*.
+Coastal California foragers have a nickname for the big local chanterelle: the mud puppy. [Michael Kuo of MushroomExpert.com describes](https://www.mushroomexpert.com/cantharellus_californicus.html) it as a messy, egg-yolk yellow mushroom that shoves up through mud and leaf litter under live oaks after heavy rains, often leaving lumps in the forest floor before it breaks the surface. For years people called it *Cantharellus cibarius*, the European chanterelle. In 2008 a paper by Arora and Dunham finally gave it its own name, *Cantharellus californicus*.
 
 ## Where and when to look
 

@@ -53,7 +53,7 @@ In The Guardian (August 27, 2020), the critic Richard Kerridge called it a "door
 
 The phrase "wood wide web" gave chapter 6 its title, and it has become shorthand for the idea that trees are linked underground by shared fungal networks that pass nutrients, and perhaps signals, between them.
 
-In 2023, Justine Karst and colleagues published a review in *Nature Ecology & Evolution* that examined those popular claims. They found that field evidence for common mycorrhizal networks in forests is still thin, and that the popular "mother tree" idea, of old trees nurturing seedlings through the network, has little peer-reviewed support so far. The underground partnerships between plants and fungi are real, and the bigger network stories give field researchers plenty to test.
+In 2023, [Justine Karst and colleagues published a review](https://pubmed.ncbi.nlm.nih.gov/36782032/) in *Nature Ecology & Evolution* that examined those popular claims. They found that field evidence for common mycorrhizal networks in forests is still thin, and that the popular "mother tree" idea, of old trees nurturing seedlings through the network, has little peer-reviewed support so far. The underground partnerships between plants and fungi are real, and the bigger network stories give field researchers plenty to test.
 
 Chapter 6 pairs well with Karst's review, and Sheldrake's book is a lively way into a debate that is still developing.
 

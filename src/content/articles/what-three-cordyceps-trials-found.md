@@ -14,29 +14,33 @@ heroAlt: Orange Cordyceps militaris fruiting bodies
 
 Cordyceps tubs promise better oxygen use. VO2max, the most oxygen your body can use at full effort, is hard to move once you're fit, so we went looking for trials where something on the treadmill or in the blood shifted. Here they are, with sizes and numbers as published.
 
+![Orange club-shaped fruiting bodies of Cordyceps militaris rising from moss and leaf litter on a forest floor.](/images/journal/what-three-cordyceps-trials-found/cordyceps-militaris-in-forest-litter.jpg)
+
+*Wild Cordyceps militaris in Estonia. Antrodia, CC BY-SA 3.0.*
+
 ## The UCLA trial in older adults
 
-Chen and colleagues gave 20 healthy adults aged 50 to 75 either a commercial Cordyceps sinensis product called Cs-4 (333 mg, three times a day, about 1 g daily) or placebo for 12 weeks.
+[Chen and colleagues](https://pubmed.ncbi.nlm.nih.gov/20804368/) gave 20 healthy adults aged 50 to 75 either a commercial Cordyceps sinensis product called Cs-4 (333 mg, three times a day, about 1 g daily) or placebo for 12 weeks.
 
 In the Cs-4 group, the metabolic threshold, the point where lactate starts building, rose 10.5%, from 0.83 to 0.93 liters of oxygen per minute (p < 0.02). The ventilatory threshold rose 8.5%, from 1.25 to 1.36 liters per minute. The placebo group showed no significant change. VO2max itself didn't move in either group, so the gain was in how hard people could work before fading.
 
 ## The North Carolina trial in young adults
 
-Hirsch and colleagues gave 28 young adults (average age 22.7) 4 g a day of a mushroom blend containing Cordyceps militaris, or a maltodextrin placebo. After one week, time to exhaustion on a graded cycle test was 28.1 seconds longer in the mushroom group.
+[Hirsch and colleagues](https://pubmed.ncbi.nlm.nih.gov/27408987/) gave 28 young adults (average age 22.7) 4 g a day of a mushroom blend containing Cordyceps militaris, or a maltodextrin placebo. After one week, time to exhaustion on a graded cycle test was 28.1 seconds longer in the mushroom group than at its own starting test.
 
-Ten people kept going for three weeks. In that subgroup, VO2max rose by 4.8 ml/kg/min with the blend versus 0.9 with placebo (p = 0.042), time to exhaustion grew by 69.8 seconds, and ventilatory threshold rose by 0.7 liters per minute. The three-week result is from 10 people, using a blend.
+Ten people kept going for three weeks. In that subgroup, VO2max rose by 4.8 ml/kg/min with the blend versus 0.9 with placebo (p = 0.042), time to exhaustion grew by 69.8 seconds compared with its own starting test, and ventilatory threshold rose by 0.7 liters per minute. The three-week result is from 10 people, using a blend.
 
 ## Three more trials with measurable changes
 
-**Altitude training, 2014.** Chen and colleagues in Taiwan gave 18 men a rhodiola and Cordyceps sinensis supplement (1,400 mg rhodiola plus 600 mg cordyceps a day) or placebo during two weeks of training at 2,200 meters. Run time to exhaustion improved 5.7% in the supplement group versus 2.2% on placebo (p < 0.05). The supplement paired rhodiola with cordyceps.
+**Altitude training, 2014.** [Chen and colleagues](https://pubmed.ncbi.nlm.nih.gov/25251930/) in Taiwan gave 18 men a rhodiola and Cordyceps sinensis supplement (1,400 mg rhodiola plus 600 mg cordyceps a day) or placebo during two weeks of training at 2,200 meters. Run time to exhaustion improved 5.7% in the supplement group versus 2.2% on placebo (p < 0.05). The supplement paired rhodiola with cordyceps.
 
-**Long-distance runners, 2024.** Nakamura and colleagues gave Japanese distance runners a Cordyceps militaris mycelium extract (n = 11) or placebo (n = 11) for 16 weeks of pre-season training. Serum ferritin, a marker of iron stores, rose in the cordyceps group and fell on placebo, with a significant difference at 4 and 8 weeks. Hemoglobin and hematocrit changes were significantly better at 8 weeks, and creatine kinase, a muscle damage marker, was significantly lower at 16 weeks (all p < 0.05).
+**Long-distance runners, 2024.** [Nakamura and colleagues](https://pubmed.ncbi.nlm.nih.gov/38931190/) gave Japanese distance runners a Cordyceps militaris mycelium extract (n = 11) or placebo (n = 11) for 16 weeks of pre-season training. Serum ferritin, a marker of iron stores, rose in the cordyceps group and fell on placebo, with a significant difference at 4 and 8 weeks. Hemoglobin and hematocrit changes were significantly better at 8 weeks, and creatine kinase, a muscle damage marker, was significantly lower at 16 weeks (all p < 0.05).
 
-**A single dose, 2026.** Farzan and Koushkie Jahromi gave 12 recreationally active young men 1 g of standardized Cordyceps militaris extract or a cornstarch placebo 30 minutes before an all-out cycling test, in a crossover design. After exercise, Stroop reaction time was faster with cordyceps (963.92 vs 1034.33 ms, p = 0.042, d = 0.88), and resting oxygen uptake was higher (0.37 vs 0.24 L/min, p = 0.022).
+**A single dose, 2026.** [Farzan and Koushkie Jahromi](https://pubmed.ncbi.nlm.nih.gov/42455764/) gave 12 recreationally active young men 1 g of standardized Cordyceps militaris extract or a cornstarch placebo 30 minutes before an all-out cycling test, in a crossover design. After exercise, Stroop reaction time was faster with cordyceps (963.92 vs 1034.33 ms, p = 0.042, d = 0.88), and resting oxygen uptake was higher (0.37 vs 0.24 L/min, p = 0.022).
 
 ## Trained cyclists
 
-In trained male cyclists taking 3 g a day of Cs-4 for 5 weeks, VO2max and time trial results stayed the same (Parcell, 2004). The positive trials above mostly came from older adults, newer exercisers, and blood markers during heavy training.
+In trained male cyclists taking 3 g a day of Cs-4 for 5 weeks, VO2max and time trial results stayed the same ([Parcell, 2004](https://pubmed.ncbi.nlm.nih.gov/15118196/)). The positive trials above mostly came from older adults, newer exercisers, and blood markers during heavy training.
 
 ## How to read these results
 

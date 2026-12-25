@@ -10,17 +10,17 @@ hero: /images/journal/the-promising-lab-study-behind-the-viral-psilocin-post/flu
 heroAlt: Fluorescence microscope image of a branching neuron
 ---
 
-*Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.*
+*Fluorescence microscope image of a branching neuron. Sergb95, CC BY-SA 4.0.*
 
-**Evidence rating: Emerging, from lab work.** Human neurons grown from skin cells branched out more and made more BDNF after a 10 minute bath in the active form of the compound in mind-expanding mushrooms. Cells in a dish only. No people were tested.
+**Evidence rating: Emerging, from lab work.** Human neurons grown from skin cells branched out more and made more BDNF after a 10 minute bath in the active form of the compound in psychoactive mushrooms. Cells in a dish only. No people were tested.
 
-A post on X went around last week with a big, exciting claim: the active form "increased neuron growth in human brain cells by 41% within just 24 hours." It pulled more than half a million views. The number is real. It comes from a study in eLife, and the study is interesting in its own right. Here is what the researchers did.
+A post on X went around last week with a big, exciting claim: the active form "increased neuron growth in human brain cells by 41% within just 24 hours." It pulled more than half a million views. The number is real. It comes from [a study in eLife](https://doi.org/10.7554/eLife.104006), and the study is interesting in its own right. Here is what the researchers did.
 
 ## The setup
 
 A team at the Central Institute of Mental Health in Mannheim, Germany, led by Malin Schmidt and Philipp Koch, took skin cells from healthy female volunteers. They reprogrammed those cells into stem cells, then grew them into cortical neurons, the kind of cell found in the outer layer of the brain. After more than five weeks of growth, the neurons were mature enough to test.
 
-Then came the bath. The cells got 10 micromolar of the active form for 10 minutes and were washed. This active form is what the compound in mind-expanding mushrooms turns into in your body, and it's the molecule that docks with the serotonin 2A receptor. Some later experiments left the active form on for 24 hours up to 96 hours.
+Then came the bath. The cells got 10 micromolar of the active form for 10 minutes and were washed. This active form is what the compound in psychoactive mushrooms turns into in your body, and it's the molecule that docks with the serotonin 2A receptor. Some later experiments left the active form on for 24 hours up to 96 hours.
 
 Nobody in this study had a mind-altering experience. There were no people, only cells.
 
@@ -44,7 +44,7 @@ The reviewers at eLife called the study fundamental and the evidence convincing.
 
 **"Neuron growth" means branching.** The paper measured how much existing neurons sprouted branches, which is the kind of growth that builds connections.
 
-**The Alzheimer's link comes from a separate case report.** The cells in the paper came from healthy donors, and the paper makes no Alzheimer's claim. The post connects the result to an earlier post about an Alzheimer's patient. That patient is described in a case report in Frontiers in Neuroscience (Lago and colleagues, 2026): one woman in her 80s, given 5 grams of mind-expanding mushrooms, with improvements over the following weeks. The authors say the case does not show the disease was reversed. A dementia researcher at Harvard, Rudolph Tanzi, said the case suggests a trial may be warranted.
+**The Alzheimer's link comes from a separate case report.** The cells in the paper came from healthy donors, and the paper makes no Alzheimer's claim. The post connects the result to an earlier post about an Alzheimer's patient. That patient is described in a case report in Frontiers in Neuroscience ([Lago and colleagues, 2026](https://doi.org/10.3389/fnins.2026.1813281)): one woman in her 80s, given 5 grams of psychoactive mushrooms, with improvements over the following weeks. The authors say the case does not show the disease was reversed. A dementia researcher at Harvard, Rudolph Tanzi, said the case suggests a trial may be warranted.
 
 **The percentages are real lab numbers.** The 41% and the 73% come from different experiments with different numbers of cell lines, and together they give researchers a strong lead to follow in people.
 
@@ -56,7 +56,7 @@ The dish has no enzymes to break the active form down the way the body does, and
 
 The result is an exciting one. Human neurons answer the active form the way rodent neurons do, within a day, through a receptor we can name. That makes the human cell model a useful tool for researchers. What the depression trials in people found is in [What the psilocybin trials found about depression](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show).
 
-This is a dish result, so it says nothing yet about what a dose does in a person, and nothing here is a recommendation to take the compound in mind-expanding mushrooms. It's illegal in many places, including under U.S. federal law. If someone in your family is living with dementia, bring questions to their clinician, and ask about enrolling in a registered clinical trial.
+This is a dish result, so it says nothing yet about what a dose does in a person, and nothing here is a recommendation to take the compound in psychoactive mushrooms. It's illegal in many places, including under U.S. federal law. If someone in your family is living with dementia, bring questions to their clinician, and ask about enrolling in a registered clinical trial.
 
 A viral number is easiest to enjoy when you know what cells, how many, who measured it and what outcome moved. Here the answers are human cortical neurons, 31 to 48 per time point, a research team in Mannheim, and branch length plus BDNF.
 
