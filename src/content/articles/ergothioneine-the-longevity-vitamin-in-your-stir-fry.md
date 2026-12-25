@@ -13,27 +13,27 @@ heroAlt: Stir-fried shiitake mushrooms with sesame seeds
 
 **Evidence rating: Promising.** Placebo-controlled trials show that ergothioneine raises blood levels and, in small studies, improved memory scores, sleep ratings and skin measures. Long-term observational studies link higher blood levels to lower heart disease and death rates.
 
-Ergothioneine (ET for short) is an antioxidant made by fungi and some bacteria. People can't make it, so it has to come from food, and mushrooms are the richest source we eat. The "longevity vitamin" nickname comes from biochemist Bruce Ames, who in 2018 proposed ET as one of ten candidate "longevity vitamins." The nickname is his proposal, which is why we put it in quote marks.
+Ergothioneine (ET for short) is an antioxidant made by fungi and some bacteria. People can't make it, so it has to come from food, and mushrooms are the richest source we eat. The "longevity vitamin" nickname comes from biochemist [Bruce Ames, who in 2018 proposed](https://pubmed.ncbi.nlm.nih.gov/30322941/) ET as one of ten candidate "longevity vitamins." The nickname is his proposal, which is why we put it in quote marks.
 
 For the kitchen, the fun question is what changes when people eat more of it.
 
 ## It gets into your blood
 
-Cheah and colleagues in Singapore gave pure ET to healthy volunteers and found it was absorbed and held onto, with significant rises in plasma and whole blood levels and less than 4% lost in urine.
+[Cheah and colleagues](https://pubmed.ncbi.nlm.nih.gov/27488221/) in Singapore gave pure ET to healthy volunteers and found it was absorbed and held onto, with significant rises in plasma and whole blood levels and less than 4% lost in urine.
 
-In a Suntory-funded dose study, 5 mg a day for 8 weeks raised average plasma ET from 3.42 to 5.52 μM (Okumura, 2025). And in a 12-week trial of an ET-rich oyster-type mushroom (25 mg ET a day), plasma levels rose 4.7-fold, from 3.4 to 15.9 μM (Hanayama, 2024).
+In a Suntory-funded dose study, 5 mg a day for 8 weeks raised average plasma ET from 3.42 to 5.52 μM ([Okumura, 2025](https://pubmed.ncbi.nlm.nih.gov/40475978/)). And in a 12-week trial of an ET-rich oyster-type mushroom (25 mg ET a day), plasma levels rose 4.7-fold, from 3.4 to 15.9 μM ([Hanayama, 2024](https://pubmed.ncbi.nlm.nih.gov/38887673/)).
 
 ---
 
 ## The 2026 oyster mushroom trial
 
-This is the food trial. Cha and colleagues randomized 80 healthy adults aged 60 to 80 to eat four portions a week of oyster mushroom or a placebo for 12 weeks.
+This is the food trial. [Cha and colleagues](https://pubmed.ncbi.nlm.nih.gov/42299921/) randomized 80 healthy adults aged 60 to 80 to eat four portions a week of oyster mushroom or a placebo for 12 weeks.
 
 At 12 weeks the oyster mushroom group outperformed placebo on delayed word recall and delayed word recognition (parts of the RAVLT memory test). They also reported less sadness, shyness and anxiety than the placebo group, whose negative mood scores had risen. Task-switching reaction times got slower in the placebo group. Oyster mushrooms contain more than ET, so the result belongs to the mushroom, with ET as a possible contributor.
 
 ## The Singapore memory trial
 
-Yau and colleagues gave 19 adults aged 60 or older with mild cognitive impairment either 25 mg ET capsules or placebo, three times a week for a year. The ET group improved on the Rey Auditory Verbal Learning Test, while the placebo group didn't. Neurofilament light chain, a blood marker of nerve cell damage, stayed level with ET and rose significantly on placebo. No safety markers changed. It was a pilot study.
+[Yau and colleagues](https://pubmed.ncbi.nlm.nih.gov/39544014/) gave 19 adults aged 60 or older with mild cognitive impairment either 25 mg ET capsules or placebo, three times a week for a year. The ET group improved on the Rey Auditory Verbal Learning Test, while the placebo group didn't. Neurofilament light chain, a blood marker of nerve cell damage, stayed level with ET and rose significantly on placebo. No safety markers changed. It was a pilot study.
 
 ---
 
@@ -49,15 +49,19 @@ Hanayama and colleagues gave 80 healthy women tablets of an ET-rich hiratake mus
 
 ## How to read these results
 
-Blood levels clearly go up when you eat more ET, and memory, sleep and skin measures improved in separate trials. Long-term studies link higher blood ET to lower heart disease and death rates (Smith, 2020), and a trial of whether ET helps people live longer is the next test.
+Blood levels clearly go up when you eat more ET, and memory, sleep and skin measures improved in separate trials. Long-term studies link higher blood ET to lower heart disease and death rates ([Smith, 2020](https://pubmed.ncbi.nlm.nih.gov/31672783/)), and a trial of whether ET helps people live longer is the next test.
 
 The family keeps this one in the kitchen, where the downside is a good dinner.
 
 ## Which mushrooms carry the most
 
-A Penn State team found ET ranging from 0.15 to 7.27 mg per gram of dried mushroom depending on species, with more in caps than stems (Kalaras, 2017).
+A Penn State team found ET ranging from 0.15 to 7.27 mg per gram of dried mushroom depending on species, with more in caps than stems ([Kalaras, 2017](https://pubmed.ncbi.nlm.nih.gov/28530594/)).
 
-A 2026 study from the University of the Fraser Valley measured dried porcini at about 0.9 mg per gram, dried oyster at about 0.5 and dried shiitake at about 0.17. ET held up to frying and pressure-cooking, and measured levels went up after cooking (Guthrie, 2026).
+[A 2026 study from the University of the Fraser Valley](https://pubmed.ncbi.nlm.nih.gov/42564551/) measured dried porcini at about 0.9 mg per gram, dried oyster at about 0.5 and dried shiitake at about 0.17. ET held up to frying and pressure-cooking, and measured levels went up after cooking (Guthrie, 2026).
+
+![Bar chart of ergothioneine in three dried mushrooms: porcini about 0.9 mg per gram, oyster about 0.5, and shiitake about 0.17.](/images/journal/ergothioneine-the-longevity-vitamin-in-your-stir-fry/ergothioneine-by-mushroom.svg)
+
+*Ergothioneine in three dried mushrooms. [Guthrie et al., 2026](https://pubmed.ncbi.nlm.nih.gov/42564551/).*
 
 ## Kitchen how-to: oyster and shiitake stir-fry
 

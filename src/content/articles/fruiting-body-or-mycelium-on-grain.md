@@ -9,11 +9,11 @@ hero: /images/journal/fruiting-body-or-mycelium-on-grain/bag-of-mushroom-spawn-c
 heroAlt: Bag of mushroom spawn colonized by white mycelium
 ---
 
-*Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.*
+*Paddy straw mushroom (Volvariella volvacea) spawn colonized by white mycelium. Zenyrgarden, CC BY-SA 4.0.*
 
 **Evidence rating:** Well supported for what it does. Iodine reliably flags starch. It can't name a species or measure beta-glucans.
 
-A brown bottle of iodine, a spoonful of mushroom powder and a white saucer. Two minutes later you know whether your "mushroom" supplement is carrying a lot of grain. The test is old chemistry, and a 2026 study used it on real products off the internet.
+A brown bottle of iodine, a spoonful of mushroom powder and a white saucer. Two minutes later you know whether your "mushroom" supplement is carrying a lot of grain. The test is old chemistry, and [a 2026 study used it on real products](/journal/beta-glucans-on-the-mushroom-label) off the internet.
 
 ## Why grain shows up as starch
 
@@ -23,7 +23,7 @@ Grain is mostly starch. Mushrooms store very little. Their main structural carbo
 
 ## What the 2026 product test found
 
-Atuahene and Silver had 11 mushroom products bought online (10 for pets, one for people) analyzed blind by several labs. They measured beta-glucan, alpha-glucan (the starch family) and digestible starch, and ran a Lugol's iodine test on each.
+[Atuahene and Silver](/journal/beta-glucans-on-the-mushroom-label) had 11 mushroom products bought online (10 for pets, one for people) analyzed blind by several labs. They measured beta-glucan, alpha-glucan (the starch family) and digestible starch, and ran a Lugol's iodine test on each.
 
 - **Controls behaved as expected.** Water and pure mushroom powders (chaga, cordyceps, turkey tail, lion's mane, reishi) showed no color change. Potato starch, brown rice, oats and sorghum stained blue. Maltodextrin stained deep red.
 - **Four products looked like mushrooms.** Beta-glucan of 19.50% or more, alpha-glucan of 8.34% or less, and digestible starch of 2.73% or less. None turned blue.
@@ -66,7 +66,7 @@ For a third comparison, test a powder you trust is pure fruiting body, or a drie
 
 ## What iodine can show, and what needs a lab
 
-It won't tell you which species is in the jar, how much beta-glucan it holds, or whether it's clean of heavy metals and mold. Measuring beta-glucan takes a lab method such as the enzyme assay McCleary and Draga published in 2016, which measures total glucan, subtracts the starch and reports the rest as beta-glucan.
+It won't tell you which species is in the jar, how much beta-glucan it holds, or whether it's clean of heavy metals and mold. Measuring beta-glucan takes a lab method such as [the enzyme assay McCleary and Draga published in 2016](/journal/beta-glucans-on-the-mushroom-label), which measures total glucan, subtracts the starch and reports the rest as beta-glucan.
 
 ## Label tips that pair with the test
 

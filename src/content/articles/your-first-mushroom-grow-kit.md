@@ -8,7 +8,7 @@ hero: /images/journal/your-first-mushroom-grow-kit/young-blue-gray-oyster-mushro
 heroAlt: Young blue-gray oyster mushrooms pushing out of a white, fully colonized grow block.
 ---
 
-Zinnmann, CC BY-SA 3.0
+*Zinnmann, CC BY-SA 3.0.*
 
 How we sourced this: the advice here comes from a University of Florida extension guide and the instructions of kit sellers, and we say where they disagree. Kit sellers sell kits, so treat their numbers as starting points.
 
@@ -32,9 +32,7 @@ The mushrooms you eat are the fruit. Cutting the bag open lets in air and light,
 
 ![Blue oyster mushroom cluster growing from the top of a home grow kit, with the plastic bag peeled back around the block.](/images/journal/your-first-mushroom-grow-kit/blue-oyster-mushroom-cluster-growing-from-the-top-of-a-home-grow-kit-w.jpg)
 
-*A home oyster kit in fruit.*
-
-Chatama, public domain
+*A home oyster kit in fruit. Chatama, public domain.*
 
 1. **Check the block.** Shroom Labs says to open a kit that is fully white, and to follow your kit's own card first. If you can't start right away, Midway says an unopened kit keeps for at least a week in moderate conditions, or up to a month in the fridge. Don't freeze it or let it sit above 90°F.
 2. **Choose the spot.** Pick a place with indirect light, steady room temperature and a bit of airflow. Keep it away from heating or cooling vents. Midway warns against placing a block next to an active vent.
@@ -79,7 +77,7 @@ After picking, pull off any leftover stem bits, give the block a few days of res
 
 ## A note on spores
 
-Mature oysters release a lot of spores. A 1998 case report in Occupational Medicine described two workers involved in indoor oyster cultivation who developed an allergic lung condition (extrinsic allergic alveolitis) tied to the spores. That report involved workers, not home growers. Still, picking on time and keeping the kit somewhere with airflow is cheap insurance, especially if you have asthma or allergies. This is general information, not medical advice. If you cough or feel short of breath when handling mushrooms, stop and ask your clinician.
+Mature oysters release a lot of spores. [A 1998 case report in Occupational Medicine](https://pubmed.ncbi.nlm.nih.gov/10024747/) described two workers involved in indoor oyster cultivation who developed an allergic lung condition (extrinsic allergic alveolitis) tied to the spores. That report involved workers, not home growers. Still, picking on time and keeping the kit somewhere with airflow is cheap insurance, especially if you have asthma or allergies. This is general information, not medical advice. If you cough or feel short of breath when handling mushrooms, stop and ask your clinician.
 
 ## What we'd buy
 

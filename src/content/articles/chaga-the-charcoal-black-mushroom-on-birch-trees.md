@@ -11,11 +11,15 @@ heroAlt: A black, deeply cracked chaga conk bulging from the white bark of a bir
 
 *A chaga conk on a birch in Nova Scotia. David McCorquodale, CC BY 4.0.*
 
-**Evidence rating: Emerging.** So far chaga has been tested in lab dishes and in mice. In those studies it protected cells from oxidative damage, improved memory scores and lengthened swim times. Memorial Sloan Kettering notes that chaga's safety and effects haven't yet been tested in clinical studies, so the first human trials are still ahead. Read the kidney note near the end before you brew a daily pot.
+**Evidence rating: Emerging.** So far chaga has been tested in lab dishes and in mice. In those studies it protected cells from oxidative damage, improved memory scores and lengthened swim times. [Memorial Sloan Kettering notes](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/chaga-mushroom) that chaga's safety and effects haven't yet been tested in clinical studies, so the first human trials are still ahead. Read the kidney note near the end before you brew a daily pot.
 
-From a few steps away, chaga looks like someone stuck a lump of burnt charcoal to a birch tree. Up close the outside is black, deeply cracked and crispy. A typical one is about 30 cm across, according to a review in *Mycobiology* by Min-Woong Lee and colleagues. Break it open and the inside is a dark brown pulp, which is pure fungal mycelium.
+From a few steps away, chaga looks like someone stuck a lump of burnt charcoal to a birch tree. Up close the outside is black, deeply cracked and crispy. A typical one is about 30 cm across, according to [a review in *Mycobiology* by Min-Woong Lee and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC3755195/). Break it open and the inside is a dark brown pulp, which is pure fungal mycelium.
 
 The black lump is the sterile stage of a fungus called *Inonotus obliquus*. It causes a white heart rot inside the tree, yet an infected birch can keep growing for years. You'll rarely find more than one to three conks on a single tree. Old names for it include cinder conk, clinker fungus and birch canker polypore. In Russia it's chaga.
+
+![A black, cracked chaga (Inonotus obliquus) growing out of the pale bark of a birch trunk.](/images/journal/chaga-the-charcoal-black-mushroom-on-birch-trees/chaga-inonotus-obliquus-on-birch.jpg)
+
+*Chaga (Inonotus obliquus) on a birch near Liège, Belgium. DidierFy, CC BY-SA 4.0.*
 
 ## Where it grows and where the tradition comes from
 
@@ -25,21 +29,21 @@ People in Northern Europe, especially Russia, Poland and the Baltic countries, r
 
 ## What's inside
 
-A 2015 study by Glamočlija and colleagues analyzed chaga from Finland, Russia and Thailand. They found gallic, protocatechuic and p-hydroxybenzoic acids in every sample, and oxalic acid as the main organic acid. The extracts showed strong antioxidant and antimicrobial activity. They also interfered with quorum sensing, the chemical signaling bacteria use to coordinate, in *Pseudomonas aeruginosa*. All of that was in the lab.
+[A 2015 study by Glamočlija and colleagues](https://pubmed.ncbi.nlm.nih.gov/25576897/) analyzed chaga from Finland, Russia and Thailand. They found gallic, protocatechuic and p-hydroxybenzoic acids in every sample, and oxalic acid as the main organic acid. The extracts showed strong antioxidant and antimicrobial activity. They also interfered with quorum sensing, the chemical signaling bacteria use to coordinate, in *Pseudomonas aeruginosa*. All of that was in the lab.
 
-Chaga's chemistry also ties it to its host tree. Birch bark is loaded with betulin. When researchers sequenced the chaga genome in 2025, they found that chaga had evolved its own route to making betulin, and that a whole-genome duplication about 1.3 million years ago gave it an unusually rich terpene chemistry. Their explanation is co-evolution: birches built up high betulin in their bark 4 to 8 million years ago, and the fungus kept pace.
+Chaga's chemistry also ties it to its host tree. Birch bark is loaded with betulin. When [researchers sequenced the chaga genome in 2025](https://pubmed.ncbi.nlm.nih.gov/40594539/), they found that chaga had evolved its own route to making betulin, and that a whole-genome duplication about 1.3 million years ago gave it an unusually rich terpene chemistry. Their explanation is co-evolution: birches built up high betulin in their bark 4 to 8 million years ago, and the fungus kept pace.
 
 ## In a dish
 
-Najafzadeh and colleagues took white blood cells from 20 people with inflammatory bowel disease and 20 healthy volunteers. They hit the cells with hydrogen peroxide, a standard way to cause oxidative DNA damage, with and without chaga extract. Chaga cut the DNA damage by 54.9 percent in cells from the patients and 34.9 percent in cells from the healthy group. The blood came from people, and the experiment happened in a dish.
+[Najafzadeh and colleagues](https://pubmed.ncbi.nlm.nih.gov/18997282/) took white blood cells from 20 people with inflammatory bowel disease and 20 healthy volunteers. They hit the cells with hydrogen peroxide, a standard way to cause oxidative DNA damage, with and without chaga extract. Chaga cut the DNA damage by 54.9 percent in cells from the patients and 34.9 percent in cells from the healthy group. The blood came from people, and the experiment happened in a dish.
 
-In another lab study, Youn and colleagues found that a water extract of chaga slowed the growth of human liver cancer cells and pushed them into cell death. In the Glamočlija study, chaga extracts were toxic to four kinds of tumor cells and spared normal pig liver cells. These are dish results.
+In another lab study, [Youn and colleagues](https://pubmed.ncbi.nlm.nih.gov/18203281/) found that a water extract of chaga slowed the growth of human liver cancer cells and pushed them into cell death. In the Glamočlija study, chaga extracts were toxic to four kinds of tumor cells and spared normal pig liver cells. These are dish results.
 
 ## In mice
 
-**Memory.** Giridharan and colleagues gave mice scopolamine, a drug that temporarily impairs memory, and then dosed them with a methanol extract of chaga for seven days. The chaga mice did significantly better on two standard learning tests, a passive avoidance task and the Morris water maze. Their brains showed less oxidative stress and lower activity of acetylcholinesterase, the enzyme that breaks down the memory messenger acetylcholine. This is a mouse study.
+**Memory.** [Giridharan and colleagues](https://pubmed.ncbi.nlm.nih.gov/21779570/) gave mice scopolamine, a drug that temporarily impairs memory, and then dosed them with a methanol extract of chaga for seven days. The chaga-treated mice significantly improved learning and memory on two standard tests, a passive avoidance task and the Morris water maze. Their brains showed less oxidative stress and lower activity of acetylcholinesterase, the enzyme that breaks down the memory messenger acetylcholine. This is a mouse study.
 
-**Stamina.** In a 2015 study, mice given chaga polysaccharides for 14 days swam longer in a forced swimming test, stored more glycogen in their livers and muscles, and had less lactic acid and urea nitrogen in their blood. Under the microscope their livers and other organs showed no damage. This is also a mouse study.
+**Stamina.** [In a 2015 study, mice given chaga polysaccharides](https://pubmed.ncbi.nlm.nih.gov/26427119/) for 14 days swam longer in a forced swimming test, stored more glycogen in their livers and muscles, and had less lactic acid and urea nitrogen in their blood. Under the microscope their livers and other organs showed no damage. This is also a mouse study.
 
 ## What people have tested
 

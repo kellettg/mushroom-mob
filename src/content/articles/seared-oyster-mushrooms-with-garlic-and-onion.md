@@ -9,7 +9,7 @@ heroAlt: Plate of stir-fried oyster mushrooms with sliced onion.
 pinImage: /images/journal/seared-oyster-mushrooms-with-garlic-and-onion/cluster-of-fresh-oyster-mushrooms-with-gray-white-caps-and-pale-gills.jpg
 ---
 
-Hyeon-Jeong Suk, CC BY 2.0
+*Hyeon-Jeong Suk, CC BY 2.0.*
 
 Twenty minutes, one pan, and a handful of ingredients. Oyster mushrooms tear into soft, meaty strips that brown quickly, and they take on garlic and soy sauce well. Serve them over rice, on toast, or straight from the skillet.
 
@@ -31,9 +31,7 @@ You can find oysters at most grocery stores and farmers markets, and you can gro
 
 ![Cluster of fresh oyster mushrooms with gray-white caps and pale gills growing on sawdust.](/images/journal/seared-oyster-mushrooms-with-garlic-and-onion/cluster-of-fresh-oyster-mushrooms-with-gray-white-caps-and-pale-gills.jpg)
 
-*Fresh oyster mushrooms. Look for firm, dry caps with no slime.*
-
-Zinnmann, CC BY-SA 3.0
+*Fresh oyster mushrooms. Look for firm, dry caps with no slime. Zinnmann, CC BY-SA 3.0.*
 
 ## How to make it
 
@@ -61,11 +59,11 @@ We like this recipe for the flavor first. Here is what the research says about t
 
 **What's in them.** The University of Florida's extension service describes oyster mushrooms as low in calories, with protein, B vitamins, minerals and fiber. It also notes that some oyster mushrooms contain statin molecules such as lovastatin, which are known for lowering cholesterol. Mushrooms are a welcome addition to a heart-friendly plate, and no one should treat them as a replacement for a prescribed medicine.
 
-**Heart and blood sugar.** A 2020 systematic review looked at eight clinical trials of oyster mushroom (Pleurotus ostreatus) intake. Several reported lower fasting or after-meal blood sugar, lower cholesterol or triglycerides, and in some cases lower blood pressure. Body weight did not change. The authors rated the overall evidence as low certainty, so this is an encouraging early signal worth more study.
+**Heart and blood sugar.** [A 2020 systematic review looked at eight clinical trials of oyster mushroom](https://pubmed.ncbi.nlm.nih.gov/32316680/) (Pleurotus ostreatus) intake. Several reported lower fasting or after-meal blood sugar, lower cholesterol or triglycerides, and in some cases lower blood pressure. Body weight did not change. The authors rated the overall evidence as low certainty, so this is an encouraging early signal worth more study.
 
 **Ergothioneine.** Mushrooms are a leading food source of this antioxidant. The amounts, the small human trials, and the "longevity vitamin" nickname are in [Ergothioneine, the "longevity vitamin" in your stir-fry](/journal/ergothioneine-the-longevity-vitamin-in-your-stir-fry).
 
-**Large population studies.** A 2021 meta-analysis of 17 observational studies found that people who ate the most mushrooms had a lower risk of cancer than people who ate the least (pooled relative risk 0.66). Most of that signal came from breast cancer. A 2022 analysis of 2,840 older US adults found that higher mushroom intake went with better scores on two of four memory and thinking tests. Both are observational studies, which show an association.
+**Large population studies.** [A 2021 meta-analysis of 17 observational studies](https://pubmed.ncbi.nlm.nih.gov/33724299/) found that people who ate the most mushrooms had a lower risk of cancer than people who ate the least (pooled relative risk 0.66). Most of that signal came from breast cancer. [A 2022 analysis of 2,840 older US adults](https://pubmed.ncbi.nlm.nih.gov/35115063/) found that higher mushroom intake went with better scores on two of four memory and thinking tests. Both are observational studies, which show an association.
 
 **Our read.** Oysters are a tasty way to add protein, fiber and B vitamins, and the research so far is encouraging: the oyster trials on blood sugar and cholesterol are early signals, and large population studies point the same direction. None of this is medical advice. If you take medicine for cholesterol, blood sugar or blood pressure, or you have a mushroom allergy, talk with your clinician before making big changes to what you eat.
 

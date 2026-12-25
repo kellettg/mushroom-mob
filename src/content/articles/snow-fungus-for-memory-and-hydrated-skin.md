@@ -15,15 +15,19 @@ heroAlt: A translucent, ruffled white cluster of wild snow fungus (Tremella fuci
 
 Walk through a Chinese grocery store and you'll spot dried *Tremella fuciformis* right away. It looks like pale, crinkled sea coral packed in clear cellophane, sold as *yin er* (silver ear) or snow fungus. Drop one dried rosette into warm water and it swells into a translucent, bouncy cloud with almost no taste of its own, ready to soak up pears, jujubes, and rock sugar in a classic sweet soup.
 
-In the wild, snow fungus has a wild little secret. It doesn't digest dead wood on its own. Instead, *Tremella fuciformis* is a mycoparasite that feeds on another wood-decaying fungus, *Annulohypoxylon stygium*, which does the heavy lifting of breaking down fallen hardwood logs (Wang et al., 2025). When growers cultivate snow fungus commercially, they have to grow both fungi together.
+In the wild, snow fungus has a wild little secret. It doesn't digest dead wood on its own. Instead, *Tremella fuciformis* is a mycoparasite that feeds on another wood-decaying fungus, *Annulohypoxylon stygium*, which does the heavy lifting of breaking down fallen hardwood logs ([Wang et al., 2025](https://pubmed.ncbi.nlm.nih.gov/41602764/)). When growers cultivate snow fungus commercially, they have to grow both fungi together.
+
+![A white, ruffled snow fungus (Tremella fuciformis) growing on a fallen log.](/images/journal/snow-fungus-for-memory-and-hydrated-skin/snow-fungus-tremella-fuciformis.jpg)
+
+*Snow fungus (Tremella fuciformis) on wood. Σ64, CC BY 3.0.*
 
 ## What the human memory trial found
 
 Most of the online buzz around snow fungus focuses on glowing skin, so people are often surprised to learn that its strongest human clinical evidence so far is for the brain.
 
-In 2018, Ban and colleagues published an eight-week randomized, double-blind, placebo-controlled trial in the *Journal of Medicinal Food* enrolling 75 adults who reported subjective cognitive impairment (everyday memory slips without a dementia diagnosis). Participants took either 600 mg per day of *Tremella fuciformis* extract (30 people), 1,200 mg per day (30 people), or a placebo (15 people).
+In 2018, [Ban and colleagues published](https://pubmed.ncbi.nlm.nih.gov/29319408/) an eight-week randomized, double-blind, placebo-controlled trial in the *Journal of Medicinal Food* enrolling 75 adults who reported subjective cognitive impairment (everyday memory slips without a dementia diagnosis). Participants took either 600 mg per day of *Tremella fuciformis* extract (30 people), 1,200 mg per day (30 people), or a placebo (15 people).
 
-By the end of the eight weeks, the people taking snow fungus reported greater relief on the subjective memory complaint questionnaire than the placebo group. Better still, they also scored significantly higher on standardized tests of short-term memory and executive function. Exploratory brain scans using voxel-based morphometry showed significant group-by-visit gray matter volume interactions in four areas: the left precuneus, right supramarginal gyrus, right middle frontal gyrus, and right postcentral gyrus.
+By the end of the eight weeks, the people taking snow fungus reported greater relief on the subjective memory complaint questionnaire than the placebo group. They also scored significantly higher than the placebo group on standardized tests of short-term memory and executive function. Exploratory brain scans using voxel-based morphometry showed significant group-by-visit gray matter volume interactions in four areas: the left precuneus, right supramarginal gyrus, right middle frontal gyrus, and right postcentral gyrus.
 
 Safety looked clean across all three arms. Overall adverse-event rates came in at 35.1% for the 600 mg group, 40.4% for the 1,200 mg group, and 41.4% for placebo, with no real difference between taking the mushroom and taking the dummy capsule.
 
@@ -33,11 +37,11 @@ Seventy-five people over two months is still a modest trial, and we'd love to se
 
 If you've ever soaked dried snow fungus in a bowl, you've felt its main calling card on your fingertips: a silky, water-hugging gel. That gel comes from acidic polysaccharides built around a mannan backbone with glucuronic acid, xylose, and fucose side chains.
 
-In April 2025, Galla and colleagues published a detailed chemical profile in *Foods* showing that fungal polysaccharides extracted from *Tremella fuciformis* match the structure and physical behavior of hyaluronic acid closely enough to work as a non-animal alternative. A follow-up 2026 paper by the same research group (Uberti et al., 2026) tested stability and bioactivity across an in vitro multi-barrier model, and in July 2026, Wolosik and colleagues tested *Tremella fuciformis* extract directly against hyaluronic acid in human dermal fibroblasts in a dish. At 200 and 500 micrograms per milliliter, the mushroom extract matched hyaluronic acid on scratch-wound closure and collagen-related markers, working through slightly different cellular signals.
+In April 2025, [Galla and colleagues](https://pubmed.ncbi.nlm.nih.gov/40282763/) published a detailed chemical profile in *Foods* showing that fungal polysaccharides extracted from *Tremella fuciformis* match the structure and physical behavior of hyaluronic acid closely enough to work as a non-animal alternative. A follow-up 2026 paper by the same research group ([Uberti et al., 2026](https://pubmed.ncbi.nlm.nih.gov/41976431/)) tested stability and bioactivity across an in vitro multi-barrier model, and in July 2026, [Wolosik and colleagues](https://pubmed.ncbi.nlm.nih.gov/42451721/) tested *Tremella fuciformis* extract directly against hyaluronic acid in human dermal fibroblasts in a dish. At 200 and 500 micrograms per milliliter, the mushroom extract matched hyaluronic acid on scratch-wound closure and collagen-related markers, working through slightly different cellular signals.
 
-Animal research points in the same encouraging direction. In a 2024 mouse study (Xu et al., 2024), researchers gave a *Tremella fuciformis* fruiting-body polysaccharide to D-galactose-induced aging mice and measured less loss of skin hydroxyproline (a building block of collagen), better preservation of natural skin hyaluronic acid, and lower oxidative stress.
+Animal research points in the same encouraging direction. In a 2024 mouse study ([Xu et al., 2024](https://pubmed.ncbi.nlm.nih.gov/39519833/)), researchers gave a *Tremella fuciformis* fruiting-body polysaccharide to D-galactose-induced aging mice and measured less loss of skin hydroxyproline (a building block of collagen), better preservation of natural skin hyaluronic acid, and lower oxidative stress.
 
-A 2023 dermatology review by Mineroff and Jagdeo in *Archives of Dermatological Research* summed up the whole body of cutaneous studies and noted that almost all of it so far comes from cells in a dish and animal models. Human clinical trials measuring skin hydration and elasticity directly are the next step.
+[A 2023 dermatology review by Mineroff and Jagdeo](https://pubmed.ncbi.nlm.nih.gov/36757441/) in *Archives of Dermatological Research* summed up the whole body of cutaneous studies and noted that almost all of it so far comes from cells in a dish and animal models. Human clinical trials measuring skin hydration and elasticity directly are the next step.
 
 ## Eating it vs. taking an extract
 

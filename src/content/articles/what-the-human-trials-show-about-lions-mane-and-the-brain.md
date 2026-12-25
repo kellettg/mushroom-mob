@@ -17,27 +17,27 @@ Lion's mane got famous for an exciting lab result: extracts made brain-type cell
 
 ## The 2009 Japanese memory trial
 
-Mori and colleagues gave 30 Japanese adults aged 50 to 80 with mild cognitive impairment either placebo or tablets of dried lion's mane fruiting body: four 250 mg tablets, three times a day, about 3 g daily, for 16 weeks. Fifteen people per group.
+[Mori and colleagues](https://pubmed.ncbi.nlm.nih.gov/18844328/) gave 30 Japanese adults aged 50 to 80 with mild cognitive impairment either placebo or tablets of dried lion's mane fruiting body: four 250 mg tablets, three times a day, about 3 g daily, for 16 weeks. Fifteen people per group.
 
 The lion's mane group scored significantly higher than placebo on a cognitive scale based on the Revised Hasegawa Dementia Scale at weeks 8, 12 and 16, and their scores climbed the longer they took it. Four weeks after stopping, the scores fell again. Lab tests showed no adverse effects. The lead author worked for Hokuto Corporation, a mushroom grower.
 
 ## The 49-week Alzheimer's pilot
 
-Li and colleagues in Taiwan tested a mycelium product enriched in erinacine A in people with mild Alzheimer's disease: three 350 mg capsules a day for 49 weeks. In the lion's mane group, MMSE scores rose from 21.75 to 23.2 (p = 0.035), while the placebo group didn't change. At week 49, scores on a scale of everyday tasks (IADL) were 6.7 in the lion's mane group versus 5 on placebo (p = 0.012). Four people quit with stomach upset, nausea or rash. The trial was run by Grape King Bio, which makes the capsules.
+[Li and colleagues](https://pubmed.ncbi.nlm.nih.gov/32581767/) in Taiwan tested a mycelium product enriched in erinacine A in people with mild Alzheimer's disease: three 350 mg capsules a day for 49 weeks. In the lion's mane group, MMSE scores rose from 21.75 to 23.2 (p = 0.035), while the placebo group didn't change. At week 49, scores on a scale of everyday tasks (IADL) were 6.7 in the lion's mane group versus 5 on placebo (p = 0.012). Four people quit with stomach upset, nausea or rash. The trial was run by Grape King Bio, which makes the capsules.
 
 ## Mood and sleep trials
 
-Nagano and colleagues gave 30 Japanese women cookies with or without lion's mane for 4 weeks. Depression scores (CES-D) and a general-complaints index dropped significantly in the lion's mane group compared with their own starting point, and two items on that index scored lower than in the placebo group.
+[Nagano and colleagues](https://pubmed.ncbi.nlm.nih.gov/20834180/) gave 30 Japanese women cookies with or without lion's mane for 4 weeks. Depression scores (CES-D) and a general-complaints index dropped significantly in the lion's mane group compared with their own starting point, and two items on that index scored lower than in the placebo group.
 
-Vigna and colleagues in Milan enrolled 77 adults with overweight or obesity who also reported low mood, poor sleep or binge eating. All followed a low-calorie diet. The 40 in the supplement group took three capsules a day (1,200 mg mycelium plus 300 mg fruiting body extract) for 8 weeks. Depression, anxiety and sleep-disorder scores fell in that group. The trial wasn't described as placebo-controlled, so we count it as supporting evidence.
+[Vigna and colleagues](https://pubmed.ncbi.nlm.nih.gov/31118969/) in Milan enrolled 77 adults with overweight or obesity who also reported low mood, poor sleep or binge eating. All followed a low-calorie diet. The 40 in the supplement group took three capsules a day (1,200 mg mycelium plus 300 mg fruiting body extract) for 8 weeks. Depression, anxiety and sleep-disorder scores fell in that group. The trial wasn't described as placebo-controlled, so we count it as supporting evidence.
 
 ## Quick effects in healthy adults
 
 Two trials looked at fast effects in younger people.
 
-Docherty and colleagues at Northumbria University gave 41 healthy adults aged 18 to 45 either 1.8 g of lion's mane or placebo. Sixty minutes after one dose, the lion's mane group was faster on the Stroop test (p = 0.005), a measure of attention and processing speed. After 28 days, stress scores trended lower (p = 0.051).
+[Docherty and colleagues](https://pubmed.ncbi.nlm.nih.gov/38004235/) at Northumbria University gave 41 healthy adults aged 18 to 45 either 1.8 g of lion's mane or placebo. Sixty minutes after one dose, the lion's mane group was faster on the Stroop test than it had been before the dose (p = 0.005). The Stroop test measures attention and processing speed. After 28 days, stress scores trended lower (p = 0.051).
 
-La Monica and colleagues ran a crossover trial in 40 healthy adults: each person tried 1 g of Nordic-grown lion's mane, a guayusa tea extract and a placebo on separate days. Lion's mane improved Serial 7s attempts (counting backwards by sevens), N-Back reaction time and Go/No-go reaction time (p ≤ 0.05), and people rated themselves happier within an hour.
+[La Monica and colleagues](https://pubmed.ncbi.nlm.nih.gov/38140277/) ran a crossover trial in 40 healthy adults: each person tried 1 g of Nordic-grown lion's mane, a guayusa tea extract and a placebo on separate days. After lion's mane, people attempted more Serial 7s (counting backwards by sevens) at 2 hours than before the dose, N-Back reaction time was quicker at 2 hours than at 1 hour, and Go/No-go reaction time was quicker at 2 hours than before the dose (p ≤ 0.05). People also rated themselves happier within an hour compared with their own pre-dose baseline.
 
 ## How to read these results
 

@@ -12,7 +12,7 @@ heroAlt: Cultivated reishi (Ganoderma lucidum) with glossy orange, red and yello
 
 *Reishi (Ganoderma lucidum) grown indoors. Lightworkerpeace, CC BY-SA 3.0.*
 
-A beta-glucan percentage on a mushroom supplement tells you how much of the powder is made of the fungal fibers researchers tie to mushroom benefits. In 2016, Barry McCleary and Anna Draga of Megazyme published a lab method for measuring it in the *Journal of AOAC International*. Their tables show a wide spread. Whole dried mushrooms ranged from about 6% to 74% beta-glucan, and several capsule products sold as mushrooms measured under 5%, with starch from grain making up most of the rest.
+A beta-glucan percentage on a mushroom supplement tells you how much of the powder is made of the fungal fibers researchers tie to mushroom benefits. In 2016, [Barry McCleary and Anna Draga](https://doi.org/10.5740/jaoacint.15-0289) of Megazyme published a lab method for measuring it in the *Journal of AOAC International*. Their tables show a wide spread. Whole dried mushrooms ranged from about 6% to 74% beta-glucan, and several capsule products sold as mushrooms measured under 5%, with starch from grain making up most of the rest.
 
 ## What beta-glucans are
 
@@ -59,9 +59,13 @@ Table 10 lists 12 commercial capsule products. A few results stand out:
 - A reishi powder labeled "without any additives" measured 4.3% beta-glucan and 83.2% alpha-glucan.
 - A chaga product measured close to 0% beta-glucan and 70.0% alpha-glucan.
 
+![Grouped horizontal bars comparing beta-glucan and alpha-glucan as a percent of dry weight in five capsule products. The reishi fruiting-body product is high in beta-glucan, while the mycelium blends and the chaga product are high in alpha-glucan.](/images/journal/beta-glucans-on-the-mushroom-label/beta-glucan-vs-alpha-glucan-capsule-products.svg)
+
+*Beta-glucan and alpha-glucan (starch) in five capsule products. [McCleary and Draga, 2016](https://doi.org/10.5740/jaoacint.15-0289).*
+
 McCleary and Draga concluded that in most of these products the main component was alpha-glucan, and that most of the starch in the grain stays intact through mycelium production. One disclosure belongs here. The pure mushroom samples in the study were supplied by Jeff Chilton of Nammex, a supplier of fruiting body extracts, and Nammex is the parent company of Real Mushrooms, one of the shops we link to.
 
-A 2026 study by Atuahene and Silver tested 11 products bought online and found the same split. Four had beta-glucan of 19.50% or more and alpha-glucan of 8.34% or less. Seven had beta-glucan of 11.79% or less and alpha-glucan of 11.29% or more. Robert Silver works for Real Mushrooms and Nammex, and the study was supported by both companies.
+A 2026 study by [Atuahene and Silver](/journal/fruiting-body-or-mycelium-on-grain) tested 11 products bought online and found the same split. Four had beta-glucan of 19.50% or more and alpha-glucan of 8.34% or less. Seven had beta-glucan of 11.79% or less and alpha-glucan of 11.29% or more. Robert Silver works for Real Mushrooms and Nammex, and the study was supported by both companies.
 
 ## Reading the label
 

@@ -10,7 +10,7 @@ hero: /images/journal/reishi-sleep-fatigue-and-a-liver-caution/glossy-red-and-or
 heroAlt: Glossy red and orange reishi mushroom on pine needles
 ---
 
-*Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.*
+*Glossy red and orange reishi mushroom (Ganoderma lucidum) on pine needles. RevDanielElisAxelrod, CC0.*
 
 **Evidence rating:** Promising for fatigue and well-being, based on a few small placebo-controlled trials. Emerging for sleep, where rat studies are encouraging and human trials are the next step. Rare but serious liver injury has been reported with reishi powder.
 
@@ -20,29 +20,29 @@ What reishi does have is a set of small human trials where fatigue, mood or fitn
 
 ## The 2005 neurasthenia trial
 
-Tang and colleagues enrolled 132 people in China diagnosed with neurasthenia, a condition marked by fatigue, poor concentration, irritability and often poor sleep. They took a reishi polysaccharide extract called Ganopoly, 1,800 mg three times a day, or placebo for 8 weeks.
+[Tang and colleagues](https://pubmed.ncbi.nlm.nih.gov/15857210/) enrolled 132 people in China diagnosed with neurasthenia, a condition marked by fatigue, poor concentration, irritability and often poor sleep. They took a reishi polysaccharide extract called Ganopoly, 1,800 mg three times a day, or placebo for 8 weeks.
 
 Among the 123 who could be assessed, 51.6% of the reishi group (32 of 62) were rated more than minimally improved, against 24.6% on placebo (15 of 61; p = 0.002). Clinical severity scores fell 15.5% with reishi versus 4.9% with placebo, and fatigue scores fell 28.3% versus 20.1%. Well-being rose 38.7% versus 29.7%. The extract was well tolerated.
 
 ## The 2012 breast cancer fatigue trial
 
-Zhao and colleagues randomized 48 women with breast cancer who had cancer-related fatigue while on endocrine therapy. The treatment group took reishi spore powder, 1,000 mg three times a day, for 4 weeks. Compared with the control group, they showed significant improvement in the physical well-being domain and the fatigue subscale of the FACT-F questionnaire, less anxiety and depression, and better quality of life. Immune markers linked to fatigue were significantly lower, and no serious side effects occurred. It was a 4-week pilot.
+[Zhao and colleagues](/journal/what-a-december-review-of-15-trials-found-about-mushrooms-memory-and-mood) randomized 48 women with breast cancer who had cancer-related fatigue while on endocrine therapy. The treatment group took reishi spore powder, 1,000 mg three times a day, for 4 weeks. Compared with the control group, they showed significant improvement in the physical well-being domain and the fatigue subscale of the FACT-F questionnaire, less anxiety and depression, and better quality of life. Immune markers linked to fatigue were significantly lower, and no serious side effects occurred. It was a 4-week pilot.
 
 ## Fitness and mood trials
 
-**Female college students, 2024.** Mitra and colleagues in West Bengal randomized 78 female students to 500 mg or 1,000 mg of reishi a day, or placebo, for 30 days. In the 1,000 mg group, VO2max, physical work capacity, heart rate and right-hand grip strength were significantly better than placebo (p < 0.05), and anxiety, depression, vitality and well-being scores improved.
+**Female college students, 2024.** [Mitra and colleagues](https://pubmed.ncbi.nlm.nih.gov/39241163/) in West Bengal randomized 78 female students to 500 mg or 1,000 mg of reishi a day, or placebo, for 30 days. In the 1,000 mg group, VO2max, physical work capacity, heart rate and right-hand grip strength were significantly better than placebo (p < 0.05), and anxiety, depression, vitality and well-being scores significantly improved after 30 days on 1,000 mg.
 
-**Women with fibromyalgia, 2015.** Collado Mateo and colleagues gave 64 women with fibromyalgia 6 g a day of reishi or carob flour for 6 weeks. The reishi group improved significantly in aerobic endurance, lower body flexibility and speed (p < 0.05). The carob group didn't improve on any test.
+**Women with fibromyalgia, 2015.** [Collado Mateo and colleagues](https://pubmed.ncbi.nlm.nih.gov/26545669/) gave 64 women with fibromyalgia 6 g a day of reishi or carob flour for 6 weeks. The reishi group improved significantly in aerobic endurance, lower body flexibility and speed (p < 0.05). The carob group didn't improve on any test.
 
 ## About the rat sleep studies
 
-One Peking University study in rats found that reishi extract increased total and non-REM sleep. A second, from the same group, found it made the sedative pentobarbital work more strongly through the GABA system. If you already take sleep medication, talk with your clinician first.
+[One Peking University study in rats](https://pubmed.ncbi.nlm.nih.gov/22207209/) found that reishi extract increased total and non-REM sleep. [A second, from the same group](https://pubmed.ncbi.nlm.nih.gov/17383716/), found it made the sedative pentobarbital work more strongly through the GABA system. If you already take sleep medication, talk with your clinician first.
 
 ## The liver caution
 
-In 2004, doctors in Hong Kong reported a case of liver injury linked to a powdered reishi product (Yuen, Journal of Hepatology). In 2007, doctors in Thailand reported a fatal case: fulminant hepatitis after one to two months of reishi powder (Wanmuang, Journal of the Medical Association of Thailand). Both patients had used traditionally boiled reishi without trouble. The problems began after they switched to powder, and both were taking other medicines.
+In 2004, doctors in Hong Kong reported a case of liver injury linked to a powdered reishi product ([Yuen, Journal of Hepatology](https://pubmed.ncbi.nlm.nih.gov/15464254/)). In 2007, doctors in Thailand reported a fatal case: fulminant hepatitis after one to two months of reishi powder ([Wanmuang](https://pubmed.ncbi.nlm.nih.gov/17621752/), Journal of the Medical Association of Thailand). Both patients had used traditionally boiled reishi without trouble. The problems began after they switched to powder, and both were taking other medicines.
 
-Two case reports can't tell us how often this happens, and it appears rare. The NIH's LiverTox database keeps an entry on lingzhi and reishi. If you have any history of liver trouble, read it before starting.
+Two case reports can't tell us how often this happens, and it appears rare. [The NIH's LiverTox database](https://www.ncbi.nlm.nih.gov/books/NBK609014/) keeps an entry on lingzhi and reishi. If you have any history of liver trouble, read it before starting.
 
 ## How to read these results
 
