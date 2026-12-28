@@ -13,7 +13,7 @@ heroAlt: Tight clusters of dark blue-gray oyster mushroom pins on thick white st
 
 How we sourced this: the straw-and-lime steps come from [North Spore's container growing guide](https://northspore.com/blogs/the-black-trumpet/growing-mushrooms-in-buckets-containers) (the method they used when they started as an urban bucket farm), and the boiling-water aspen shavings option comes from [Field & Forest Products' aspen bucket guide](https://fieldforest.net/oyster-mushrooms-growing-on-aspen-shavings/).
 
-Once you've harvested a countertop [mushroom grow kit](/journal/your-first-mushroom-grow-kit), a five-gallon bucket is the natural next project. You don't need a pressure cooker, a sterile lab, or a backyard full of oak logs. Oyster mushrooms (*Pleurotus* species) grow fast enough to outrun most household molds, and a single bucket can kick out multiple flushes of fresh clusters from a shady porch corner, garage, or basement.
+Once you've harvested a countertop [mushroom grow kit](/journal/your-first-mushroom-grow-kit/), a five-gallon bucket is the natural next project. You don't need a pressure cooker, a sterile lab, or a backyard full of oak logs. Oyster mushrooms (*Pleurotus* species) grow fast enough to outrun most household molds, and a single bucket can kick out multiple flushes of fresh clusters from a shady porch corner, garage, or basement.
 
 ## What you'll need
 
@@ -64,7 +64,11 @@ Once tiny knots of pins start poking through the drilled holes, move the bucket 
 
 Within about a week of pinning, full clusters will fan out. Slice each whole cluster flush against the bucket with a sharp knife right as the cap edges begin to flatten and curl upward, just before they drop a heavy cloud of white spores.
 
-Cook them that night (our [seared oyster mushrooms with garlic and onion](/journal/seared-oyster-mushrooms-with-garlic-and-onion) takes ten minutes) or tuck them in a paper bag in the fridge for 5 to 7 days. Keep the bucket in a shady, damp spot and a second flush usually pins one to two weeks later. When the bucket finally slows down after two or three flushes, dump the spent block under a garden shrub or into your compost pile.
+Cook them that night (our [seared oyster mushrooms with garlic and onion](/journal/seared-oyster-mushrooms-with-garlic-and-onion/) takes ten minutes) or tuck them in a paper bag in the fridge for 5 to 7 days. Keep the bucket in a shady, damp spot and a second flush usually pins one to two weeks later. When the bucket finally slows down after two or three flushes, dump the spent block under a garden shrub or into your compost pile.
+
+## Keep reading
+
+New to kits? Start with [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit/). Curious why fruiting wants light? Read [Why your mushrooms grow better with the lights on](/journal/why-your-mushrooms-grow-better-with-the-lights-on/). Ready to cook the first cluster? Try [Seared oyster mushrooms with garlic and onion](/journal/seared-oyster-mushrooms-with-garlic-and-onion/).
 
 ## Sources
 

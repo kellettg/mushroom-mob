@@ -16,7 +16,7 @@ heroAlt: Psilocybe cubensis mushrooms with golden-brown caps in green grass, one
 
 Psilocybin is the active compound in the Psilocybe cubensis pictured above and in other Psilocybe mushrooms. Once swallowed, the body turns it into psilocin, which acts on the brain. The trials below gave screened adults psilocybin alongside hours of preparation and support from trained staff, so the results describe that whole package.
 
-This page covers the depression evidence in people. The mouse, dish, and learning-window studies are in [Can a compound from psychoactive mushrooms reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window). Nothing here is treatment advice. If you or someone you love is in crisis, the safety section near the end has the 988 Suicide & Crisis Lifeline details.
+This page covers the depression evidence in people. The mouse, dish, and learning-window studies are in [Can a compound from psychoactive mushrooms reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window/). Nothing here is treatment advice. If you or someone you love is in crisis, the safety section near the end has the 988 Suicide & Crisis Lifeline details.
 
 ## How the trials measured depression
 
@@ -30,7 +30,7 @@ Average GRID-Hamilton scores started at 22.8. One and four weeks after the sessi
 
 **The same 24 people, a year later.** [Natalie Gukasyan](https://pubmed.ncbi.nlm.nih.gov/35166158/) and the same group checked in with every completer at 1, 3, 6, and 12 months. Scores stayed well below each person's own starting point (Cohen's d 2.0 to 2.6). At 12 months, 75 percent still counted as responders and 58 percent were in remission. No serious adverse event during that year was judged related to psilocybin, and no one reported using it outside the study.
 
-**A puzzle in that same group.** A 2021 Translational Psychiatry paper by Manoj Doss found that perseverative errors on a mental flexibility puzzle fell compared with their own baseline, and the drop lasted at least four weeks. The puzzle itself is described in the [learning-window article](/journal/can-psilocybin-reopen-a-learning-window).
+**A puzzle in that same group.** A 2021 Translational Psychiatry paper by Manoj Doss found that perseverative errors on a mental flexibility puzzle fell compared with their own baseline, and the drop lasted at least four weeks. The puzzle itself is described in the [learning-window article](/journal/can-psilocybin-reopen-a-learning-window/).
 
 ## Psilocybin against an SSRI
 
@@ -110,7 +110,7 @@ This page is educational. The milligram amounts above are what research teams ga
 
 In the trials, common short-term effects included headache, nausea, dizziness, fatigue, and anxiety. The 2022 Compass trial also recorded suicidal thoughts and self-injury, including in the higher-dose groups, and its authors said future work has to watch for that. The company's later summaries describe most events as happening on the dosing day and fading within a day, in both the higher-dose and lower-dose arms. Those later summaries are not a journal paper.
 
-Results in screened volunteers do not describe people with psychosis, bipolar disorder, or a recent serious risk of suicide. Wild psilocybin mushrooms have deadly look-alikes, which is the subject of [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage).
+Results in screened volunteers do not describe people with psychosis, bipolar disorder, or a recent serious risk of suicide. Wild psilocybin mushrooms have deadly look-alikes, which is the subject of [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/).
 
 If you are reading this research because you are depressed, talk with a clinician who knows your history. If you or someone you love is in crisis, in the United States call or text 988. The 988 Suicide & Crisis Lifeline is free and confidential, and it answers all day, every day. You can also chat at [988lifeline.org](https://988lifeline.org/). If someone is in immediate danger, call local emergency services. Outside the United States, contact local emergency services.
 
@@ -151,4 +151,4 @@ Several questions are still open. Trials with stronger dose and control designs 
 
 ## Keep reading
 
-The mouse, dish, and brain-scan work is in [Can a compound from psychoactive mushrooms reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window). The dish study on its own is in [The promising lab study behind the viral neuron post](/journal/the-promising-lab-study-behind-the-viral-psilocin-post). If you are thinking about wild mushrooms, start with [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage).
+The mouse, dish, and brain-scan work is in [Can a compound from psychoactive mushrooms reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window/). The dish study on its own is in [The promising lab study behind the viral neuron post](/journal/the-promising-lab-study-behind-the-viral-psilocin-post/). If you are thinking about wild mushrooms, start with [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/).

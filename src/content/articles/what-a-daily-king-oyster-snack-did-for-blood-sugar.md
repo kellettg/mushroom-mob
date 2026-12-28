@@ -52,9 +52,9 @@ After the king oyster breakfast, the rise in three amino acids (phenylalanine, t
 
 ## Why beta-glucans come up so often
 
-Beta-glucans are the fibers in a mushroom's cell walls. In a 2016 lab analysis, dried king oyster measured 37.1% beta-glucan by weight, which is near the top of the edible mushrooms tested. You can see how it compares with other species in [Beta-glucans on the mushroom label and what the percentage tells you](/journal/beta-glucans-on-the-mushroom-label).
+Beta-glucans are the fibers in a mushroom's cell walls. In a 2016 lab analysis, dried king oyster measured 37.1% beta-glucan by weight, which is near the top of the edible mushrooms tested. You can see how it compares with other species in [Beta-glucans on the mushroom label and what the percentage tells you](/journal/beta-glucans-on-the-mushroom-label/).
 
-The vitamin D2 in the three-month snack came from the UV-B lamps. Our guide to [mushrooms and vitamin D from sunlight or UV lamps](/journal/mushrooms-vitamin-d-from-sunlight-or-uv-lamps) explains how that works.
+The vitamin D2 in the three-month snack came from the UV-B lamps. Our guide to [mushrooms and vitamin D from sunlight or UV lamps](/journal/mushrooms-vitamin-d-from-sunlight-or-uv-lamps/) explains how that works.
 
 ![A blue plate of charred Chinese broccoli and browned king oyster mushroom pieces.](/images/journal/what-a-daily-king-oyster-snack-did-for-blood-sugar/charred-chinese-broccoli-with-king-oyster-mushrooms.jpg)
 
@@ -66,9 +66,13 @@ The three-month trial reported no side effects. The 2025 paper notes that beta-g
 
 For educational purposes only. Nothing here is medical advice.
 
+## Keep reading
+
+See how king oyster compares on the label in [Beta-glucans on the mushroom label and what the percentage tells you](/journal/beta-glucans-on-the-mushroom-label/). The UV-B step is explained in [Mushrooms and vitamin D from sunlight or UV lamps](/journal/mushrooms-vitamin-d-from-sunlight-or-uv-lamps/). For a kitchen swap with white buttons, read [Swapping some of your beef for white button mushrooms](/journal/swapping-some-of-your-beef-for-white-button-mushrooms/).
+
 ## Sources
 
 1. Kleftaki SA, et al. A randomized controlled trial on Pleurotus eryngii mushrooms with antioxidant compounds and vitamin D2 in managing metabolic disorders. Antioxidants. 2022;11(11):2113. [https://pmc.ncbi.nlm.nih.gov/articles/PMC9686718/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9686718/)
 2. Kleftaki SA, et al. Pleurotus eryngii improves postprandial glycaemia, hunger and fullness perception, and enhances ghrelin suppression in people with metabolically unhealthy obesity. Pharmacol Res. 2022;175:105979. [https://pubmed.ncbi.nlm.nih.gov/34798266/](https://pubmed.ncbi.nlm.nih.gov/34798266/)
 3. Amerikanou C, et al. The performance of Pleurotus eryngii β-glucans on protein digestion and the release of free amino acids in the bloodstream of obese adults. Foods. 2025;14(15):2649. [https://pmc.ncbi.nlm.nih.gov/articles/PMC12346340/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12346340/)
-4. McCleary BV, Draga A. Measurement of β-glucan in mushrooms and mycelial products. J AOAC Int. 2016;99(2):364-373. Reviewed in [https://mushroommob.org/journal/beta-glucans-on-the-mushroom-label/](/journal/beta-glucans-on-the-mushroom-label)
+4. McCleary BV, Draga A. Measurement of β-glucan in mushrooms and mycelial products. J AOAC Int. 2016;99(2):364-373. Reviewed in [https://mushroommob.org/journal/beta-glucans-on-the-mushroom-label/](/journal/beta-glucans-on-the-mushroom-label/)

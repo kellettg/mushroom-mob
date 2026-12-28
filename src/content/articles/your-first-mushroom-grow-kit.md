@@ -45,7 +45,7 @@ Water: keep the cut face damp and never let it pool. Kit sellers differ on how o
 
 Aim the mist at the tent walls and the air around the block, and spray gently when pins appear. Hard spray can damage tiny mushrooms, and Shroom Labs, citing Penn State, lists a wet mushroom surface as something that makes bacterial blotch worse.
 
-Light: indirect daylight or a cool LED lamp for about 12 hours a day works (Shroom Labs). UF/IFAS lists light as a fruiting trigger, and its fruiting setup runs a day and night cycle.
+Light: indirect daylight or a cool LED lamp for about 12 hours a day works (Shroom Labs). UF/IFAS lists light as a fruiting trigger, and its fruiting setup runs a day and night cycle. A 2026 study found that [mushrooms grow better with the lights on](/journal/why-your-mushrooms-grow-better-with-the-lights-on/), especially oyster mushrooms under blue light.
 
 Air: oysters give off carbon dioxide and need fresh air. UF/IFAS stresses enough air exchange to avoid carbon dioxide build-up. Open the tent or fan it a few times a day. Long, thin stems with small caps are the sign that the air is stale.
 
@@ -59,11 +59,11 @@ Pins grow fast. Check the kit once or twice a day from here on.
 
 Pick the whole cluster once the caps flatten out and before the edges curl upward. Shroom Labs says this keeps the texture and cuts down on spores. Midway says oysters are ready when caps fade in color or change from domed to flat. Lion's mane is ready when its spines begin to droop and lengthen.
 
-Twist the cluster off at the base or cut it flush with a knife. UF/IFAS describes both. Cook them within a few days, and cook them thoroughly. See our [seared oyster mushrooms with garlic and onion recipe](/journal/seared-oyster-mushrooms-with-garlic-and-onion).
+Twist the cluster off at the base or cut it flush with a knife. UF/IFAS describes both. Cook them within a few days, and cook them thoroughly. See our [seared oyster mushrooms with garlic and onion recipe](/journal/seared-oyster-mushrooms-with-garlic-and-onion/).
 
 ## A second flush
 
-After picking, pull off any leftover stem bits, give the block a few days of rest, then set it up the same way (Shroom Labs). UF/IFAS says to expect 2 to 4 more flushes depending on the strain and the room.
+After picking, pull off any leftover stem bits, give the block a few days of rest, then set it up the same way (Shroom Labs). UF/IFAS says to expect 2 to 4 more flushes depending on the strain and the room. When a kit feels small, the next step is often [growing oyster mushrooms in a five-gallon bucket](/journal/grow-oyster-mushrooms-in-a-five-gallon-bucket/). For a slower outdoor project, see [growing shiitake on logs](/journal/growing-shiitake-on-logs/) or [growing wine caps in a bed of wood chips](/journal/grow-wine-caps-in-a-bed-of-wood-chips/).
 
 ## Common mistakes
 
@@ -105,7 +105,7 @@ You may already own a spray bottle. If not, a bottle with a fine mist setting is
 
 [Spray bottles on Amazon](https://www.amazon.com/s?k=fine+mist+spray+bottle&tag=mushroommob-20) (affiliate link)
 
-*Disclosure: Amazon links are affiliate links. If you buy through them, Mushroom Mob earns a commission at no extra cost to you.*
+*Disclosure: Amazon links are affiliate links. If you buy through them, Mushroom Mob earns a commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.*
 
 ---
 
@@ -123,4 +123,4 @@ You may already own a spray bottle. If not, a bottle with a fine mist setting is
 
 ## Keep reading
 
-Ready to cook your first flush? Try our [seared oyster mushrooms with garlic and onion recipe](/journal/seared-oyster-mushrooms-with-garlic-and-onion). Curious about lion's mane? Read [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain).
+Ready to cook your first flush? Try our [seared oyster mushrooms with garlic and onion recipe](/journal/seared-oyster-mushrooms-with-garlic-and-onion/). Curious about lion's mane? Read [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/).

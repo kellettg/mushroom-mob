@@ -1,5 +1,5 @@
 ---
-title: 'Mushroom Mob: the family business is your health'
+title: The family business is your health
 headline: 'MushroomMob-Where the "family business" is your health.'
 description: Functional and culinary mushrooms for people who like to track, test and tune their wellness.
 eyebrow: A journal for the mushroom-curious
@@ -15,7 +15,7 @@ videoThanks: Special thanks to Jens Heidler of Another Perspective for this 1,00
 videoChannelUrl: https://www.youtube.com/channel/UCIZpKZH73Xr8udmjGmzp_IA
 videoChannelLabel: See more of his work on YouTube →
 codeEyebrow: The house rules
-codeTitle: 'The Code: nature first, evidence always'
+codeTitle: The Code, nature first, evidence always
 codeBody: Mushrooms have a place in the kitchen and a long history in traditional medicine. Both deserve respect. We're curious about health claims, and we like to see what the studies found.
 ratings:
 - title: Well supported
@@ -27,24 +27,24 @@ ratings:
 codeClose: We test, taste and track, then share what we find. Personal notes stay separate from research. Loyal to the facts, and excited about good research.
 codeSignoff: Wellness as exploration.
 journalEyebrow: The journal
-journalTitle: 'Word on the street: the latest from the journal'
+journalTitle: The latest from the journal
 journalLede: Human trials, kitchen experiments and a closer look at what's popping up.
 journalImage: /images/home/wild-mushrooms.jpg
-journalImageAlt: Wild mushrooms
+journalImageAlt: Porcini and other bolete mushrooms piled in a wicker basket with ferns
 offeringsEyebrow: The offerings
-offeringsTitle: 'An offer you can''t refuse: our favorite finds'
+offeringsTitle: Our favorite finds from the family
 offeringsLede: We look for clear labels and third-party testing when we curate the offerings' picks.
 offeringsPicks:
 - title: Supplements
   text: Capsules, powders and dual-extract tinctures.
-- title: Kitchen & counter
-  text: Teas and coffee blends.
+- title: Grow kits
+  text: Beginner oyster and lion's mane kits for the kitchen counter.
 offeringsLinkLabel: Visit the offerings
 offeringsNote: We earn a commission on some links, at no cost to you.
 offeringsImage: /images/home/basket-of-edible-mushrooms.jpg
-offeringsImageAlt: Basket of edible mushrooms
+offeringsImageAlt: Wicker basket of bolete mushrooms, including porcini, on the grass
 newsletterImage: /images/home/oyster-mushrooms.jpg
-newsletterImageAlt: Oyster mushrooms
+newsletterImageAlt: Oyster mushrooms (Pleurotus ostreatus) growing in overlapping clusters on a tree trunk
 photoCredits: 'Photo credits. Olympic National Park, public domain; Albarubescens, CC BY-SA 4.0; Smilla Heckel, CC BY-SA 4.0; George Chernilevsky, public domain; Goose Green Photography, CC BY 4.0; Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.'
 ---
 

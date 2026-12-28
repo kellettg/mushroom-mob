@@ -86,4 +86,26 @@ export const recipes: Record<
       "Pile onto rice or toast and top with scallion or parsley.",
     ],
   },
+  "swapping-some-of-your-beef-for-white-button-mushrooms": {
+    yield: "4 burgers",
+    totalTime: "PT55M",
+    ingredients: [
+      "12 ounces white button mushrooms, trimmed",
+      "1 pound 80% lean ground beef, torn into chunks",
+      "1 1/4 teaspoons kosher salt",
+      "1/2 to 2 teaspoons black pepper",
+      "1 1/2 teaspoons vegetable oil",
+      "4 slices American, Swiss or cheddar cheese (optional)",
+      "4 hamburger buns, toasted",
+    ],
+    steps: [
+      "Blend the mushrooms in a food processor for about a minute, until they form a thick paste. Scrape the bowl as you go. Move the paste to a large bowl and cover it.",
+      "Microwave the paste for about 3 minutes, stirring once halfway, until the liquid it gives off starts to bubble. Watch it near the end so it doesn't boil over.",
+      "Tip the mushrooms into a fine-mesh strainer and press out 1/2 cup of liquid. Throw that liquid away. If you pressed out more, stir the extra back in. Chill the mushrooms for about 20 minutes, until they're at room temperature.",
+      "Put the cooled mushrooms back in the processor with the beef and salt. Run it for about 20 seconds, until the mix is even and starts to come away from the bowl.",
+      "Split the mix into four and form patties about 4 1/2 inches across. Season both sides with pepper.",
+      "Heat the oil in a 12-inch skillet over medium-high heat. Cook the patties for 6 to 10 minutes, until both sides are well browned. Lam cooks them to 135 °F for medium-rare or 155 °F for medium-well. Add the cheese for the last minute if you're using it.",
+      "Rest the patties for 5 minutes, then serve them on the toasted buns.",
+    ],
+  },
 };

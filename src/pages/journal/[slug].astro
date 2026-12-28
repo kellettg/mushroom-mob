@@ -51,11 +51,13 @@ const topic = topicByName(article.data.category);
           alt={article.data.heroAlt}
           width={size?.width}
           height={size?.height}
+          decoding="async"
+          fetchpriority="high"
         />
       </figure>
+      {flags.affiliate && <Disclosure amazon={flags.amazon} />}
       <Content />
       <Signup variant="article" />
-      {flags.affiliate && <Disclosure amazon={flags.amazon} />}
     </div>
   </article>
 </Base>

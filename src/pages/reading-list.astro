@@ -5,7 +5,7 @@ import Disclosure from "../components/Disclosure.astro";
 import BookCard from "../components/BookCard.astro";
 import { bookSections } from "../lib/content";
 import { crumbsJsonLd, homeUrl } from "../lib/jsonld";
-import { site } from "../site";
+import { absoluteUrl } from "../site";
 
 const page = await getEntry("pages", "reading-list");
 if (!page) throw new Error("Missing reading list page");
@@ -20,7 +20,7 @@ const sections = bookSections(await getCollection("reading"));
   imageAlt={page.data.heroAlt}
   jsonLd={crumbsJsonLd([
     { name: "Home", url: homeUrl() },
-    { name: "Reading list", url: new URL("/reading-list", site.url).href },
+    { name: "Reading list", url: absoluteUrl("/reading-list") },
   ])}
 >
   <section class="section">
@@ -29,6 +29,7 @@ const sections = bookSections(await getCollection("reading"));
       <Content />
     </div>
     <div>
+      <Disclosure amazon />
       {
         sections.map((section) => (
           <section>
@@ -42,7 +43,6 @@ const sections = bookSections(await getCollection("reading"));
           </section>
         ))
       }
-      <Disclosure amazon />
     </div>
     </div>
   </section>

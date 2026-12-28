@@ -31,7 +31,7 @@ By the end of the eight weeks, the people taking snow fungus reported greater re
 
 Safety looked clean across all three arms. Overall adverse-event rates came in at 35.1% for the 600 mg group, 40.4% for the 1,200 mg group, and 41.4% for placebo, with no real difference between taking the mushroom and taking the dummy capsule.
 
-Seventy-five people over two months is still a modest trial, and we'd love to see a larger, longer follow-up replicate those brain-scan findings. Even so, a double-blind human study with both cognitive test gains and MRI data puts snow fungus in good company alongside [lion's mane](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain).
+Seventy-five people over two months is still a modest trial, and we'd love to see a larger, longer follow-up replicate those brain-scan findings. Even so, a double-blind human study with both cognitive test gains and MRI data puts snow fungus in good company alongside [lion's mane](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/).
 
 ## Why skincare chemists keep comparing it to hyaluronic acid
 
@@ -47,9 +47,13 @@ Animal research points in the same encouraging direction. In a 2024 mouse study 
 
 Snow fungus is one of the easiest medicinal mushrooms to bring straight into your kitchen. Dried whole fruiting bodies are inexpensive at Asian markets and online, keep for months in a jar, and soften in 20 to 30 minutes of warm water. Trim off the tougher yellow base at the center, tear the translucent petals into bite-sized pieces, and simmer them for 30 to 45 minutes in a sweet pear soup, a ginger broth, or even oatmeal until the liquid turns lightly silky.
 
-If you're shopping for a capsule or powder because of the 2018 memory trial, look for a fruiting-body extract that states its polysaccharide content and lists third-party testing, the same quality checks we use in our [fruiting body vs. mycelium guide](/journal/fruiting-body-or-mycelium-on-grain). In the Ban et al. trial, participants took 600 mg or 1,200 mg per day of standardized fruiting-body extract. Talk with a clinician first if you are pregnant, nursing, or managing a health condition.
+If you're shopping for a capsule or powder because of the 2018 memory trial, look for a fruiting-body extract that states its polysaccharide content and lists third-party testing, the same quality checks we use in our [fruiting body vs. mycelium guide](/journal/fruiting-body-or-mycelium-on-grain/). In the Ban et al. trial, participants took 600 mg or 1,200 mg per day of standardized fruiting-body extract. Talk with a clinician first if you are pregnant, nursing, or managing a health condition.
 
 For educational purposes only. Nothing here is medical advice.
+
+## Keep reading
+
+Want another mushroom studied for memory? Read [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/). Checking a polysaccharide number on a label? Read [Beta-glucans on the mushroom label and what the percentage tells you](/journal/beta-glucans-on-the-mushroom-label/). Curious how fruiting body differs from mycelium on grain? Read [Fruiting body or mycelium on grain?](/journal/fruiting-body-or-mycelium-on-grain/).
 
 ## Sources
 

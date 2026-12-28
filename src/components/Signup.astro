@@ -19,7 +19,7 @@ const soonId = "signup-soon";
 <section class="signup" id={newsletterId} aria-labelledby={headingId}>
   {
     image && (
-      <img src={image} alt={imageAlt ?? ""} width="1200" height="800" />
+      <img src={image} alt={imageAlt ?? ""} width="1200" height="800" loading="lazy" decoding="async" />
     )
   }
   <p class="eyebrow">{newsletter.eyebrow}</p>

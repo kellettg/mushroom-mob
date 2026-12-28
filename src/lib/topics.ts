@@ -49,5 +49,5 @@ export function topicByName(name: string): Topic | undefined {
 }
 
 export function topicHref(slug: string): string {
-  return `/journal/topics/${slug}`;
+  return `/journal/topics/${slug}/`;
 }

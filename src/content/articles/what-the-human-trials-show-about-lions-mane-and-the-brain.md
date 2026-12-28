@@ -56,7 +56,9 @@ On the label, look for the part used (fruiting body, or a named and standardized
 
 ## What we'd buy
 
-Evidence grade for lion's mane: Promising. Our two picks follow the label standards from our [iodine test article](/journal/fruiting-body-or-mycelium-on-grain): fruiting body, a beta-glucan percentage, and third-party testing. None of these products was used in the trials above.
+*We earn a commission on the Real Mushrooms link at no cost to you. Product pages checked Dec 10, 2026. Read "Who should skip it or ask first" below before you buy.*
+
+Evidence grade for lion's mane: Promising. Our two picks follow the label standards from our [iodine test article](/journal/fruiting-body-or-mycelium-on-grain/): fruiting body, a beta-glucan percentage, and third-party testing. None of these products was used in the trials above.
 
 ### Real Mushrooms Organic Lion's Mane Extract Capsules
 
@@ -70,17 +72,15 @@ The product page lists a fruiting-body extract standardized to at least 31% beta
 
 [See it at FreshCap](https://freshcap.com/products/lions-mane-capsules)
 
-*We earn a commission on the Real Mushrooms link at no cost to you. Product pages checked Dec 10, 2026. Read 'Who should skip it or ask first' below before you buy.*
-
 ## Who should skip it or ask first
 
 Talk to your clinician first if you're pregnant or nursing, have a mushroom allergy, take blood thinners or diabetes medication, or have a diagnosed cognitive condition. A supplement doesn't replace a memory assessment. If you or someone you love is noticing changes, start with that appointment.
 
-More of the shops we look at are on [The Family Offerings](/offerings) page.
+More of the shops we look at are on [The Family Offerings](/offerings/) page.
 
-Keep reading: [What three cordyceps trials found](/journal/what-three-cordyceps-trials-found) and [The iodine test you can do at home](/journal/fruiting-body-or-mycelium-on-grain).
+Keep reading: [What three cordyceps trials found](/journal/what-three-cordyceps-trials-found/) and [The iodine test you can do at home](/journal/fruiting-body-or-mycelium-on-grain/).
 
-On the bookshelf: [The Fungal Pharmacy by Robert Rogers](https://www.amazon.com/dp/1556439539?tag=mushroommob-20). As an Amazon Associate we earn from qualifying purchases.
+On the bookshelf: [The Fungal Pharmacy by Robert Rogers](https://www.amazon.com/dp/1556439539?tag=mushroommob-20). As an Amazon Associate I earn from qualifying purchases.
 
 ## Sources
 

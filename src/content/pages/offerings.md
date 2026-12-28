@@ -1,19 +1,19 @@
 ---
-title: 'Offers you can''t refuse: the family''s picks'
-description: "Two fruiting-body extract shops that print beta-glucan numbers, a grow-kit shop for oysters and lion's mane, and a membership for mind-expanding mushroom education where that work is legal."
+title: Offers you can't refuse from the family
+description: "Two fruiting-body extract shops that print beta-glucan numbers, a grow-kit shop for oysters and lion's mane, and a membership for psychoactive mushroom education where that work is legal."
 hero: /images/offerings/mushrooms.jpg
-heroAlt: Mushrooms
+heroAlt: Shiitake, oyster, enoki, maitake, king oyster, and shimeji mushrooms in a bamboo basket
 ---
 
-# Offers you can't refuse: the family's picks
+# Offers you can't refuse from the family
 
-Four places the family actually sends people. Two extract shops that put fruiting-body content and beta-glucan numbers on the label. One shop for beginner oyster and lion's mane grow kits. One membership community for education and guidance about mind-expanding mushrooms, in places where that work is legal.
+Four places the family actually sends people. Two extract shops that put fruiting-body content and beta-glucan numbers on the label. One shop for beginner oyster and lion's mane grow kits. One membership community for education and guidance about psychoactive mushrooms, in places where that work is legal.
 
 *We earn a commission on some links, at no cost to you.*
 
-[Back to the journal](/journal)
+[Back to the journal](/journal/)
 
-![mushrooms](/images/offerings/mushrooms.jpg)
+![Shiitake, oyster, enoki, maitake, king oyster, and shimeji mushrooms in a bamboo basket](/images/offerings/mushrooms.jpg)
 
 *The family standard*
 
@@ -25,7 +25,7 @@ We look for fruiting body, not mycelium grown on grain.
 
 ### Beta-glucans
 
-The label should tell you how much beta-glucan the product contains.
+The label should tell you how much beta-glucan the product contains. Our guide to [beta-glucans on the mushroom label](/journal/beta-glucans-on-the-mushroom-label/) walks through that number.
 
 ### Independent tests
 
@@ -35,7 +35,7 @@ We look for third-party testing for potency and contaminants.
 
 No disease claims, ever.
 
-Real Mushrooms and FreshCap made this list because they meet that standard in public, on the label. Mushroom Grow Kit Co. is here for growing kits. SoulCybin is a different kind of invitation, and we say so plainly below.
+Real Mushrooms and FreshCap made this list because they meet that standard in public, on the label. For the human trials behind two of the best-known extracts, read [what the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/). Mushroom Grow Kit Co. is here for growing kits. If a kit is your first grow, start with [your first mushroom grow kit](/journal/your-first-mushroom-grow-kit/). After a kit, [growing shiitake on logs](/journal/growing-shiitake-on-logs/) is the slower outdoor project. SoulCybin is a different kind of invitation, and we say so plainly below.
 
 <div id="picks"></div>
 

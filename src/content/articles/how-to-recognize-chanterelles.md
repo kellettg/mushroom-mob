@@ -13,7 +13,7 @@ heroAlt: A cluster of egg-yolk yellow California chanterelles in oak leaf litter
 
 **Safety first.** If you think you or someone else ate a wild mushroom that might be toxic, call Poison Control at 1-800-222-1222 right away, even if nobody feels sick yet. Don't wait for symptoms. Never eat a wild mushroom unless an experienced identifier has checked it in person.
 
-Our [death cap guide](/journal/meet-the-death-cap-before-you-forage) opened the Grow & Forage safety arc with the mushroom you need to know so you can avoid it. This one is the mushroom most people go looking for.
+Our [death cap guide](/journal/meet-the-death-cap-before-you-forage/) opened the Grow & Forage safety arc with the mushroom you need to know so you can avoid it. This one is the mushroom most people go looking for.
 
 Coastal California foragers have a nickname for the big local chanterelle: the mud puppy. [Michael Kuo of MushroomExpert.com describes](https://www.mushroomexpert.com/cantharellus_californicus.html) it as a messy, egg-yolk yellow mushroom that shoves up through mud and leaf litter under live oaks after heavy rains, often leaving lumps in the forest floor before it breaks the surface. For years people called it *Cantharellus cibarius*, the European chanterelle. In 2008 a paper by Arora and Dunham finally gave it its own name, *Cantharellus californicus*.
 
@@ -63,14 +63,14 @@ Bring your finds to a foray or an identification table whole and unwashed, base 
 
 ## Field guides worth owning
 
-Each of these is on our [Reading List](/reading-list). Pair a regional guide with a club, and have an experienced identifier check anything you plan to eat.
+Each of these is on our [Reading List](/reading-list/). Pair a regional guide with a club, and have an experienced identifier check anything you plan to eat.
 
 - [The Complete Mushroom Hunter](https://www.amazon.com/dp/1631593013?tag=mushroommob-20) (affiliate link)
 - [National Audubon Society Field Guide to North American Mushrooms](https://www.amazon.com/dp/0394519922?tag=mushroommob-20) (affiliate link)
 - [The Mushroom Hunter's Field Guide by Smith and Weber](https://www.amazon.com/dp/0472856103?tag=mushroommob-20) (affiliate link)
 - [The New Savory Wild Mushroom](https://www.amazon.com/dp/0295964804?tag=mushroommob-20) (affiliate link)
 
-*Disclosure: Amazon links are affiliate links. As an Amazon Associate, Mushroom Mob earns from qualifying purchases at no extra cost to you.*
+*Disclosure: Amazon links are affiliate links. As an Amazon Associate I earn from qualifying purchases.*
 
 ## Sources
 
@@ -86,4 +86,4 @@ Each of these is on our [Reading List](/reading-list). Pair a regional guide wit
 
 ## Keep reading
 
-Start with the mushroom to avoid in [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage). Rather grow your own? Read [Growing shiitake on logs, step by step](/journal/growing-shiitake-on-logs).
+Start with the mushroom to avoid in [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/). Rather grow your own? Read [Growing shiitake on logs, step by step](/journal/growing-shiitake-on-logs/).

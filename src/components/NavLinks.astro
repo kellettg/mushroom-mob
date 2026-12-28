@@ -1,11 +1,12 @@
 ---
-import { nav } from "../site";
+import { barePath, nav } from "../site";
 
-const path = Astro.url.pathname.replace(/\/$/, "") || "/";
+const path = barePath(Astro.url.pathname);
 
 function current(href: string) {
-  if (href === "/journal") return path === "/journal" || path.startsWith("/journal/");
-  return path === href;
+  const target = barePath(href);
+  if (target === "/journal") return path === "/journal" || path.startsWith("/journal/");
+  return path === target;
 }
 ---
 

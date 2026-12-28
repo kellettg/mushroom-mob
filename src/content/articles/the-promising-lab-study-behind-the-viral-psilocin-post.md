@@ -54,17 +54,17 @@ The dish has no enzymes to break the active form down the way the body does, and
 
 ## What to take from it
 
-The result is an exciting one. Human neurons answer the active form the way rodent neurons do, within a day, through a receptor we can name. That makes the human cell model a useful tool for researchers. What the depression trials in people found is in [What the psilocybin trials found about depression](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show).
+The result is an exciting one. Human neurons answer the active form the way rodent neurons do, within a day, through a receptor we can name. That makes the human cell model a useful tool for researchers. What the depression trials in people found is in [What the psilocybin trials found about depression](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show/).
 
 This is a dish result, so it says nothing yet about what a dose does in a person, and nothing here is a recommendation to take the compound in psychoactive mushrooms. It's illegal in many places, including under U.S. federal law. If someone in your family is living with dementia, bring questions to their clinician, and ask about enrolling in a registered clinical trial.
 
 A viral number is easiest to enjoy when you know what cells, how many, who measured it and what outcome moved. Here the answers are human cortical neurons, 31 to 48 per time point, a research team in Mannheim, and branch length plus BDNF.
 
-The mushroom products the Mob points to are on the [Family Offerings page](/offerings). We earn a commission on some of those links at no cost to you. This paper tested none of those products and says nothing about them.
+The mushroom products the Mob points to are on the [Family Offerings page](/offerings/). We earn a commission on some of those links at no cost to you. This paper tested none of those products and says nothing about them.
 
-Keep reading: [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain) and [What the studies found about reishi, sleep and fatigue](/journal/reishi-sleep-fatigue-and-a-liver-caution).
+Keep reading: [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/) and [What the studies found about reishi, sleep and fatigue](/journal/reishi-sleep-fatigue-and-a-liver-caution/).
 
-On the bookshelf: [Fantastic Fungi, edited by Paul Stamets](https://www.amazon.com/dp/1683837045?tag=mushroommob-20). As an Amazon Associate we earn from qualifying purchases.
+On the bookshelf: [Fantastic Fungi, edited by Paul Stamets](https://www.amazon.com/dp/1683837045?tag=mushroommob-20). As an Amazon Associate I earn from qualifying purchases.
 
 ---
 

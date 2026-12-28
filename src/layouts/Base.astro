@@ -10,7 +10,7 @@ import Footer from "../components/Footer.astro";
 import Signup from "../components/Signup.astro";
 import JsonLd from "../components/JsonLd.astro";
 import { siteJsonLd } from "../lib/jsonld";
-import { site } from "../site";
+import { site, withTrailingSlash } from "../site";
 
 interface Props {
   title: string;
@@ -38,7 +38,7 @@ const {
   jsonLd,
 } = Astro.props;
 
-const canonical = new URL(Astro.url.pathname, Astro.site);
+const canonical = new URL(withTrailingSlash(Astro.url.pathname), Astro.site);
 const imageUrl = new URL(image, Astro.site);
 const documentTitle = seoTitle || title;
 const pageTitle =

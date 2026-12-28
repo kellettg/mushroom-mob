@@ -71,6 +71,12 @@ Lam recommends 80% lean beef for flavor and suggests cooking these patties about
 
 Cook ground beef to a safe temperature for the people eating it. If you're new to eating a lot of mushrooms, start with smaller portions, since the Minnesota study saw extra gas in the first two days. For educational purposes only. Nothing here is medical advice.
 
+White buttons also pick up vitamin D2 in sunlight, which we cover in [mushrooms and vitamin D from sunlight or UV lamps](/journal/mushrooms-vitamin-d-from-sunlight-or-uv-lamps/). If you want a mushroom-only pan instead of a burger, try [seared oyster mushrooms with garlic and onion](/journal/seared-oyster-mushrooms-with-garlic-and-onion/). A different mushroom snack trial, this one with king oyster and blood sugar, is in [what a daily king oyster snack did for blood sugar](/journal/what-a-daily-king-oyster-snack-did-for-blood-sugar/).
+
+## Keep reading
+
+Want a mushroom-only weeknight pan? Try [Seared oyster mushrooms with garlic and onion](/journal/seared-oyster-mushrooms-with-garlic-and-onion/). Curious how sunlight raises vitamin D2 in white buttons? Read [Mushrooms and vitamin D from sunlight or UV lamps](/journal/mushrooms-vitamin-d-from-sunlight-or-uv-lamps/). Looking at another mushroom snack trial? Read [What a daily king oyster snack did for blood sugar](/journal/what-a-daily-king-oyster-snack-did-for-blood-sugar/).
+
 ## Sources
 
 1. Cheskin LJ, et al. Lack of energy compensation over 4 days when white button mushrooms are substituted for beef. Appetite. 2008;51(1):50-57. [https://pubmed.ncbi.nlm.nih.gov/18221822/](https://pubmed.ncbi.nlm.nih.gov/18221822/)

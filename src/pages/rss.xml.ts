@@ -27,7 +27,7 @@ export async function GET(context: APIContext) {
       const dimensions = size ? ` width="${size.width}" height="${size.height}"` : "";
       return {
         title: article.data.title,
-        link: `/journal/${article.id}`,
+        link: `/journal/${article.id}/`,
         pubDate: article.data.date,
         description: article.data.description,
         customData: `<media:content url="${url}" medium="image" type="${type}"${dimensions} />`,

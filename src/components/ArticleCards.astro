@@ -5,17 +5,19 @@ import { topicByName, topicHref } from "../lib/topics";
 
 interface Props {
   articles: Article[];
+  eagerFirst?: boolean;
 }
 
-const { articles } = Astro.props;
+const { articles, eagerFirst = false } = Astro.props;
 ---
 
 <div class="cards">
   {
-    articles.map((article) => {
+    articles.map((article, index) => {
       const size = imageSize(article.data.hero);
-      const href = `/journal/${article.id}`;
+      const href = `/journal/${article.id}/`;
       const topic = topicByName(article.data.category);
+      const eager = eagerFirst && index === 0;
       return (
         <article class="card">
           <a href={href}>
@@ -24,6 +26,9 @@ const { articles } = Astro.props;
               alt={article.data.heroAlt}
               width={size?.width}
               height={size?.height}
+              loading={eager ? "eager" : "lazy"}
+              decoding="async"
+              fetchpriority={eager ? "high" : undefined}
             />
           </a>
           <div>

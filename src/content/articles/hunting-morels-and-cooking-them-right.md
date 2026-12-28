@@ -53,15 +53,15 @@ You already halved them for the ID check, so look inside for grit and bugs. If t
 
 Our method starts with J. Kenji López-Alt's sautéed morels at Serious Eats. He sears them in oil over high heat first and saves the butter for the end, because butter on its own burns before the morels brown. After the butter goes in, we turn the heat down, stir in a minced shallot and a few thyme leaves for the last minute, and finish with salt and a squeeze of lemon. Make sure they're browned and hot all the way through, then pile them on toast.
 
-Bonus for the cook: morels carry a surprising amount of vitamin D2. The 2011 USDA nutrient survey by Katherine Phillips and colleagues found 5.2 to 28.1 micrograms per 100 grams across the morel, chanterelle and maitake samples it tested, the highest of the ten retail mushrooms (we wrote about that third one in [Why maitake makes people dance](/journal/why-maitake-makes-people-dance)).
+Bonus for the cook: morels carry a surprising amount of vitamin D2. The 2011 USDA nutrient survey by Katherine Phillips and colleagues found 5.2 to 28.1 micrograms per 100 grams across the morel, chanterelle and maitake samples it tested, the highest of the ten retail mushrooms (we wrote about that third one in [Why maitake makes people dance](/journal/why-maitake-makes-people-dance/)). How sunlight and UV lamps raise vitamin D2 in mushrooms is in [mushrooms and vitamin D from sunlight or UV lamps](/journal/mushrooms-vitamin-d-from-sunlight-or-uv-lamps/). If you want a pot that uses dried morels, try [wild mushroom risotto with dried morels](/journal/wild-mushroom-risotto-with-dried-morels/).
 
 ## Go out with people who know
 
 A local mushroom club will teach you more in one spring foray than a season of guessing. In the Bay Area, try the [Mycological Society of San Francisco](https://mssf.org/) or the [Sonoma County Mycological Association](https://www.sonomamycology.org). Elsewhere, the [North American Mycological Association](https://namyco.org/clubs.php) keeps a list of clubs.
 
-On the bookshelf: [The Complete Mushroom Hunter by Gary Lincoff](https://www.amazon.com/dp/1631593013?tag=mushroommob-20). As an Amazon Associate we earn from qualifying purchases.
+On the bookshelf: [The Complete Mushroom Hunter by Gary Lincoff](https://www.amazon.com/dp/1631593013?tag=mushroommob-20). As an Amazon Associate I earn from qualifying purchases.
 
-Keep reading: [How to recognize chanterelles](/journal/how-to-recognize-chanterelles) and [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage).
+Keep reading: [How to recognize chanterelles](/journal/how-to-recognize-chanterelles/) and [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/).
 
 ---
 

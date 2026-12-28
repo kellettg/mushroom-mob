@@ -13,7 +13,7 @@ pinImage: /images/journal/seared-oyster-mushrooms-with-garlic-and-onion/cluster-
 
 Twenty minutes, one pan, and a handful of ingredients. Oyster mushrooms tear into soft, meaty strips that brown quickly, and they take on garlic and soy sauce well. Serve them over rice, on toast, or straight from the skillet.
 
-You can find oysters at most grocery stores and farmers markets, and you can grow your own (see our [first grow kit guide](/journal/your-first-mushroom-grow-kit)). If you have lion's mane instead, there is a swap near the end.
+You can find oysters at most grocery stores and farmers markets, and you can grow your own (see our [first grow kit guide](/journal/your-first-mushroom-grow-kit/)). If you have lion's mane instead, there is a swap near the end.
 
 **Serves 2. Time: 20 minutes.**
 
@@ -49,7 +49,7 @@ You can find oysters at most grocery stores and farmers markets, and you can gro
 
 **Lion's mane.** Slice it into thick pieces, about 3/4 inch (2 cm). Sear in the butter for 4 to 5 minutes per side, pressing gently with a spatula, then finish with the garlic and soy sauce as above. Cook until it is deeply golden on both sides. This is our own kitchen suggestion, and we have not tested it against a published recipe.
 
-**Pink or golden oysters.** They work the same way. Pink oysters spoil faster. The timing is in the [grow kit guide](/journal/your-first-mushroom-grow-kit).
+**Pink or golden oysters.** They work the same way. Pink oysters spoil faster. The timing is in the [grow kit guide](/journal/your-first-mushroom-grow-kit/).
 
 **Storing.** Fresh blue or classic oysters are best eaten within 4 to 6 days (Midway Mushrooms). Cooked leftovers keep in the fridge for up to 3 days and make a good omelet filling.
 
@@ -61,7 +61,7 @@ We like this recipe for the flavor first. Here is what the research says about t
 
 **Heart and blood sugar.** [A 2020 systematic review looked at eight clinical trials of oyster mushroom](https://pubmed.ncbi.nlm.nih.gov/32316680/) (Pleurotus ostreatus) intake. Several reported lower fasting or after-meal blood sugar, lower cholesterol or triglycerides, and in some cases lower blood pressure. Body weight did not change. The authors rated the overall evidence as low certainty, so this is an encouraging early signal worth more study.
 
-**Ergothioneine.** Mushrooms are a leading food source of this antioxidant. The amounts, the small human trials, and the "longevity vitamin" nickname are in [Ergothioneine, the "longevity vitamin" in your stir-fry](/journal/ergothioneine-the-longevity-vitamin-in-your-stir-fry).
+**Ergothioneine.** Mushrooms are a leading food source of this antioxidant. The amounts, the small human trials, and the "longevity vitamin" nickname are in [Ergothioneine, the "longevity vitamin" in your stir-fry](/journal/ergothioneine-the-longevity-vitamin-in-your-stir-fry/).
 
 **Large population studies.** [A 2021 meta-analysis of 17 observational studies](https://pubmed.ncbi.nlm.nih.gov/33724299/) found that people who ate the most mushrooms had a lower risk of cancer than people who ate the least (pooled relative risk 0.66). Most of that signal came from breast cancer. [A 2022 analysis of 2,840 older US adults](https://pubmed.ncbi.nlm.nih.gov/35115063/) found that higher mushroom intake went with better scores on two of four memory and thinking tests. Both are observational studies, which show an association.
 
@@ -79,4 +79,4 @@ We like this recipe for the flavor first. Here is what the research says about t
 
 ## Keep reading
 
-Curious whether lion's mane does anything for the brain? Read [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain). Want to grow the mushrooms you just cooked? Read our guide, [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit).
+Curious whether lion's mane does anything for the brain? Read [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/). Want to grow the mushrooms you just cooked? Read our guide, [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit/). Swapping mushrooms into a burger instead? Read [Swapping some of your beef for white button mushrooms](/journal/swapping-some-of-your-beef-for-white-button-mushrooms/).

@@ -13,7 +13,14 @@ const size = imageSize(book.data.cover);
 ---
 
 <article class="book">
-  <img src={book.data.cover} alt={book.data.coverAlt} width={size?.width} height={size?.height} />
+  <img
+    src={book.data.cover}
+    alt={book.data.coverAlt}
+    width={size?.width}
+    height={size?.height}
+    loading="lazy"
+    decoding="async"
+  />
   <div>
     <h3>{book.data.title}</h3>
     <p class="author">{book.data.authorLine}</p>

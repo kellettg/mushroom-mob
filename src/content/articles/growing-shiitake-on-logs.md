@@ -13,7 +13,7 @@ heroAlt: Brown shiitake caps with pale cracked patterns growing from the bark of
 
 How we sourced this: the steps come from extension guides at Ohio State University and Virginia Tech, plus the Northeast best-practices manual from Cornell Small Farms and the University of Vermont, and product pages from two spawn suppliers. Where the guides disagree, we say so.
 
-Our [grow kit guide](/journal/your-first-mushroom-grow-kit) got oysters fruiting on a kitchen counter in about two weeks. Logs are the slow, patient next step. You spend one winter afternoon drilling and plugging, then wait six months to a year and a half. After that, the same logs keep fruiting for three to five years.
+Our [grow kit guide](/journal/your-first-mushroom-grow-kit/) got oysters fruiting on a kitchen counter in about two weeks. Logs are the slow, patient next step. You spend one winter afternoon drilling and plugging, then wait six months to a year and a half. After that, the same logs keep fruiting for three to five years.
 
 Shiitake (*Lentinula edodes*) is a wood-rotting fungus that doesn't harm living plants, according to Ohio State. The name comes from Japanese and means the mushroom of the shii tree. The Cornell manual notes that shiitake have only been grown in the United States since the early 1980s, so American growers are still writing the rulebook.
 
@@ -91,9 +91,9 @@ Strain makes a huge difference. Ohio State found an 11-fold difference in yield 
 
 ## Why bother
 
-Log-grown shiitake taste wonderful, and eating them may do you good. In a University of Florida study, [Dai and colleagues](/journal/shiitake-tofu-and-mustard-greens-soup) had 52 healthy adults aged 21 to 41 eat 5 or 10 grams of dried shiitake every day for four weeks. Compared with their own blood samples from before, their gamma delta T cells multiplied 60 percent more in lab tests and their NK-T cells twice as much. Saliva IgA, a gut-immunity marker, went up, and C-reactive protein, an inflammation marker, went down. There was no placebo group.
+Log-grown shiitake taste wonderful, and eating them may do you good. In a University of Florida study, [Dai and colleagues](/journal/shiitake-tofu-and-mustard-greens-soup/) had 52 healthy adults aged 21 to 41 eat 5 or 10 grams of dried shiitake every day for four weeks. Compared with their own blood samples from before, their gamma delta T cells multiplied 60 percent more in lab tests and their NK-T cells twice as much. Saliva IgA, a gut-immunity marker, went up, and C-reactive protein, an inflammation marker, went down. There was no placebo group.
 
-When your first flush comes in, try our [shiitake, tofu and mustard greens soup](/journal/shiitake-tofu-and-mustard-greens-soup), and read why shiitake are rich in [ergothioneine](/journal/ergothioneine-the-longevity-vitamin-in-your-stir-fry).
+When your first flush comes in, try our [shiitake, tofu and mustard greens soup](/journal/shiitake-tofu-and-mustard-greens-soup/), and read why shiitake are rich in [ergothioneine](/journal/ergothioneine-the-longevity-vitamin-in-your-stir-fry/).
 
 ## What to buy
 
@@ -124,4 +124,4 @@ Comes in three sizes from $24 to $70. The small kit has 250 organic plugs, a 5/1
 
 ## Keep reading
 
-New to growing? Start with [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit). Heading into the woods instead? Read [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage) and [How to recognize chanterelles](/journal/how-to-recognize-chanterelles).
+New to growing? Start with [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit/). Heading into the woods instead? Read [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/) and [How to recognize chanterelles](/journal/how-to-recognize-chanterelles/).

@@ -10,4 +10,4 @@ coverAlt: 'The Fungal Pharmacy: The Complete Guide to Medicinal Mushrooms and Li
 order: 12
 ---
 
-Herbalist Robert Rogers profiles more than 300 medicinal mushrooms and lichens, with about 200 color photographs. Each entry lists active compounds, how it's prepared and how it has been used, along with some history and word origins. Read it as a reference on how herbalists use these species. For the latest human trials, [see the Journal](/journal).
+Herbalist Robert Rogers profiles more than 300 medicinal mushrooms and lichens, with about 200 color photographs. Each entry lists active compounds, how it's prepared and how it has been used, along with some history and word origins. Read it as a reference on how herbalists use these species. For the latest human trials, [see the Journal](/journal/).

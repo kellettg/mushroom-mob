@@ -67,7 +67,9 @@ The big survival numbers come from PSK, one specific extract made from mycelium,
 
 ## What we'd buy
 
-Evidence grade for turkey tail: **Promising.** Our pick follows the label standards from our [iodine test article](/journal/fruiting-body-or-mycelium-on-grain): fruiting body, a beta-glucan percentage, and third-party testing. This product was not used in the trials above.
+*We earn a commission on the Real Mushrooms link at no cost to you. Product page checked Dec 16, 2026. Read "Who should skip it or ask first" below before you buy.*
+
+Evidence grade for turkey tail: **Promising.** Our pick follows the label standards from our [iodine test article](/journal/fruiting-body-or-mycelium-on-grain/): fruiting body, a beta-glucan percentage, and third-party testing. This product was not used in the trials above.
 
 ### Real Mushrooms Organic Turkey Tail Capsules
 
@@ -75,17 +77,15 @@ The product page lists hot water extracted turkey tail fruiting body, no grain o
 
 [See it at Real Mushrooms](https://www.realmushrooms.com/products/organic-turkey-tail-extract-capsules?snowball=GREGORY61469)
 
-*We earn a commission on the Real Mushrooms link at no cost to you. Product page checked Dec 16, 2026. Read 'Who should skip it or ask first' below before you buy.*
-
 ## Who should skip it or ask first
 
 If you're in cancer treatment, talk with your oncology team before adding turkey tail. The trials above gave it alongside specific chemotherapy, with doctors watching. Memorial Sloan Kettering lists dark stools and darkened fingernails as rare side effects, and says its safety in pregnancy and breastfeeding isn't known, so ask first in those cases too.
 
-More of the shops we look at are on [The Family Offerings](/offerings) page.
+More of the shops we look at are on [The Family Offerings](/offerings/) page.
 
-Keep reading: [What the studies found about reishi, sleep and fatigue](/journal/reishi-sleep-fatigue-and-a-liver-caution) and [What three cordyceps trials found](/journal/what-three-cordyceps-trials-found).
+Keep reading: [What the studies found about reishi, sleep and fatigue](/journal/reishi-sleep-fatigue-and-a-liver-caution/) and [What three cordyceps trials found](/journal/what-three-cordyceps-trials-found/).
 
-On the bookshelf: [Mycelium Running by Paul Stamets](https://www.amazon.com/dp/1580085792?tag=mushroommob-20). As an Amazon Associate we earn from qualifying purchases.
+On the bookshelf: [Mycelium Running by Paul Stamets](https://www.amazon.com/dp/1580085792?tag=mushroommob-20). As an Amazon Associate I earn from qualifying purchases.
 
 ---
 
@@ -100,4 +100,4 @@ On the bookshelf: [Mycelium Running by Paul Stamets](https://www.amazon.com/dp/1
 7. Eliza WL, Fai CK, Chung LP. Efficacy of Yun Zhi (Coriolus versicolor) on survival in cancer patients: systematic review and meta-analysis. Recent Pat Inflamm Allergy Drug Discov. 2012;6(1):78-87. [https://pubmed.ncbi.nlm.nih.gov/22185453/](https://pubmed.ncbi.nlm.nih.gov/22185453/)
 8. Torkelson CJ, et al. Phase 1 clinical trial of Trametes versicolor in women with breast cancer. ISRN Oncol. 2012;2012:251632. [https://pubmed.ncbi.nlm.nih.gov/22701186/](https://pubmed.ncbi.nlm.nih.gov/22701186/)
 9. Pallav K, et al. Effects of polysaccharopeptide from Trametes versicolor and amoxicillin on the gut microbiome of healthy volunteers: a randomized clinical trial. Gut Microbes. 2014;5(4):458-67. [https://pubmed.ncbi.nlm.nih.gov/25006989/](https://pubmed.ncbi.nlm.nih.gov/25006989/)
-10. Real Mushrooms. Organic Turkey Tail Extract Capsules. [https://www.realmushrooms.com/products/organic-turkey-tail-extract-capsules](https://www.realmushrooms.com/products/organic-turkey-tail-extract-capsules)
+10. Real Mushrooms. Organic Turkey Tail Extract Capsules. [https://www.realmushrooms.com/products/organic-turkey-tail-extract-capsules?snowball=GREGORY61469](https://www.realmushrooms.com/products/organic-turkey-tail-extract-capsules?snowball=GREGORY61469)

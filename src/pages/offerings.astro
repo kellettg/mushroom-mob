@@ -3,7 +3,7 @@ import { getEntry, render } from "astro:content";
 import Base from "../layouts/Base.astro";
 import Disclosure from "../components/Disclosure.astro";
 import { crumbsJsonLd, homeUrl } from "../lib/jsonld";
-import { site } from "../site";
+import { absoluteUrl } from "../site";
 
 const page = await getEntry("pages", "offerings");
 if (!page) throw new Error("Missing offerings page");
@@ -17,13 +17,13 @@ const { Content } = await render(page);
   imageAlt={page.data.heroAlt}
   jsonLd={crumbsJsonLd([
     { name: "Home", url: homeUrl() },
-    { name: "Offerings", url: new URL("/offerings", site.url).href },
+    { name: "Offerings", url: absoluteUrl("/offerings") },
   ])}
 >
   <section class="section">
     <div class="wrap prose">
-      <Content />
       <Disclosure />
+      <Content />
     </div>
   </section>
 </Base>
