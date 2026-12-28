@@ -10,4 +10,6 @@ closing: '*Medical disclaimer: For educational purposes only. Nothing here is me
 
 These are the books we'd hand you if you walked into the house and said you wanted to know more about mushrooms. Some help you find and name what's growing in the woods. One follows a single mushroom around the world. One covers the medicinal species. Every link goes to Amazon. Each book has a short 'Our take' from us.
 
-*As an Amazon Associate we earn from qualifying purchases.*
+For a reader's guide to Merlin Sheldrake's Entangled Life, start with our journal piece [Reading Entangled Life by Merlin Sheldrake](/journal/reading-entangled-life/).
+
+*As an Amazon Associate I earn from qualifying purchases.*

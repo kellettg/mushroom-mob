@@ -61,7 +61,9 @@ To test it on yourself, run the same workout, like a 20-minute ride or a timed r
 
 ## What we'd buy
 
-Evidence grade for cordyceps: **Promising.** Our two picks follow the label standards from our [iodine test article](/journal/fruiting-body-or-mycelium-on-grain): fruiting body, a beta-glucan percentage, and third-party testing. None of these products was used in the trials above.
+*We earn a commission on the Real Mushrooms link at no cost to you. Product pages checked Dec 10, 2026. Read "Who should skip it or ask first" below before you buy.*
+
+Evidence grade for cordyceps: **Promising.** Our two picks follow the label standards from our [iodine test article](/journal/fruiting-body-or-mycelium-on-grain/): fruiting body, a beta-glucan percentage, and third-party testing. None of these products was used in the trials above.
 
 ### Real Mushrooms Organic Cordyceps Extract Capsules
 
@@ -75,17 +77,15 @@ The product page lists a Cordyceps militaris fruiting-body extract standardized 
 
 [See it at FreshCap](https://freshcap.com/products/cordyceps-capsules)
 
-*We earn a commission on the Real Mushrooms link at no cost to you. Product pages checked Dec 10, 2026. Read 'Who should skip it or ask first' below before you buy.*
-
 ## Who should skip it or ask first
 
 Talk to your clinician first if you are pregnant or nursing, take blood thinners, diabetes medication or immune-suppressing drugs, have an autoimmune condition, or have surgery coming up. If you compete under anti-doping rules, choose a product with third-party sport certification, since blends can carry extra ingredients.
 
-More of the shops we look at are on [The Family Offerings](/offerings) page.
+More of the shops we look at are on [The Family Offerings](/offerings/) page.
 
-Keep reading: [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain) and [The iodine test you can do at home](/journal/fruiting-body-or-mycelium-on-grain).
+Keep reading: [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/) and [The iodine test you can do at home](/journal/fruiting-body-or-mycelium-on-grain/).
 
-On the bookshelf: [Mycelium Running by Paul Stamets](https://www.amazon.com/dp/1580085792?tag=mushroommob-20). As an Amazon Associate we earn from qualifying purchases.
+On the bookshelf: [Mycelium Running by Paul Stamets](https://www.amazon.com/dp/1580085792?tag=mushroommob-20). As an Amazon Associate I earn from qualifying purchases.
 
 ---
 

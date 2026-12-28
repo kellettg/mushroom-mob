@@ -67,19 +67,19 @@ Every trial was small, and each used a different form: a liquid extract, D-fract
 - SX-fraction for up to 12 weeks, alone or with clomiphene (Chen 2010).
 - Bread made with 50 grams of maitake strain Y10M, for 18 weeks (Jogi 2026).
 
-These were specific research preparations. A capsule off the shelf may not match any of them, so check our [iodine test article](/journal/fruiting-body-or-mycelium-on-grain) before you buy an extract.
+These were specific research preparations. A capsule off the shelf may not match any of them, so check our [iodine test article](/journal/fruiting-body-or-mycelium-on-grain/) before you buy an extract.
 
 ## Cooking it
 
 Dinner is the easy way in. Nippon.com's maitake guide points out that you don't need a knife, since the cluster tears into bite-size pieces by hand. In Japan it goes into tempura, where the frills turn crunchy and the base stays firm, and into takikomi-gohan, rice cooked together with maitake and chicken. Nippon.com also likes clusters wrapped in thin slices of pork belly and seasoned with salt and pepper or a soy and mirin glaze.
 
-Maitake also carries vitamin D. [A 2011 survey for the USDA nutrient database, led by Katherine Phillips](/journal/hunting-morels-and-cooking-them-right), put maitake in the top group of ten retail mushrooms for vitamin D2, alongside morels and chanterelles, at 5.2 to 28.1 micrograms per 100 grams. White buttons had 0.1 to 0.3.
+Maitake also carries vitamin D. [A 2011 survey for the USDA nutrient database, led by Katherine Phillips](/journal/hunting-morels-and-cooking-them-right/), put maitake in the top group of ten retail mushrooms for vitamin D2, alongside morels and chanterelles, at 5.2 to 28.1 micrograms per 100 grams. White buttons had 0.1 to 0.3.
 
 ## Who should ask first
 
 Memorial Sloan Kettering says maitake is generally safe to eat as food and that supplements are stronger. Talk with your doctor before taking a maitake supplement if you take a blood thinner such as warfarin, since maitake can raise bleeding risk, or if you take medicine to lower blood sugar, because maitake may lower it too. If you're in cancer treatment or trying to get pregnant, bring your care team in before adding any extract.
 
-Keep reading: [What the human studies found about turkey tail](/journal/what-the-human-studies-found-about-turkey-tail) and [Hunting morels and cooking them right](/journal/hunting-morels-and-cooking-them-right).
+Keep reading: [What the human studies found about turkey tail](/journal/what-the-human-studies-found-about-turkey-tail/) and [Hunting morels and cooking them right](/journal/hunting-morels-and-cooking-them-right/).
 
 ---
 

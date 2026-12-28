@@ -79,6 +79,8 @@ const basketSize = data.offeringsImage ? imageSize(data.offeringsImage) : null;
             alt={data.journalImageAlt ?? ""}
             width={journalSize?.width}
             height={journalSize?.height}
+            loading="lazy"
+            decoding="async"
           />
         )
       }
@@ -102,7 +104,7 @@ const basketSize = data.offeringsImage ? imageSize(data.offeringsImage) : null;
             ))
           }
         </div>
-        <p><a class="button" href="/offerings">{data.offeringsLinkLabel}</a></p>
+        <p><a class="button" href="/offerings/">{data.offeringsLinkLabel}</a></p>
         <p class="thanks">{data.offeringsNote}</p>
       </div>
       {
@@ -112,6 +114,8 @@ const basketSize = data.offeringsImage ? imageSize(data.offeringsImage) : null;
             alt={data.offeringsImageAlt ?? ""}
             width={basketSize?.width}
             height={basketSize?.height}
+            loading="lazy"
+            decoding="async"
           />
         )
       }

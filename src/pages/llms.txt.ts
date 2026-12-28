@@ -1,11 +1,11 @@
 import type { APIContext } from "astro";
 import { getCollection, getEntry } from "astro:content";
 import { sortArticles } from "../lib/content";
-import { site } from "../site";
+import { absoluteUrl, site } from "../site";
 import { topics, topicHref } from "../lib/topics";
 
 function link(name: string, href: string, note: string) {
-  const url = new URL(href, site.url).href;
+  const url = absoluteUrl(href);
   return `- [${name}](${url}): ${note.replace(/\s+/g, " ").trim()}`;
 }
 
@@ -31,18 +31,18 @@ export async function GET(context: APIContext) {
     "",
     link(
       "All articles",
-      "/journal",
+      "/journal/",
       "Human trials, kitchen experiments and a closer look at what's popping up.",
     ),
     ...articles.map((article) =>
-      link(article.data.title, `/journal/${article.id}`, article.data.description),
+      link(article.data.title, `/journal/${article.id}/`, article.data.description),
     ),
     "",
     "## Also on the site",
     "",
-    link("Offerings", "/offerings", offerings?.data.description ?? ""),
-    link("Reading list", "/reading-list", reading?.data.description ?? ""),
-    link("About", "/about", about?.data.description ?? ""),
+    link("Offerings", "/offerings/", offerings?.data.description ?? ""),
+    link("Reading list", "/reading-list/", reading?.data.description ?? ""),
+    link("About", "/about/", about?.data.description ?? ""),
     link("RSS", "/rss.xml", "New journal articles, newest first."),
     "",
   ];

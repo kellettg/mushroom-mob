@@ -67,14 +67,14 @@ Bring your finds to a foray or an identification table, whole and unwashed, and 
 
 ## Field guides worth owning
 
-Each of these is on our [Reading List](/reading-list). Pair a regional guide with a club, and have an experienced identifier check anything you plan to eat.
+Each of these is on our [Reading List](/reading-list/). For a reader's guide to Merlin Sheldrake's Entangled Life, see [Reading Entangled Life by Merlin Sheldrake](/journal/reading-entangled-life/). Pair a regional guide with a club, and have an experienced identifier check anything you plan to eat.
 
 - [The Complete Mushroom Hunter](https://www.amazon.com/dp/1631593013?tag=mushroommob-20) (affiliate link)
 - [National Audubon Society Field Guide to North American Mushrooms](https://www.amazon.com/dp/0394519922?tag=mushroommob-20) (affiliate link)
 - [The Mushroom Hunter's Field Guide by Smith and Weber](https://www.amazon.com/dp/0472856103?tag=mushroommob-20) (affiliate link)
 - [The New Savory Wild Mushroom](https://www.amazon.com/dp/0295964804?tag=mushroommob-20) (affiliate link)
 
-*Disclosure: Amazon links are affiliate links. As an Amazon Associate, Mushroom Mob earns from qualifying purchases at no extra cost to you.*
+*Disclosure: Amazon links are affiliate links. As an Amazon Associate I earn from qualifying purchases.*
 
 ## Sources
 
@@ -90,4 +90,4 @@ Each of these is on our [Reading List](/reading-list). Pair a regional guide wit
 
 ## Keep reading
 
-Prefer to grow your mushrooms where you know exactly what they are? Read [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit). Curious about the research on psychoactive mushrooms? The brain studies are in [Can a compound from psychoactive mushrooms reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window), and the depression trials are in [What the psilocybin trials found about depression](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show).
+Prefer to grow your mushrooms where you know exactly what they are? Read [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit/). Curious about the research on psychoactive mushrooms? The brain studies are in [Can a compound from psychoactive mushrooms reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window/), and the depression trials are in [What the psilocybin trials found about depression](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show/).

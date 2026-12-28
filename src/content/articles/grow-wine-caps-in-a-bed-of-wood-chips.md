@@ -13,7 +13,7 @@ heroAlt: Five wine cap mushrooms with burgundy caps and thick cream stems rising
 
 How we sourced this: the steps come from North Spore's growing guide and spawn instructions, [a spawn-rate trial that Field & Forest Products ran](https://fieldforest.net/blog/how-much-spawn-do-i-need-to-plant-a-wine-cap-bed/) in Wisconsin, and a USDA SARE farmer grant report on wine caps grown alongside vegetables. The nematode detail comes from a 2006 lab study.
 
-If our [shiitake log guide](/journal/growing-shiitake-on-logs) made you wince at the six-to-18-month wait, try wine caps. You sprinkle spawn between layers of wood chips, water it when you water the tomatoes, and the bed can fruit the same year you build it (as little as two months, North Spore's spawn page says). North Spore calls it perhaps the easiest mushroom to grow outdoors. Its other names are king stropharia and garden giant, because a cap left alone can reach the size of a dinner plate.
+If our [shiitake log guide](/journal/growing-shiitake-on-logs/) made you wince at the six-to-18-month wait, try wine caps. You sprinkle spawn between layers of wood chips, water it when you water the tomatoes, and the bed can fruit the same year you build it (as little as two months, North Spore's spawn page says). North Spore calls it perhaps the easiest mushroom to grow outdoors. Its other names are king stropharia and garden giant, because a cap left alone can reach the size of a dinner plate.
 
 You'll rarely see them at the grocery store, which is half the fun of growing them.
 
@@ -21,7 +21,7 @@ You'll rarely see them at the grocery store, which is half the fun of growing th
 
 North Spore describes a classic cap-and-stem mushroom that looks a lot like a portobello. Caps run from bright red to deep purple, fading toward brown in strong sun, sometimes with fluffy white tufts near the edge. Gills start purple-gray and turn dark purple-brown as the spores ripen. The ring on the stem splits radially, so it breaks off in chunks or looks like a cogwheel.
 
-Learn those marks before your first harvest. Mulch beds also sprout mushrooms you didn't plant, and you only want to eat the ones you did. Toss anything that doesn't match, and if you're new to this, read [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage).
+Learn those marks before your first harvest. Mulch beds also sprout mushrooms you didn't plant, and you only want to eat the ones you did. Toss anything that doesn't match, and if you're new to this, read [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/).
 
 ## Step 1. Pick a spot
 
@@ -89,7 +89,7 @@ A 5-pound bag of wine cap sawdust spawn plus a bale of pre-shredded straw, liste
 
 *Neither link is an affiliate link. Product pages checked Dec 17, 2026.*
 
-Keep reading: [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit) and [Growing shiitake on logs, step by step](/journal/growing-shiitake-on-logs).
+Keep reading: [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit/) and [Growing shiitake on logs, step by step](/journal/growing-shiitake-on-logs/).
 
 ---
 

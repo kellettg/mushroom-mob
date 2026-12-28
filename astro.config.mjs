@@ -20,15 +20,34 @@ function linkRels() {
   return (tree) => walk(tree);
 }
 
+/** Below-the-fold markdown images load lazily. The first image stays eager. */
+function lazyMarkdownImages() {
+  const walk = (node, state) => {
+    if (!node || typeof node !== "object") return;
+    if (node.type === "element" && node.tagName === "img") {
+      node.properties = node.properties ?? {};
+      node.properties.decoding = "async";
+      if (state.seen === 0) {
+        node.properties.fetchpriority = "high";
+      } else {
+        node.properties.loading = "lazy";
+      }
+      state.seen += 1;
+    }
+    for (const child of node.children ?? []) walk(child, state);
+  };
+  return (tree) => walk(tree, { seen: 0 });
+}
+
 export default defineConfig({
   site: "https://mushroommob.org",
-  trailingSlash: "never",
+  trailingSlash: "always",
   integrations: [
     sitemap({
       filter: (page) => !/\/thanks\/?$/.test(page) && !page.endsWith("/llms.txt"),
     }),
   ],
   markdown: {
-    rehypePlugins: [linkRels],
+    rehypePlugins: [linkRels, lazyMarkdownImages],
   },
 });

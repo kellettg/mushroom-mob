@@ -52,9 +52,9 @@ The Purdue team also found that 7 of 21 mushroom samples, all collected from Jan
 
 On December 21, 2026, the same Purdue group published [a second paper in *Foods*](https://doi.org/10.3390/foods15244625) on the same trial, this time looking at inflammation and immune function. They measured a panel of inflammatory proteins, the antibodies IgA, IgM and IgG, the mix of immune cell types in the blood, and how those cells responded when stimulated in the lab. After adjusting for multiple testing, there were no differences between the mushroom and control groups from the start to week 6. People eating the mushrooms also reported slightly fewer headaches and stuffy noses, though the difference wasn't statistically significant. The study was funded by the Mushroom Council, and the authors reported no conflicts of interest.
 
-So the clearest finding across these trials is that vitamin D2 from UV-exposed mushrooms gets absorbed. Mushrooms also bring their own nutrients, including the antioxidant ergothioneine, which we cover in [Ergothioneine, the "longevity vitamin" in your stir-fry](/journal/ergothioneine-the-longevity-vitamin-in-your-stir-fry).
+So the clearest finding across these trials is that vitamin D2 from UV-exposed mushrooms gets absorbed. Mushrooms also bring their own nutrients, including the antioxidant ergothioneine, which we cover in [Ergothioneine, the "longevity vitamin" in your stir-fry](/journal/ergothioneine-the-longevity-vitamin-in-your-stir-fry/).
 
-To grow your own oyster or lion's mane mushrooms and set them in the sun, [Mushroom Grow Kit Co.](https://www.mushroomgrowkitco.com/MUSHMOB) sells beginner kits, and code MUSHMOB takes 10% off. It's listed on [The Family Offerings](/offerings). We earn a commission on that link at no cost to you.
+To grow your own oyster or lion's mane mushrooms and set them in the sun, [Mushroom Grow Kit Co.](https://www.mushroomgrowkitco.com/MUSHMOB) sells beginner kits, and code MUSHMOB takes 10% off. It's listed on [The Family Offerings](/offerings/). We earn a commission on that link at no cost to you.
 
 If you're being treated for low vitamin D, ask your clinician before counting on mushrooms to cover it. This is kitchen and research reporting, and it is not medical advice.
 

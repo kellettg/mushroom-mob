@@ -33,11 +33,11 @@ The trials were small, from 12 to 96 participants, with about 43 on average. Sev
 
 The strongest results came from longer lion's mane trials in older adults.
 
-In 2009, [Mori and colleagues](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain) gave 30 Japanese adults aged 50 to 80 with mild cognitive impairment either placebo or about 3 g a day of dried lion's mane for 16 weeks. Cognitive scores in the lion's mane group were significantly higher than placebo at weeks 8, 12 and 16. At week 16, 71.4% of the lion's mane group showed notable improvement, compared with 6.7% on placebo. Scores fell again four weeks after people stopped taking it.
+In 2009, [Mori and colleagues](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/) gave 30 Japanese adults aged 50 to 80 with mild cognitive impairment either placebo or about 3 g a day of dried lion's mane for 16 weeks. Cognitive scores in the lion's mane group were significantly higher than placebo at weeks 8, 12 and 16. At week 16, 71.4% of the lion's mane group showed notable improvement, compared with 6.7% on placebo. Scores fell again four weeks after people stopped taking it.
 
 [Saitsu and colleagues (2019)](https://doi.org/10.3390/nu18244233) gave healthy Japanese adults around 60 years old 3.2 g a day of lion's mane fruiting body for 12 weeks. MMSE scores, a standard cognitive screening test, rose significantly in the lion's mane group, and the difference from placebo was significant at 12 weeks.
 
-[Li and colleagues (2020)](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain) tested erinacine A-enriched lion's mane mycelium in people with mild Alzheimer's disease for 49 weeks. MMSE scores rose significantly in the lion's mane group and stayed flat on placebo. At week 49, the lion's mane group also scored higher than placebo on a scale of everyday tasks such as shopping and handling money (6.7 vs. 5).
+[Li and colleagues (2020)](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/) tested erinacine A-enriched lion's mane mycelium in people with mild Alzheimer's disease for 49 weeks. MMSE scores rose significantly in the lion's mane group and stayed flat on placebo. At week 49, the lion's mane group also scored higher than placebo on a scale of everyday tasks such as shopping and handling money (6.7 vs. 5).
 
 [Bizjak and colleagues (2024)](https://doi.org/10.3390/nu18244233) gave healthy adults in their early 60s lion's mane enriched with 3.44 mg of erinacine A a day for 8 weeks. Perception speed improved significantly compared with placebo, and blood levels of BDNF, a protein involved in nerve cell health, rose in the lion's mane group while falling on placebo.
 
@@ -49,10 +49,10 @@ Reishi looked different. In a 6-week trial of reishi spore powder in people with
 
 Several trials reported better mood scores.
 
-- [Zhao and colleagues (2012)](/journal/reishi-sleep-fatigue-and-a-liver-caution) gave women with breast cancer 3 g a day of reishi spore powder for 4 weeks. Anxiety and depression scores on the HADS scale ended lower than placebo, and fatigue and quality-of-life scores improved in the reishi group and were better than the control group after treatment. The trial wasn't blinded.
+- [Zhao and colleagues (2012)](/journal/reishi-sleep-fatigue-and-a-liver-caution/) gave women with breast cancer 3 g a day of reishi spore powder for 4 weeks. Anxiety and depression scores on the HADS scale ended lower than placebo, and fatigue and quality-of-life scores improved in the reishi group and were better than the control group after treatment. The trial wasn't blinded.
 - [Hisamuddin and colleagues (2026)](https://doi.org/10.3390/nu18244233) tested a five-mushroom blend in 50 adults with moderate to severe stress and chronic fatigue for 12 weeks. The blend group had greater drops in stress, anxiety and depression scores, along with lower cortisol, and sleep scores improved.
-- [Nagano and colleagues (2010)](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain) gave perimenopausal women cookies with lion's mane for 4 weeks. Depression scores fell in the lion's mane group compared with their own starting point, though the difference from placebo wasn't significant.
-- [Vigna and colleagues (2019)](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain) studied adults with overweight or obesity on a low-calorie diet. Anxiety, depression and sleep-disorder scores fell in the lion's mane group compared with their own starting scores.
+- [Nagano and colleagues (2010)](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/) gave perimenopausal women cookies with lion's mane for 4 weeks. Depression scores fell in the lion's mane group compared with their own starting point, though the difference from placebo wasn't significant.
+- [Vigna and colleagues (2019)](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/) studied adults with overweight or obesity on a low-calorie diet. Anxiety, depression and sleep-disorder scores fell in the lion's mane group compared with their own starting scores.
 
 [Pazzi and colleagues (2020)](https://doi.org/10.3390/nu18244233) gave women with fibromyalgia 6 g a day of reishi for 6 weeks. Happiness, depression and life satisfaction scores improved within the reishi group, with no significant difference from placebo.
 
@@ -66,9 +66,9 @@ The reviewers add that long-term safety data are limited, because the trials wer
 
 ## How the reviewers graded the evidence
 
-The reviewers rated the certainty of evidence as low or very low for every cognitive and mood outcome. They pointed to small samples, varied preparations and doses, and incomplete reporting of blinding. They called for larger trials with standardized, well-described mushroom preparations. Our earlier article, [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain), covers several of these same trials in more detail.
+The reviewers rated the certainty of evidence as low or very low for every cognitive and mood outcome. They pointed to small samples, varied preparations and doses, and incomplete reporting of blinding. They called for larger trials with standardized, well-described mushroom preparations. Our earlier article, [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/), covers several of these same trials in more detail. The focus claims on mushroom coffee bags lean on those same lion's mane trials, which we unpack in [why mushroom coffee feels smoother than a regular cup](/journal/mushroom-coffee-focus-claims-checked-against-the-research/). A separate six-week snack-bar trial of the cone mushroom is in [the termite-farmed mushroom tested on memory](/journal/the-termite-farmed-mushroom-tested-on-memory/).
 
-For label comparisons, [Real Mushrooms](https://www.realmushrooms.com/GREGORY61469) and [FreshCap](https://freshcap.com/) sell fruiting body extracts with beta-glucan numbers printed on the pack. Both are listed on [The Family Offerings](/offerings). We earn a commission on the Real Mushrooms link at no cost to you.
+For label comparisons, [Real Mushrooms](https://www.realmushrooms.com/GREGORY61469) and [FreshCap](https://freshcap.com/) sell fruiting body extracts with beta-glucan numbers printed on the pack. Both are listed on [The Family Offerings](/offerings/). We earn a commission on the Real Mushrooms link at no cost to you.
 
 Talk to your clinician before starting a mushroom supplement if you're pregnant, nursing, taking blood thinners, or managing a memory or mood condition. This article reports published research and isn't medical advice.
 

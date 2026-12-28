@@ -227,7 +227,7 @@ else {
   if (!html.includes("within a minute") || !html.includes("spam") || !html.includes("promotions")) {
     fail("Thanks page missing the spam or promotions note");
   }
-  if (!html.includes('href="/journal"')) fail("Thanks page missing the journal link");
+  if (!html.includes('href="/journal/"')) fail("Thanks page missing the journal link");
   if (html.includes("/downloads/")) fail("Thanks page still links a download");
   if (html.includes("<form")) fail("Thanks page should not include a signup form");
   if (/grow checklist|First Home-Grow Checklist|first-home-grow-checklist/i.test(html)) {
@@ -358,7 +358,7 @@ if (!home.includes('href="https://facebook.com/1525941237267174"')) {
   fail("Homepage footer is missing the Facebook link");
 }
 const homeTitle = home.match(/<title>([^<]*)<\/title>/)?.[1] ?? "";
-if (homeTitle !== "Mushroom Mob: the family business is your health") {
+if (homeTitle !== "The family business is your health · Mushroom Mob") {
   fail(`Homepage title is "${homeTitle}"`);
 }
 if ((homeTitle.match(/Mushroom Mob/g) ?? []).length !== 1) {
@@ -487,6 +487,11 @@ expectRecipe(
   "PT20M",
   "8 oz (225 g) oyster mushrooms",
 );
+expectRecipe(
+  "swapping-some-of-your-beef-for-white-button-mushrooms",
+  "PT55M",
+  "12 ounces white button mushrooms, trimmed",
+);
 
 const topicPage = pages.find((path) => path.includes("medicinal-mushrooms"));
 if (!topicPage) fail("Medicinal Mushrooms topic page was not built");
@@ -497,7 +502,7 @@ else {
   if (!html.includes("What the human trials show about lion")) {
     fail("Medicinal topic page is missing its lion's mane card");
   }
-  if (!html.includes('href="/journal/topics/medicinal-mushrooms"')) {
+  if (!html.includes('href="/journal/topics/medicinal-mushrooms/"')) {
     fail("Medicinal topic label does not link to the topic page");
   }
 }
@@ -507,10 +512,10 @@ if (!existsSync(llmsPath)) fail("llms.txt was not built");
 else {
   const llms = readFileSync(llmsPath, "utf8");
   if (!llms.startsWith("# Mushroom Mob")) fail("llms.txt is missing the site name");
-  if (!llms.includes("https://mushroommob.org/journal/topics/grow-and-forage")) {
+  if (!llms.includes("https://mushroommob.org/journal/topics/grow-and-forage/")) {
     fail("llms.txt is missing a topic URL");
   }
-  if (!llms.includes("https://mushroommob.org/journal/what-the-human-trials-show-about-lions-mane-and-the-brain")) {
+  if (!llms.includes("https://mushroommob.org/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/")) {
     fail("llms.txt is missing a journal URL");
   }
   if (llms.includes("amatoxins account for more than 90 percent")) {

@@ -61,9 +61,9 @@ Chapter 6 pairs well with Karst's review, and Sheldrake's book is a lively way i
 
 If you're new to fungi, this is a friendly first book, and the prologue is a good test. If the image of a biologist sniffing roots in a trench makes you smile, you'll probably enjoy the rest. Readers who want the research debate in more detail can follow up with Karst's 2023 review.
 
-The book ends with an epilogue called "This Compost," a title that suits a kingdom famous for breaking down the dead. If you finish the book and want to see fungi in person, the club list in [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage) is a good next step.
+The book ends with an epilogue called "This Compost," a title that suits a kingdom famous for breaking down the dead. If you finish the book and want to see fungi in person, the club list in [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/) is a good next step.
 
-For the next stop, browse our [Reading List](/reading-list), which includes field guides, growing books and more writing on fungi and culture. Two good companions there are The Mushroom at the End of the World, which follows the pickers, traders and scientists around matsutake, and Fantastic Fungi, for readers who want more on fungi and consciousness.
+For the next stop, browse our [Reading List](/reading-list/), which includes field guides, growing books and more writing on fungi and culture. Two good companions there are The Mushroom at the End of the World, which follows the pickers, traders and scientists around matsutake, and Fantastic Fungi, for readers who want more on fungi and consciousness.
 
 ## Get the book
 
@@ -71,7 +71,7 @@ For the next stop, browse our [Reading List](/reading-list), which includes fiel
 - [Entangled Life, paperback](https://www.amazon.com/dp/052551032X?tag=mushroommob-20) (affiliate link)
 - [Entangled Life, illustrated edition](https://www.amazon.com/dp/0593729986?tag=mushroommob-20) (affiliate link)
 
-*Disclosure: Amazon links are affiliate links. As an Amazon Associate, Mushroom Mob earns from qualifying purchases at no extra cost to you.*
+*Disclosure: Amazon links are affiliate links. As an Amazon Associate I earn from qualifying purchases.*
 
 ## Sources
 
@@ -84,4 +84,4 @@ For the next stop, browse our [Reading List](/reading-list), which includes fiel
 
 ## Keep reading
 
-Heading into the woods? Read [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit), or browse the full [Mushroom Mob Reading List](/reading-list).
+Heading into the woods? Read [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit/), or browse the full [Mushroom Mob Reading List](/reading-list/).

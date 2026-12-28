@@ -17,7 +17,7 @@ We lead with human trials. When the evidence comes from mice or a dish, we say s
 
 ## How the site sustains itself
 
-Some links on the Offerings and Reading List pages are affiliate links to brands we'd use ourselves. If you buy through one, a little comes back to keep the site going. No brand pays for a spot in the journal.
+Some links on the Offerings page, the Reading List, and select journal articles are affiliate links to brands we'd use ourselves. If you buy through one, a little comes back to keep the site going. No brand pays for a spot in the journal. As an Amazon Associate I earn from qualifying purchases.
 
 ## You're part of the family now
 

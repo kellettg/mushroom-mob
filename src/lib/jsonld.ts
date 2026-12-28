@@ -1,7 +1,7 @@
 import type { Article } from "./content";
 import { recipes } from "./recipes";
 import { shopUrl } from "../config/shop";
-import { profiles, site } from "../site";
+import { absoluteUrl, profiles, site } from "../site";
 import { topicByName, topicHref, type Topic } from "./topics";
 
 export function isoDate(date: Date): string {
@@ -46,7 +46,7 @@ export function crumbsJsonLd(items: { name: string; url: string }[]) {
 }
 
 export function homeUrl(): string {
-  return new URL("/", site.url).href;
+  return absoluteUrl("/");
 }
 
 function organizationId(): string {
@@ -83,13 +83,13 @@ export function siteJsonLd() {
 }
 
 export function articleJsonLd(article: Article) {
-  const url = new URL(`/journal/${article.id}`, site.url).href;
+  const url = absoluteUrl(`/journal/${article.id}`);
   const topic = topicByName(article.data.category);
   const crumbs = [
     { name: "Home", url: homeUrl() },
-    { name: "Journal", url: new URL("/journal", site.url).href },
+    { name: "Journal", url: absoluteUrl("/journal") },
   ];
-  if (topic) crumbs.push({ name: topic.name, url: new URL(topicHref(topic.slug), site.url).href });
+  if (topic) crumbs.push({ name: topic.name, url: absoluteUrl(topicHref(topic.slug)) });
   crumbs.push({ name: article.data.title, url });
 
   const summary = article.data.seoDescription || article.data.description;
@@ -131,7 +131,7 @@ export function articleJsonLd(article: Article) {
 }
 
 export function topicJsonLd(topic: Topic, articles: Article[]) {
-  const url = new URL(topicHref(topic.slug), site.url).href;
+  const url = absoluteUrl(topicHref(topic.slug));
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -147,13 +147,13 @@ export function topicJsonLd(topic: Topic, articles: Article[]) {
             "@type": "ListItem",
             position: index + 1,
             name: article.data.title,
-            url: new URL(`/journal/${article.id}`, site.url).href,
+            url: absoluteUrl(`/journal/${article.id}`),
           })),
         },
       },
       breadcrumb([
         { name: "Home", url: homeUrl() },
-        { name: "Journal", url: new URL("/journal", site.url).href },
+        { name: "Journal", url: absoluteUrl("/journal") },
         { name: topic.name, url },
       ]),
     ],

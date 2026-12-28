@@ -32,13 +32,13 @@ const lead = articles[0];
   <section class="section">
     <div class="wrap">
       <p class="eyebrow">
-        <a href="/journal">The journal</a>
+        <a href="/journal/">The journal</a>
       </p>
       <h1>{topic.name}</h1>
       <p class="deck">{topic.intro}</p>
-      {articles.length > 0 ? <ArticleCards articles={articles} /> : <p>Guides in this topic will show up here.</p>}
+      {articles.length > 0 ? <ArticleCards articles={articles} eagerFirst /> : <p>Guides in this topic will show up here.</p>}
       <p class="topic-back">
-        <a href="/journal">All articles</a>
+        <a href="/journal/">All articles</a>
       </p>
     </div>
   </section>

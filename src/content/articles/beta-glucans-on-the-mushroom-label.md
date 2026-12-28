@@ -47,7 +47,7 @@ These are the beta-glucan results for pure mushroom samples in Table 4, using th
 | Chaga (*Inonotus obliquus*) | 7.9% |
 | White button and portobello (*Agaricus bisporus*) | 6.0% and 5.7% |
 
-Alpha-glucan in most of these mushrooms was under 4%, and in many it was under 1%. So a whole mushroom can be low in beta-glucan and still be all mushroom. Chaga and button mushrooms are good examples. Species sets its own range, which is why comparing a chaga product with a reishi product by beta-glucan alone doesn't tell you much.
+Alpha-glucan in most of these mushrooms was under 4%, and in many it was under 1%. So a whole mushroom can be low in beta-glucan and still be all mushroom. [Chaga](/journal/chaga-the-charcoal-black-mushroom-on-birch-trees/) and button mushrooms are good examples. Species sets its own range, which is why comparing a chaga product with a [reishi](/journal/reishi-sleep-fatigue-and-a-liver-caution/) product by beta-glucan alone doesn't tell you much. King oyster measured 37.1% in that table, and a later human snack trial is in [what a daily king oyster snack did for blood sugar](/journal/what-a-daily-king-oyster-snack-did-for-blood-sugar/). Snow fungus sat lower, at 14.9%, and the memory trial is in [snow fungus for memory and hydrated skin](/journal/snow-fungus-for-memory-and-hydrated-skin/). Maitake landed in the middle of the edible range, which we cover in [why maitake makes people dance](/journal/why-maitake-makes-people-dance/).
 
 ## What 12 capsule products measured
 
@@ -65,7 +65,7 @@ Table 10 lists 12 commercial capsule products. A few results stand out:
 
 McCleary and Draga concluded that in most of these products the main component was alpha-glucan, and that most of the starch in the grain stays intact through mycelium production. One disclosure belongs here. The pure mushroom samples in the study were supplied by Jeff Chilton of Nammex, a supplier of fruiting body extracts, and Nammex is the parent company of Real Mushrooms, one of the shops we link to.
 
-A 2026 study by [Atuahene and Silver](/journal/fruiting-body-or-mycelium-on-grain) tested 11 products bought online and found the same split. Four had beta-glucan of 19.50% or more and alpha-glucan of 8.34% or less. Seven had beta-glucan of 11.79% or less and alpha-glucan of 11.29% or more. Robert Silver works for Real Mushrooms and Nammex, and the study was supported by both companies.
+A 2026 study by [Atuahene and Silver](/journal/fruiting-body-or-mycelium-on-grain/) tested 11 products bought online and found the same split. Four had beta-glucan of 19.50% or more and alpha-glucan of 8.34% or less. Seven had beta-glucan of 11.79% or less and alpha-glucan of 11.29% or more. Robert Silver works for Real Mushrooms and Nammex, and the study was supported by both companies.
 
 ## Reading the label
 
@@ -73,9 +73,9 @@ A 2026 study by [Atuahene and Silver](/journal/fruiting-body-or-mycelium-on-grai
 - Check that the label names the test method, such as the Megazyme assay.
 - Compare the number with whole mushrooms of the same species, using the table above as a rough guide.
 - Look for the part used. "Fruiting body" points to the mushroom itself. "Mycelium," "myceliated grain" or "full spectrum" often means grain is included.
-- If you'd like a quick kitchen check for starch, try the iodine test in [Fruiting body or mycelium on grain?](/journal/fruiting-body-or-mycelium-on-grain)
+- If you'd like a quick kitchen check for starch, try the iodine test in [Fruiting body or mycelium on grain?](/journal/fruiting-body-or-mycelium-on-grain/)
 
-[Real Mushrooms](https://www.realmushrooms.com/GREGORY61469) prints beta-glucan content on its Supplement Facts panel and uses fruiting body only. You'll find it on [The Family Offerings](/offerings). We earn a commission on that link at no cost to you.
+[Real Mushrooms](https://www.realmushrooms.com/GREGORY61469) prints beta-glucan content on its Supplement Facts panel and uses fruiting body only. You'll find it on [The Family Offerings](/offerings/). We earn a commission on that link at no cost to you.
 
 Nothing here is medical advice.
 

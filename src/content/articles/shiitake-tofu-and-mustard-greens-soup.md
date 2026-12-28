@@ -61,9 +61,9 @@ If mustard greens are hard to find, bok choy or spinach would be a gentle swap, 
 
 **Basic nutrition.** USDA FoodData Central lists raw shiitake at 34 calories, 2.24 g protein, 2.5 g fiber and 0.4 µg vitamin D2 per 100 g. Dried shiitake, which is mostly water removed, comes in at 296 calories, 9.58 g protein, 11.5 g fiber and 3.9 µg vitamin D2 per 100 g.
 
-**Immune markers in a small trial.** [In a 2015 University of Florida study](/journal/growing-shiitake-on-logs), 52 healthy adults aged 21 to 41 ate 5 g or 10 g of dried shiitake every day for 4 weeks. Afterward, two kinds of immune cells (gamma delta T cells and NK-T cells) multiplied more readily in lab tests, and a saliva antibody called secretory IgA went up. Everyone in the study ate shiitake, and it was funded in part by the US Mushroom Council and the Australian Mushroom Growers' Association. This soup uses about 14 g of dried shiitake in total, spread over 6 servings, so it is a gentle way to bring shiitake into your week, with the sliced fresh caps adding more.
+**Immune markers in a small trial.** [In a 2015 University of Florida study](/journal/growing-shiitake-on-logs/), 52 healthy adults aged 21 to 41 ate 5 g or 10 g of dried shiitake every day for 4 weeks. Afterward, two kinds of immune cells (gamma delta T cells and NK-T cells) multiplied more readily in lab tests, and a saliva antibody called secretory IgA went up. Everyone in the study ate shiitake, and it was funded in part by the US Mushroom Council and the Australian Mushroom Growers' Association. This soup uses about 14 g of dried shiitake in total, spread over 6 servings, so it is a gentle way to bring shiitake into your week, with the sliced fresh caps adding more.
 
-**Vitamin D and sunlight.** Mushrooms make vitamin D2 when exposed to ultraviolet light. [A 2018 review noted that vitamin D2 in mushrooms](/journal/mushrooms-vitamin-d-from-sunlight-or-uv-lamps) can drop during storage and cooking. The human trials on UV-treated mushrooms used white button mushrooms, including [a 2012 trial with 38 adults](https://pubmed.ncbi.nlm.nih.gov/22623385/). The shiitake-specific UV work we found was done in the lab, in rats or in mice. 
+**Vitamin D and sunlight.** Mushrooms make vitamin D2 when exposed to ultraviolet light. [A 2018 review noted that vitamin D2 in mushrooms](/journal/mushrooms-vitamin-d-from-sunlight-or-uv-lamps/) can drop during storage and cooking. The human trials on UV-treated mushrooms used white button mushrooms, including [a 2012 trial with 38 adults](https://pubmed.ncbi.nlm.nih.gov/22623385/). The shiitake-specific UV work we found was done in the lab, in rats or in mice. 
 
 None of this is medical advice. If you have a mushroom allergy or a health condition that affects your diet, talk with your clinician.
 
@@ -74,7 +74,7 @@ A fine-mesh strainer makes the straining step much easier.
 - [Dried shiitake mushrooms on Amazon](https://www.amazon.com/s?k=dried+shiitake+mushrooms&tag=mushroommob-20) (affiliate link)
 - [Fine-mesh strainers on Amazon](https://www.amazon.com/s?k=fine+mesh+strainer&tag=mushroommob-20) (affiliate link)
 
-*Disclosure: Amazon links are affiliate links. As an Amazon Associate, Mushroom Mob earns from qualifying purchases at no extra cost to you.*
+*Disclosure: Amazon links are affiliate links. As an Amazon Associate I earn from qualifying purchases.*
 
 ## Sources
 
@@ -89,4 +89,4 @@ A fine-mesh strainer makes the straining step much easier.
 
 ## Keep reading
 
-Want something faster for a weeknight? Try [Seared oyster mushrooms with garlic and onion](/journal/seared-oyster-mushrooms-with-garlic-and-onion). Curious about the antioxidant amino acid that mushrooms carry? Read [Ergothioneine in your stir-fry](/journal/ergothioneine-the-longevity-vitamin-in-your-stir-fry).
+Want something faster for a weeknight? Try [Seared oyster mushrooms with garlic and onion](/journal/seared-oyster-mushrooms-with-garlic-and-onion/). Curious about the antioxidant amino acid that mushrooms carry? Read [Ergothioneine in your stir-fry](/journal/ergothioneine-the-longevity-vitamin-in-your-stir-fry/).

@@ -25,14 +25,36 @@ export const disclosures = {
   affiliate: "Affiliate disclosure: We earn a commission on some links at no extra cost to you.",
   medical:
     "Medical disclaimer: For educational purposes only. Nothing here is medical advice. Talk to your clinician before starting any supplement.",
-  amazon: "As an Amazon Associate we earn from qualifying purchases.",
+  amazon: "As an Amazon Associate I earn from qualifying purchases.",
 };
 
 /** Header and footer both render this list, in this order. */
 export const nav = [
-  { href: "/journal", label: "Journal" },
-  { href: "/offerings", label: "Offerings" },
+  { href: "/journal/", label: "Journal" },
+  { href: "/offerings/", label: "Offerings" },
   { href: shopUrl, label: "Merch" },
-  { href: "/reading-list", label: "Reading List" },
-  { href: "/about", label: "About" },
+  { href: "/reading-list/", label: "Reading List" },
+  { href: "/about/", label: "About" },
 ] as const;
+
+/** Site paths use a trailing slash so they match the live Cloudflare URLs. */
+export function withTrailingSlash(path: string): string {
+  if (!path || path === "/") return "/";
+  const hashIndex = path.indexOf("#");
+  const hash = hashIndex >= 0 ? path.slice(hashIndex) : "";
+  const withoutHash = hashIndex >= 0 ? path.slice(0, hashIndex) : path;
+  const queryIndex = withoutHash.indexOf("?");
+  const query = queryIndex >= 0 ? withoutHash.slice(queryIndex) : "";
+  const pathname = queryIndex >= 0 ? withoutHash.slice(0, queryIndex) : withoutHash;
+  if (/\.[a-z0-9]+$/i.test(pathname)) return `${pathname}${query}${hash}`;
+  const slashed = pathname.endsWith("/") ? pathname : `${pathname}/`;
+  return `${slashed}${query}${hash}`;
+}
+
+export function absoluteUrl(path: string): string {
+  return new URL(withTrailingSlash(path), site.url).href;
+}
+
+export function barePath(path: string): string {
+  return path.replace(/\/$/, "") || "/";
+}

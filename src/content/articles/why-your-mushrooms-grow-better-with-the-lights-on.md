@@ -51,7 +51,7 @@ Oyster mushrooms carry a light-sensing protein called Wc-2. In a 2025 lab study,
 
 ## Lighting a grow at home
 
-You don't need special equipment to put this to use. Our [first mushroom grow kit guide](/journal/your-first-mushroom-grow-kit) recommends indirect daylight or a cool LED lamp for about 12 hours a day.
+You don't need special equipment to put this to use. Our [first mushroom grow kit guide](/journal/your-first-mushroom-grow-kit/) recommends indirect daylight or a cool LED lamp for about 12 hours a day.
 
 - Keep fruiting blocks out of a dark closet. A room with some daylight is a good start.
 - If you use a lamp, put it on a timer. The studies here used 8 or 12 hours of light a day.
@@ -62,6 +62,10 @@ You don't need special equipment to put this to use. Our [first mushroom grow ki
 Pick oyster mushrooms before the caps curl up, since mature ones shed a lot of spores. The grow kit guide covers that too.
 
 For educational purposes only. Nothing here is medical advice.
+
+## Keep reading
+
+Start with [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit/). Ready for a bigger oyster project? Read [Grow oyster mushrooms in a five-gallon bucket](/journal/grow-oyster-mushrooms-in-a-five-gallon-bucket/). Growing outdoors instead? Read [Growing shiitake on logs, step by step](/journal/growing-shiitake-on-logs/).
 
 ## Sources
 

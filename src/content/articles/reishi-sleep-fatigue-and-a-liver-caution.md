@@ -26,7 +26,7 @@ Among the 123 who could be assessed, 51.6% of the reishi group (32 of 62) were r
 
 ## The 2012 breast cancer fatigue trial
 
-[Zhao and colleagues](/journal/what-a-december-review-of-15-trials-found-about-mushrooms-memory-and-mood) randomized 48 women with breast cancer who had cancer-related fatigue while on endocrine therapy. The treatment group took reishi spore powder, 1,000 mg three times a day, for 4 weeks. Compared with the control group, they showed significant improvement in the physical well-being domain and the fatigue subscale of the FACT-F questionnaire, less anxiety and depression, and better quality of life. Immune markers linked to fatigue were significantly lower, and no serious side effects occurred. It was a 4-week pilot.
+[Zhao and colleagues](/journal/what-a-december-review-of-15-trials-found-about-mushrooms-memory-and-mood/) randomized 48 women with breast cancer who had cancer-related fatigue while on endocrine therapy. The treatment group took reishi spore powder, 1,000 mg three times a day, for 4 weeks. Compared with the control group, they showed significant improvement in the physical well-being domain and the fatigue subscale of the FACT-F questionnaire, less anxiety and depression, and better quality of life. Immune markers linked to fatigue were significantly lower, and no serious side effects occurred. It was a 4-week pilot.
 
 ## Fitness and mood trials
 
@@ -65,7 +65,9 @@ For sleep itself, a fixed wake time, a dark cool room and less caffeine after no
 
 ## What we'd buy
 
-Evidence grade for reishi: Emerging for sleep, Promising for fatigue and well-being. Our two picks follow the label standards from our [iodine test article](/journal/fruiting-body-or-mycelium-on-grain): fruiting body, a beta-glucan percentage, and third-party testing. None of these products was used in the trials above, and the liver caution above applies to any reishi product.
+*We earn a commission on the Real Mushrooms link at no cost to you. Product pages checked Dec 10, 2026. Read "Who should skip it or ask first" below before you buy, and talk to your clinician first if you take sleep medication or have liver trouble.*
+
+Evidence grade for reishi: Emerging for sleep, Promising for fatigue and well-being. Our two picks follow the label standards from our [iodine test article](/journal/fruiting-body-or-mycelium-on-grain/): fruiting body, a beta-glucan percentage, and third-party testing. None of these products was used in the trials above, and the liver caution above applies to any reishi product.
 
 ### Real Mushrooms Reishi Mushroom Capsules
 
@@ -79,17 +81,15 @@ The label lists a fruiting-body extract standardized to 27% beta-glucans and 1.4
 
 [See it at FreshCap](https://freshcap.com/products/reishi-capsules)
 
-*We earn a commission on the Real Mushrooms link at no cost to you. Product pages checked Dec 10, 2026. Read 'Who should skip it or ask first' below before you buy, and talk to your clinician first if you take sleep medication or have liver trouble.*
-
 ## Who should skip it or ask first
 
 Skip reishi, or talk to your clinician first, if you have liver disease or take medicines that are hard on the liver. The same goes if you take sedatives or sleep medication, blood thinners, blood pressure or diabetes medication, or immune-suppressing drugs, and if you're pregnant, nursing or have surgery coming up. Ongoing insomnia deserves a clinician visit. It can signal sleep apnea, depression or other treatable conditions.
 
-More of the shops we look at are on [The Family Offerings](/offerings) page.
+More of the shops we look at are on [The Family Offerings](/offerings/) page.
 
-Keep reading: [What three cordyceps trials found](/journal/what-three-cordyceps-trials-found) and [The iodine test you can do at home](/journal/fruiting-body-or-mycelium-on-grain).
+Keep reading: [What three cordyceps trials found](/journal/what-three-cordyceps-trials-found/), [The iodine test you can do at home](/journal/fruiting-body-or-mycelium-on-grain/), and [why mushroom coffee feels smoother than a regular cup](/journal/mushroom-coffee-focus-claims-checked-against-the-research/).
 
-Medicinal field guides, including The Fungal Pharmacy, are on the [reading list](/reading-list).
+Medicinal field guides, including The Fungal Pharmacy, are on the [reading list](/reading-list/).
 
 ## Sources
 

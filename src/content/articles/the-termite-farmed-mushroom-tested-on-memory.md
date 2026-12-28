@@ -1,7 +1,7 @@
 ---
 title: The termite-farmed mushroom tested on memory
 description: 'Evidence rating: Promising. In a six-week trial, middle-aged adults who ate a daily snack bar with 2 g of cone mushroom protein scored 98.75% on a number-memory test, compared with 91.43% on placebo.'
-seoDescription: "Promising evidence. A six-week trial found a 2 g cone mushroom snack bar scored 98.75% on a number-memory test, versus 91.43% on placebo."
+seoDescription: "Adults eating the cone mushroom snack bar scored 98.75% on a number-memory test, compared with 91.43% on placebo."
 date: '2026-12-27'
 order: -13
 category: Medicinal Mushrooms
@@ -47,9 +47,13 @@ Blood pressure, heart rate, body weight and body composition didn't change signi
 
 With eight or nine people per group, this is an early result. A larger trial would tell us whether the memory gain holds up.
 
-For more on mushrooms and memory, read [What a December review of 15 trials found about mushrooms, memory and mood](/journal/what-a-december-review-of-15-trials-found-about-mushrooms-memory-and-mood) and [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain).
+For more on mushrooms and memory, read [What a December review of 15 trials found about mushrooms, memory and mood](/journal/what-a-december-review-of-15-trials-found-about-mushrooms-memory-and-mood/) and [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/).
 
 Never eat a wild mushroom unless an expert has confirmed what it is. For educational purposes only. Nothing here is medical advice.
+
+## Keep reading
+
+For more on mushrooms and memory, read [What a December review of 15 trials found about mushrooms, memory and mood](/journal/what-a-december-review-of-15-trials-found-about-mushrooms-memory-and-mood/). Lion's mane trials are in [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/). Snow fungus has its own memory trial in [Snow fungus for memory and hydrated skin](/journal/snow-fungus-for-memory-and-hydrated-skin/).
 
 ## Sources
 
