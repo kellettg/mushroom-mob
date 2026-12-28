@@ -7,7 +7,7 @@ const fail = (message) => failures.push(message);
 
 const rss = readFileSync(join(dist, "rss.xml"), "utf8");
 const items = rss.split("<item>").slice(1);
-if (items.length !== 27) fail(`RSS has ${items.length} items, expected 27`);
+if (items.length !== 31) fail(`RSS has ${items.length} items, expected 31`);
 for (const item of items) {
   const images = item.match(/<media:content /g) ?? [];
   const enclosures = item.match(/<enclosure /g) ?? [];
@@ -77,6 +77,10 @@ for (const slug of [
   "/journal/what-a-december-review-of-15-trials-found-about-mushrooms-memory-and-mood",
   "/journal/beta-glucans-on-the-mushroom-label",
   "/journal/mushrooms-vitamin-d-from-sunlight-or-uv-lamps",
+  "/journal/what-a-daily-king-oyster-snack-did-for-blood-sugar",
+  "/journal/the-termite-farmed-mushroom-tested-on-memory",
+  "/journal/why-your-mushrooms-grow-better-with-the-lights-on",
+  "/journal/swapping-some-of-your-beef-for-white-button-mushrooms",
   "/journal/why-maitake-makes-people-dance",
   "/journal/grow-wine-caps-in-a-bed-of-wood-chips",
   "/journal/hunting-morels-and-cooking-them-right",
