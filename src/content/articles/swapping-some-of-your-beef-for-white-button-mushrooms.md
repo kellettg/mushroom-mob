@@ -75,7 +75,7 @@ White buttons also pick up vitamin D2 in sunlight, which we cover in [mushrooms 
 
 ## Keep reading
 
-Want a mushroom-only weeknight pan? Try [Seared oyster mushrooms with garlic and onion](/journal/seared-oyster-mushrooms-with-garlic-and-onion/). Curious how sunlight raises vitamin D2 in white buttons? Read [Mushrooms and vitamin D from sunlight or UV lamps](/journal/mushrooms-vitamin-d-from-sunlight-or-uv-lamps/). Looking at another mushroom snack trial? Read [What a daily king oyster snack did for blood sugar](/journal/what-a-daily-king-oyster-snack-did-for-blood-sugar/).
+Want a mushroom-only weeknight pan? Try [Seared oyster mushrooms with garlic and onion](/journal/seared-oyster-mushrooms-with-garlic-and-onion/). Curious how sunlight raises vitamin D2 in white buttons? Read [Mushrooms and vitamin D from sunlight or UV lamps](/journal/mushrooms-vitamin-d-from-sunlight-or-uv-lamps/). Looking at another mushroom snack trial? Read [What a daily king oyster snack did for blood sugar](/journal/what-a-daily-king-oyster-snack-did-for-blood-sugar/). A fungus grown from carbon dioxide that reached 48.5% protein is in [A fungus grown from carbon dioxide that is 48.5% protein](/journal/a-fungus-grown-from-carbon-dioxide-that-is-48-5-percent-protein/).
 
 ## Sources
 
