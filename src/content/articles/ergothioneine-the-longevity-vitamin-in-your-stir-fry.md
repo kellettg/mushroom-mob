@@ -104,7 +104,7 @@ Mushrooms as food are safe for most people. Skip them if you have a mushroom all
 
 If you'd like a mushroom extract alongside your stir-fry, the shops we trust are on [The Family Offerings](/offerings/) page: [Real Mushrooms](https://www.realmushrooms.com/GREGORY61469) and [FreshCap](https://freshcap.com/). We earn a commission on the Real Mushrooms link at no cost to you. For ET, the grocery store is the place to start.
 
-Keep reading: [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/) and [The iodine test you can do at home](/journal/fruiting-body-or-mycelium-on-grain/).
+Keep reading: [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/) and [The iodine test you can do at home](/journal/fruiting-body-or-mycelium-on-grain/). A food fungus grown from carbon dioxide is in [A fungus grown from carbon dioxide that is 48.5% protein](/journal/a-fungus-grown-from-carbon-dioxide-that-is-48-5-percent-protein/).
 
 Field guides, including The Complete Mushroom Hunter, are gathered in [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/) and on the [reading list](/reading-list/).
 

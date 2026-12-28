@@ -86,4 +86,4 @@ Each of these is on our [Reading List](/reading-list/). Pair a regional guide wi
 
 ## Keep reading
 
-Start with the mushroom to avoid in [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/). Rather grow your own? Read [Growing shiitake on logs, step by step](/journal/growing-shiitake-on-logs/).
+Start with the mushroom to avoid in [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/). Rather grow your own? Read [Growing shiitake on logs, step by step](/journal/growing-shiitake-on-logs/). Another amatoxin-carrying wild mushroom is covered in [The little Florida mushroom that makes psilocybin and amatoxins](/journal/the-little-florida-mushroom-that-makes-psilocybin-and-amatoxins/).
