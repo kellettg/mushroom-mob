@@ -1,7 +1,7 @@
 ---
-title: The promising lab study behind the viral neuron post
-seoTitle: "The lab study behind a viral neuron post"
-description: The active form of the compound in psychoactive mushrooms made human neurons branch more in a dish, which gives researchers a strong lead. Here is what the study measured and how it compares with the viral post about it.
+title: The promising lab study behind the viral psilocin post
+seoTitle: "The lab study behind a viral psilocin post"
+description: Psilocin made human neurons branch 41% more in a dish after a 10-minute bath. What the 2026 eLife study measured and how it compares with the viral post.
 seoDescription: "A lab study found that the active compound in psychoactive mushrooms made human neurons branch more in a dish. Here is what the study measured."
 date: '2026-12-11'
 order: 14
@@ -12,9 +12,9 @@ heroAlt: Fluorescence microscope image of a branching neuron
 
 *Fluorescence microscope image of a branching neuron. Sergb95, CC BY-SA 4.0.*
 
-**Evidence rating: Emerging, from lab work.** Human neurons grown from skin cells branched out more and made more BDNF after a 10 minute bath in the active form of the compound in psychoactive mushrooms. Cells in a dish only. No people were tested.
+**Evidence rating: Emerging, from lab work.** Human neurons grown from skin cells branched 41% more and made more BDNF after a 10-minute bath in psilocin. Cells in a dish only. No people were tested.
 
-A post on X went around last week with a big, exciting claim: the active form "increased neuron growth in human brain cells by 41% within just 24 hours." It pulled more than half a million views. The number is real. It comes from [a study in eLife](https://doi.org/10.7554/eLife.104006), and the study is interesting in its own right. Here is what the researchers did.
+A December 2026 post on X pulled more than half a million views with the claim that psilocin "increased neuron growth in human brain cells by 41% within just 24 hours." The number is real and comes from [a 2026 study in eLife](https://doi.org/10.7554/eLife.104006).
 
 ## The setup
 

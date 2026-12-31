@@ -81,7 +81,7 @@ A fine-mesh strainer makes the straining step much easier.
 1. Konstantinakos N. Shiitake, Tofu, and Mustard Greens Soup. America's Test Kitchen. November 15, 2019. https://www.americastestkitchen.com/recipes/12251
 2. USDA FoodData Central. Shiitake mushrooms, raw, and shiitake mushrooms, dried. https://fdc.nal.usda.gov/
 3. Boels D, et al. Shiitake dermatitis: experience of the Poison Control Centre Network in France from 2014 to 2019. Clin Toxicol. 2022. https://pubmed.ncbi.nlm.nih.gov/35404185/
-4. Dai X, et al. Consuming Lentinula edodes (shiitake) mushrooms daily improves human immunity: a randomized dietary intervention in healthy young adults. J Am Coll Nutr. 2015;34(6):478-487. https://pubmed.ncbi.nlm.nih.gov/25866155/
+4. Dai X, et al. Consuming *Lentinula edodes* (shiitake) mushrooms daily improves human immunity: a randomized dietary intervention in healthy young adults. J Am Coll Nutr. 2015;34(6):478-487. https://pubmed.ncbi.nlm.nih.gov/25866155/
 5. Cardwell G, et al. A review of mushrooms as a potential source of dietary vitamin D. 2018. https://pubmed.ncbi.nlm.nih.gov/30322118/
 6. Stephensen CB, et al. Vitamin D-fortified mushrooms and vitamin D status. 2012. https://pubmed.ncbi.nlm.nih.gov/22623385/
 7. Hu D, et al. Ultraviolet irradiation increased the concentration of vitamin D2 in shiitake and oyster mushroom powder. ACS Omega. 2020;5(13):7361-7368. https://pubmed.ncbi.nlm.nih.gov/32280877/

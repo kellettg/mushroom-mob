@@ -98,4 +98,4 @@ Keep reading: [Your first mushroom grow kit, step by step](/journal/your-first-m
 3. North Spore. Wine Cap Garden Bed Kit. [https://northspore.com/products/wine-cap-bed-bundle](https://northspore.com/products/wine-cap-bed-bundle)
 4. Field & Forest Products. How much spawn do I need to plant a Wine Cap bed? 2025. [https://fieldforest.net/blog/how-much-spawn-do-i-need-to-plant-a-wine-cap-bed/](https://fieldforest.net/blog/how-much-spawn-do-i-need-to-plant-a-wine-cap-bed/)
 5. Field & Forest Products. Final report for FNC20-1208. USDA SARE. [https://projects.sare.org/project-reports/fnc20-1208/](https://projects.sare.org/project-reports/fnc20-1208/)
-6. Luo H, et al. Acanthocytes of Stropharia rugosoannulata function as a nematode-attacking device. Appl Environ Microbiol. 2006;72(4):2982-7. [https://pubmed.ncbi.nlm.nih.gov/16598005/](https://pubmed.ncbi.nlm.nih.gov/16598005/)
+6. Luo H, et al. Acanthocytes of *Stropharia rugosoannulata* function as a nematode-attacking device. Appl Environ Microbiol. 2006;72(4):2982-7. [https://pubmed.ncbi.nlm.nih.gov/16598005/](https://pubmed.ncbi.nlm.nih.gov/16598005/)

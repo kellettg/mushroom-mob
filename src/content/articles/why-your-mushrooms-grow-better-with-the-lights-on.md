@@ -17,15 +17,15 @@ Many mushrooms sense light and use it as a cue to start fruiting and to form pro
 
 ## Five species under blue light and in darkness
 
-Atahualpa Guzmán-de-Casa and colleagues grew pink oyster (Pleurotus djamor), oyster (Pleurotus ostreatus), shiitake (Lentinula edodes), lion's mane (Hericium erinaceus) and Neolentinus ponderosus on sawdust in 1.5 kg bags ([Guzmán-de-Casa et al., 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13447471/)). Some bags sat in darkness and others got blue light for 8 hours a day at 25 micromoles per square meter per second, a fairly dim setting. Each species and condition had five bags.
+Atahualpa Guzmán-de-Casa and colleagues grew pink oyster (*Pleurotus djamor*), oyster (*Pleurotus ostreatus*), shiitake (*Lentinula edodes*), lion's mane (*Hericium erinaceus*) and Neolentinus ponderosus on sawdust in 1.5 kg bags ([Guzmán-de-Casa et al., 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13447471/)). Some bags sat in darkness and others got blue light for 8 hours a day at 25 micromoles per square meter per second, a fairly dim setting. Each species and condition had five bags.
 
 | Mushroom | Darkness (g per bag) | Blue light (g per bag) | Change |
 | --- | --- | --- | --- |
-| Pink oyster (Pleurotus djamor) | 58.8 | 310.8 | up 428% |
-| Oyster (Pleurotus ostreatus) | 176.2 | 391.8 | up 122% |
-| Lion's mane (Hericium erinaceus) | 134.8 | 192.7 | up 43% |
+| Pink oyster (*Pleurotus djamor*) | 58.8 | 310.8 | up 428% |
+| Oyster (*Pleurotus ostreatus*) | 176.2 | 391.8 | up 122% |
+| Lion's mane (*Hericium erinaceus*) | 134.8 | 192.7 | up 43% |
 | Neolentinus ponderosus | 111.6 | 125.8 | up 13% |
-| Shiitake (Lentinula edodes) | 311.7 | 349.2 | up 12% |
+| Shiitake (*Lentinula edodes*) | 311.7 | 349.2 | up 12% |
 
 The gains for pink oyster, oyster and lion's mane were significant compared with darkness. The smaller gains for shiitake and Neolentinus ponderosus weren't.
 
@@ -37,7 +37,7 @@ A panel of 27 tasters tried the dried and rehydrated mushrooms. Flavor differenc
 
 Comparing light with total darkness makes a big difference easy to see. Two other recent studies asked whether blue beats ordinary white light.
 
-Chen and colleagues in Beijing grew golden oyster (Pleurotus citrinopileatus) under five colors of LED, with 25 bags per color and 12 hours of light a day ([Chen et al., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12066424/)). Compared with white light, golden oysters under blue light had fruiting bodies 23.66% heavier, caps 18.30% wider and stems 12.52% shorter. Red and far-red light produced soft stems and thin, pale caps.
+Chen and colleagues in Beijing grew golden oyster (*Pleurotus citrinopileatus*) under five colors of LED, with 25 bags per color and 12 hours of light a day ([Chen et al., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12066424/)). Compared with white light, golden oysters under blue light had fruiting bodies 23.66% heavier, caps 18.30% wider and stems 12.52% shorter. Red and far-red light produced soft stems and thin, pale caps.
 
 A December 2026 study from the Bern University of Applied Sciences, run under commercial growing conditions, tested blue, green, red and white LEDs on lion's mane and shiitake ([Place et al., 2026](https://pubmed.ncbi.nlm.nih.gov/43223364/)). Lion's mane yielded 13.6% more under blue light than under white light, and red light gave the lowest yield. For shiitake, blue and white light produced similar yields. The authors describe their statistics as exploratory.
 
@@ -47,7 +47,7 @@ A December 2026 study from the Bern University of Applied Sciences, run under co
 
 ## How an oyster mushroom senses light
 
-Oyster mushrooms carry a light-sensing protein called Wc-2. In a 2025 lab study, researchers used CRISPR to disable the gene for it in Pleurotus ostreatus ([Toyonishi et al., 2025](https://pubmed.ncbi.nlm.nih.gov/41026092/)). The six strains with the disabled gene formed no fruiting bodies at all, even under light.
+Oyster mushrooms carry a light-sensing protein called Wc-2. In a 2025 lab study, researchers used CRISPR to disable the gene for it in *Pleurotus ostreatus* ([Toyonishi et al., 2025](https://pubmed.ncbi.nlm.nih.gov/41026092/)). The six strains with the disabled gene formed no fruiting bodies at all, even under light.
 
 ## Lighting a grow at home
 
@@ -72,6 +72,6 @@ Start with [Your first mushroom grow kit, step by step](/journal/your-first-mush
 ## Sources
 
 1. Guzmán-de-Casa A, et al. Blue-light exposure enhances productivity, total phenolic content, and sensory attributes in edible mushrooms: a multispecies study. Plant Foods Hum Nutr. 2026;81(3):104. [https://pmc.ncbi.nlm.nih.gov/articles/PMC13447471/](https://pmc.ncbi.nlm.nih.gov/articles/PMC13447471/)
-2. Chen X, et al. The effects of different light qualities on the growth and nutritional components of Pleurotus citrinopileatus. Front Nutr. 2025;12:1554575. [https://pmc.ncbi.nlm.nih.gov/articles/PMC12066424/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12066424/)
-3. Place R, et al. An industrial-scale framework for evaluating light-spectrum effects on Hericium erinaceus and Lentinula edodes. J Microbiol Methods. 2026;253:107829. [https://pubmed.ncbi.nlm.nih.gov/43223364/](https://pubmed.ncbi.nlm.nih.gov/43223364/)
-4. Toyonishi G, et al. CRISPR/Cas9-directed disruption of wc-2 leads to the absence of fruiting body development in Pleurotus ostreatus. FEMS Microbiol Lett. 2025;372:fnaf104. [https://pubmed.ncbi.nlm.nih.gov/41026092/](https://pubmed.ncbi.nlm.nih.gov/41026092/)
+2. Chen X, et al. The effects of different light qualities on the growth and nutritional components of *Pleurotus citrinopileatus*. Front Nutr. 2025;12:1554575. [https://pmc.ncbi.nlm.nih.gov/articles/PMC12066424/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12066424/)
+3. Place R, et al. An industrial-scale framework for evaluating light-spectrum effects on *Hericium erinaceus* and *Lentinula edodes*. J Microbiol Methods. 2026;253:107829. [https://pubmed.ncbi.nlm.nih.gov/43223364/](https://pubmed.ncbi.nlm.nih.gov/43223364/)
+4. Toyonishi G, et al. CRISPR/Cas9-directed disruption of wc-2 leads to the absence of fruiting body development in *Pleurotus ostreatus*. FEMS Microbiol Lett. 2025;372:fnaf104. [https://pubmed.ncbi.nlm.nih.gov/41026092/](https://pubmed.ncbi.nlm.nih.gov/41026092/)

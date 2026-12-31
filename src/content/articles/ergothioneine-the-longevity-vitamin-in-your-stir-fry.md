@@ -1,7 +1,7 @@
 ---
 title: Ergothioneine, the "longevity vitamin" in your stir-fry
 seoTitle: "Ergothioneine in your stir-fry"
-description: Researchers are curious about this dietary antioxidant and what it might mean for healthy aging. Here's what they've found so far.
+description: Mushrooms are the richest dietary source of ergothioneine. Small human trials found changes in memory, sleep, and skin measures.
 date: '2026-12-11'
 order: 13
 category: Kitchen
@@ -63,7 +63,7 @@ A Penn State team found ET ranging from 0.15 to 7.27 mg per gram of dried mushro
 
 *Ergothioneine in three dried mushrooms. [Guthrie et al., 2026](https://pubmed.ncbi.nlm.nih.gov/42564551/).*
 
-## Kitchen how-to: oyster and shiitake stir-fry
+## How to make oyster and shiitake stir-fry
 
 For a simpler oyster skillet, see [Seared oyster mushrooms with garlic and onion](/journal/seared-oyster-mushrooms-with-garlic-and-onion/).
 

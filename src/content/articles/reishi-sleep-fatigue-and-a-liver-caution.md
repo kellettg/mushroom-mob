@@ -32,7 +32,7 @@ Among the 123 who could be assessed, 51.6% of the reishi group (32 of 62) were r
 
 **Female college students, 2024.** [Mitra and colleagues](https://pubmed.ncbi.nlm.nih.gov/39241163/) in West Bengal randomized 78 female students to 500 mg or 1,000 mg of reishi a day, or placebo, for 30 days. In the 1,000 mg group, VO2max, physical work capacity, heart rate and right-hand grip strength were significantly better than placebo (p < 0.05), and anxiety, depression, vitality and well-being scores significantly improved after 30 days on 1,000 mg.
 
-**Women with fibromyalgia, 2015.** [Collado Mateo and colleagues](https://pubmed.ncbi.nlm.nih.gov/26545669/) gave 64 women with fibromyalgia 6 g a day of reishi or carob flour for 6 weeks. The reishi group improved significantly in aerobic endurance, lower body flexibility and speed (p < 0.05). The carob group didn't improve on any test.
+**Women with fibromyalgia, 2015.** [Collado Mateo and colleagues](https://pubmed.ncbi.nlm.nih.gov/26545669/) gave 64 women with fibromyalgia 6 g a day of reishi or carob flour for 6 weeks. Compared with their own baseline, the reishi group improved significantly in aerobic endurance, lower body flexibility, and speed (p < 0.05), while the carob group didn't improve on any test.
 
 ## About the rat sleep studies
 
@@ -93,12 +93,12 @@ Medicinal field guides, including The Fungal Pharmacy, are on the [reading list]
 
 ## Sources
 
-1. Tang W, et al. A randomized, double-blind and placebo-controlled study of a Ganoderma lucidum polysaccharide extract in neurasthenia. J Med Food. 2005;8(1):53-8. [https://pubmed.ncbi.nlm.nih.gov/15857210/](https://pubmed.ncbi.nlm.nih.gov/15857210/)
-2. Zhao H, et al. Spore powder of Ganoderma lucidum improves cancer-related fatigue in breast cancer patients undergoing endocrine therapy: a pilot clinical trial. Evid Based Complement Alternat Med. 2012;2012:809614. [https://pubmed.ncbi.nlm.nih.gov/22203880/](https://pubmed.ncbi.nlm.nih.gov/22203880/)
-3. Mitra S, et al. Efficacy of lingzhi or reishi medicinal mushroom Ganoderma lucidum supplementation on psychological stress and selective fitness profile parameters in female college students in West Bengal, India. Int J Med Mushrooms. 2024;26(11):51-64. [https://pubmed.ncbi.nlm.nih.gov/39241163/](https://pubmed.ncbi.nlm.nih.gov/39241163/)
-4. Collado Mateo D, et al. Ganoderma lucidum improves physical fitness in women with fibromyalgia. Nutr Hosp. 2015;32(5):2126-35. [https://pubmed.ncbi.nlm.nih.gov/26545669/](https://pubmed.ncbi.nlm.nih.gov/26545669/)
-5. Cui XY, et al. Extract of Ganoderma lucidum prolongs sleep time in rats. J Ethnopharmacol. 2012;139(3):796-800. [https://pubmed.ncbi.nlm.nih.gov/22207209/](https://pubmed.ncbi.nlm.nih.gov/22207209/)
-6. Chu QP, et al. Extract of Ganoderma lucidum potentiates pentobarbital-induced sleep via a GABAergic mechanism. Pharmacol Biochem Behav. 2007;86(4):693-8. [https://pubmed.ncbi.nlm.nih.gov/17383716/](https://pubmed.ncbi.nlm.nih.gov/17383716/)
-7. Yuen MF, et al. Hepatotoxicity due to a formulation of Ganoderma lucidum (lingzhi). J Hepatol. 2004;41(4):686-7. [https://pubmed.ncbi.nlm.nih.gov/15464254/](https://pubmed.ncbi.nlm.nih.gov/15464254/)
-8. Wanmuang H, et al. Fatal fulminant hepatitis associated with Ganoderma lucidum (Lingzhi) mushroom powder. J Med Assoc Thai. 2007;90(1):179-81. [https://pubmed.ncbi.nlm.nih.gov/17621752/](https://pubmed.ncbi.nlm.nih.gov/17621752/)
+1. Tang W, et al. A randomized, double-blind and placebo-controlled study of a *Ganoderma lucidum* polysaccharide extract in neurasthenia. J Med Food. 2005;8(1):53-8. [https://pubmed.ncbi.nlm.nih.gov/15857210/](https://pubmed.ncbi.nlm.nih.gov/15857210/)
+2. Zhao H, et al. Spore powder of *Ganoderma lucidum* improves cancer-related fatigue in breast cancer patients undergoing endocrine therapy: a pilot clinical trial. Evid Based Complement Alternat Med. 2012;2012:809614. [https://pubmed.ncbi.nlm.nih.gov/22203880/](https://pubmed.ncbi.nlm.nih.gov/22203880/)
+3. Mitra S, et al. Efficacy of lingzhi or reishi medicinal mushroom *Ganoderma lucidum* supplementation on psychological stress and selective fitness profile parameters in female college students in West Bengal, India. Int J Med Mushrooms. 2024;26(11):51-64. [https://pubmed.ncbi.nlm.nih.gov/39241163/](https://pubmed.ncbi.nlm.nih.gov/39241163/)
+4. Collado Mateo D, et al. *Ganoderma lucidum* improves physical fitness in women with fibromyalgia. Nutr Hosp. 2015;32(5):2126-35. [https://pubmed.ncbi.nlm.nih.gov/26545669/](https://pubmed.ncbi.nlm.nih.gov/26545669/)
+5. Cui XY, et al. Extract of *Ganoderma lucidum* prolongs sleep time in rats. J Ethnopharmacol. 2012;139(3):796-800. [https://pubmed.ncbi.nlm.nih.gov/22207209/](https://pubmed.ncbi.nlm.nih.gov/22207209/)
+6. Chu QP, et al. Extract of *Ganoderma lucidum* potentiates pentobarbital-induced sleep via a GABAergic mechanism. Pharmacol Biochem Behav. 2007;86(4):693-8. [https://pubmed.ncbi.nlm.nih.gov/17383716/](https://pubmed.ncbi.nlm.nih.gov/17383716/)
+7. Yuen MF, et al. Hepatotoxicity due to a formulation of *Ganoderma lucidum* (lingzhi). J Hepatol. 2004;41(4):686-7. [https://pubmed.ncbi.nlm.nih.gov/15464254/](https://pubmed.ncbi.nlm.nih.gov/15464254/)
+8. Wanmuang H, et al. Fatal fulminant hepatitis associated with *Ganoderma lucidum* (Lingzhi) mushroom powder. J Med Assoc Thai. 2007;90(1):179-81. [https://pubmed.ncbi.nlm.nih.gov/17621752/](https://pubmed.ncbi.nlm.nih.gov/17621752/)
 9. LiverTox: Clinical and Research Information on Drug-Induced Liver Injury. Lingzhi, Reishi. National Institute of Diabetes and Digestive and Kidney Diseases. [https://www.ncbi.nlm.nih.gov/books/NBK609014/](https://www.ncbi.nlm.nih.gov/books/NBK609014/)

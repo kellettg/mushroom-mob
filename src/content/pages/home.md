@@ -13,7 +13,7 @@ videoEmbed: https://drive.google.com/file/d/1WKgz890sP-M_P2IpP_hPi_aZMLBfZcc5/pr
 videoTitle: 1,000-day mushroom time lapse
 videoThanks: Special thanks to Jens Heidler of Another Perspective for this 1,000-day time lapse.
 videoChannelUrl: https://www.youtube.com/channel/UCIZpKZH73Xr8udmjGmzp_IA
-videoChannelLabel: See more of his work on YouTube →
+videoChannelLabel: See more of his work on YouTube
 codeEyebrow: The house rules
 codeTitle: The Code, nature first, evidence always
 codeBody: Mushrooms have a place in the kitchen and a long history in traditional medicine. Both deserve respect. We're curious about health claims, and we like to see what the studies found.

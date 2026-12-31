@@ -31,7 +31,7 @@ By the end of the eight weeks, the people taking snow fungus reported greater re
 
 Safety looked clean across all three arms. Overall adverse-event rates came in at 35.1% for the 600 mg group, 40.4% for the 1,200 mg group, and 41.4% for placebo, with no real difference between taking the mushroom and taking the dummy capsule.
 
-Seventy-five people over two months is still a modest trial, and we'd love to see a larger, longer follow-up replicate those brain-scan findings. Even so, a double-blind human study with both cognitive test gains and MRI data puts snow fungus in good company alongside [lion's mane](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/).
+Seventy-five people over eight weeks is a small starting sample, and we'd love to see a larger, longer follow-up replicate those brain-scan findings. Even so, a double-blind human study with both cognitive test gains and MRI data puts snow fungus in good company alongside [lion's mane](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/).
 
 ## Why skincare chemists keep comparing it to hyaluronic acid
 

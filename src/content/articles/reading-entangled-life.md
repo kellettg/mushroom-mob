@@ -8,9 +8,9 @@ hero: /images/journal/reading-entangled-life/hero-honey-fungus.jpg
 heroAlt: A cluster of honey fungus mushrooms with tan, scaly caps and sturdy stems growing from leaf litter on a forest floor.
 ---
 
-*Honey fungus (Armillaria). Sheldrake's introduction describes the giant Oregon honey fungus, one of the largest living organisms known. George Chernilevsky, public domain.*
+*Honey fungus (Armillaria). George Chernilevsky, public domain.*
 
-This is the first piece in our Books arc for the Journal, a series of reader's guides to mushroom books.
+Merlin Sheldrake's *Entangled Life* (2020), winner of the 2021 Royal Society Science Book Prize, introduces readers to fungal networks from the Oregon honey fungus to mycorrhizal tree roots.
 
 
 

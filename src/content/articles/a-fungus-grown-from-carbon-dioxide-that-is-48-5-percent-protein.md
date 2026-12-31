@@ -14,9 +14,9 @@ heroAlt: A rectangular slab of orange oncom resting on a green patterned cloth.
 
 ## Neurospora intermedia grown on carbon dioxide reached 48.5% protein
 
-Dried Neurospora intermedia grown on compounds made from carbon dioxide was 48.5% protein, compared with 36% for soybeans and 20.4% for beef. Wei Wei, Joshua S. Yuan, and colleagues at Washington University in St. Louis published the work in One Earth on November 20, 2026 ([Wei et al., 2026](https://doi.org/10.1016/j.oneear.2026.101907)).
+Dried *Neurospora intermedia* grown on compounds made from carbon dioxide was 48.5% protein, compared with 36% for soybeans and 20.4% for beef. Wei Wei, Joshua S. Yuan, and colleagues at Washington University in St. Louis published the work in One Earth on November 20, 2026 ([Wei et al., 2026](https://doi.org/10.1016/j.oneear.2026.101907)).
 
-Neurospora intermedia is already a food fungus. In Indonesia it is used to make oncom, a fermented cake often built on peanut or tofu leftovers.
+*Neurospora intermedia* is already a food fungus. In Indonesia it is used to make oncom, a fermented cake often built on peanut or tofu leftovers.
 
 ## From carbon dioxide to ethanol and acetate
 

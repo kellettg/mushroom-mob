@@ -8,7 +8,7 @@ hero: /images/journal/your-first-mushroom-grow-kit/young-blue-gray-oyster-mushro
 heroAlt: Young blue-gray oyster mushrooms pushing out of a white, fully colonized grow block.
 ---
 
-*Zinnmann, CC BY-SA 3.0.*
+*Blue oyster mushrooms (Pleurotus ostreatus) fruiting on a grow block. Zinnmann, CC BY-SA 3.0.*
 
 How we sourced this: the advice here comes from a University of Florida extension guide and the instructions of kit sellers, and we say where they disagree. Kit sellers sell kits, so treat their numbers as starting points.
 
@@ -43,7 +43,7 @@ The mushrooms you eat are the fruit. Cutting the bag open lets in air and light,
 
 Water: keep the cut face damp and never let it pool. Kit sellers differ on how often. Midway recommends misting 4 to 8 times a day. Shroom Labs says once or twice a day is enough, more in a dry heated room. Start with your kit's card, then adjust to how the surface looks. If the cut looks dry and cracked, mist more. If you see puddles or brown blotches, mist less.
 
-Aim the mist at the tent walls and the air around the block, and spray gently when pins appear. Hard spray can damage tiny mushrooms, and Shroom Labs, citing Penn State, lists a wet mushroom surface as something that makes bacterial blotch worse.
+Aim the mist at the tent walls and the air around the block, and spray gently when pins appear. Hard spray can damage young pins, and Shroom Labs, citing Penn State, lists a wet mushroom surface as something that makes bacterial blotch worse.
 
 Light: indirect daylight or a cool LED lamp for about 12 hours a day works (Shroom Labs). UF/IFAS lists light as a fruiting trigger, and its fruiting setup runs a day and night cycle. A 2026 study found that [mushrooms grow better with the lights on](/journal/why-your-mushrooms-grow-better-with-the-lights-on/), especially oyster mushrooms under blue light.
 
@@ -120,7 +120,7 @@ You may already own a spray bottle. If not, a bottle with a fine mist setting is
 3. Shroom Labs. How to fruit an oyster mushroom grow kit, day by day. [https://shroomlabs.io/blog/how-to-fruit-an-oyster-mushroom-kit](https://shroomlabs.io/blog/how-to-fruit-an-oyster-mushroom-kit)
 4. Shroom Labs. Mushroom growing temperature and humidity chart. [https://shroomlabs.io/grow](https://shroomlabs.io/grow)
 5. Cascadia Mushrooms. Growing Mushrooms at Home. [https://cascadiamushrooms.com/pages/growing-mushrooms-at-home](https://cascadiamushrooms.com/pages/growing-mushrooms-at-home)
-6. Mori S, et al. Mushroom worker's lung resulting from indoor cultivation of Pleurotus osteatus. Occup Med (Lond). 1998;48(7):465-8. [https://pubmed.ncbi.nlm.nih.gov/10024747/](https://pubmed.ncbi.nlm.nih.gov/10024747/)
+6. Mori S, et al. Mushroom worker's lung resulting from indoor cultivation of *Pleurotus osteatus*. Occup Med (Lond). 1998;48(7):465-8. [https://pubmed.ncbi.nlm.nih.gov/10024747/](https://pubmed.ncbi.nlm.nih.gov/10024747/)
 7. North Spore. Organic Pink Oyster 'Spray & Grow' Mushroom Growing Kit. [https://northspore.com/products/grow-your-own-pink-oyster-mushrooms](https://northspore.com/products/grow-your-own-pink-oyster-mushrooms)
 8. North Spore. The BlocksBox Organic Mushroom Growing Kit Subscription. [https://northspore.com/products/blocksbox-monthly-mushroom-kit-subscription](https://northspore.com/products/blocksbox-monthly-mushroom-kit-subscription)
 9. Mushroom Grow Kit Co. Shop all mushroom growing kits. [https://www.mushroomgrowkitco.com/MUSHMOB](https://www.mushroomgrowkitco.com/MUSHMOB)

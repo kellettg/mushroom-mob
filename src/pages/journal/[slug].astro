@@ -3,7 +3,7 @@ import { getCollection, render } from "astro:content";
 import Base from "../../layouts/Base.astro";
 import Disclosure from "../../components/Disclosure.astro";
 import Signup from "../../components/Signup.astro";
-import { linkFlags } from "../../lib/content";
+import { linkFlags, medicalNote, showsMedicalNote } from "../../lib/content";
 import { imageSize } from "../../lib/image-size";
 import { articleJsonLd } from "../../lib/jsonld";
 import { topicByName, topicHref } from "../../lib/topics";
@@ -19,6 +19,7 @@ export async function getStaticPaths() {
 const { article } = Astro.props;
 const { Content } = await render(article);
 const flags = linkFlags(article.body ?? "");
+const medical = showsMedicalNote(article, flags);
 const size = imageSize(article.data.hero);
 const topic = topicByName(article.data.category);
 ---
@@ -56,6 +57,11 @@ const topic = topicByName(article.data.category);
         />
       </figure>
       {flags.affiliate && <Disclosure amazon={flags.amazon} />}
+      {medical && (
+        <aside class="notice">
+          <p>{medicalNote}</p>
+        </aside>
+      )}
       <Content />
       <Signup variant="article" />
     </div>

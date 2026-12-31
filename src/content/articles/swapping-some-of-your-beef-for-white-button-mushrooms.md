@@ -15,7 +15,7 @@ When 54 adults ate a lunch made with white button mushrooms in place of beef, th
 
 ## The four-day lunch swap
 
-Lawrence Cheskin and colleagues at Johns Hopkins served adults eight lunches over two weeks ([Cheskin et al., 2008](https://pubmed.ncbi.nlm.nih.gov/18221822/)). Four lunches used beef and four used white button mushrooms (Agaricus bisporus) in the same volume. Each person ate both kinds, in random order. The 54 people who finished included adults at normal weight, overweight and with obesity.
+Lawrence Cheskin and colleagues at Johns Hopkins served adults eight lunches over two weeks ([Cheskin et al., 2008](https://pubmed.ncbi.nlm.nih.gov/18221822/)). Four lunches used beef and four used white button mushrooms (*Agaricus bisporus*) in the same volume. Each person ate both kinds, in random order. The 54 people who finished included adults at normal weight, overweight and with obesity.
 
 Over four days, people made up only about 11% of the calories they'd skipped at the mushroom lunch. Their total daily calories and fat were significantly lower during the mushroom days than during the beef days. Ratings of taste, appetite and fullness didn't differ significantly between the two.
 
@@ -67,7 +67,7 @@ Makes 4 burgers. About 35 minutes, plus 20 minutes to cool the mushrooms.
 
 Lam recommends 80% lean beef for flavor and suggests cooking these patties about 10 degrees higher than you would an all-beef burger. Uncooked patties keep overnight in the fridge or up to a month in the freezer.
 
-## Safety
+## Cooking temperatures and starting portions
 
 Cook ground beef to a safe temperature for the people eating it. If you're new to eating a lot of mushrooms, start with smaller portions, since the Minnesota study saw extra gas in the first two days. For educational purposes only. Nothing here is medical advice.
 
@@ -75,12 +75,15 @@ White buttons also pick up vitamin D2 in sunlight, which we cover in [mushrooms 
 
 ## Keep reading
 
-Want a mushroom-only weeknight pan? Try [Seared oyster mushrooms with garlic and onion](/journal/seared-oyster-mushrooms-with-garlic-and-onion/). Curious how sunlight raises vitamin D2 in white buttons? Read [Mushrooms and vitamin D from sunlight or UV lamps](/journal/mushrooms-vitamin-d-from-sunlight-or-uv-lamps/). Looking at another mushroom snack trial? Read [What a daily king oyster snack did for blood sugar](/journal/what-a-daily-king-oyster-snack-did-for-blood-sugar/). A fungus grown from carbon dioxide that reached 48.5% protein is in [A fungus grown from carbon dioxide that is 48.5% protein](/journal/a-fungus-grown-from-carbon-dioxide-that-is-48-5-percent-protein/).
+- [Seared oyster mushrooms with garlic and onion](/journal/seared-oyster-mushrooms-with-garlic-and-onion/)
+- [Mushrooms and vitamin D from sunlight or UV lamps](/journal/mushrooms-vitamin-d-from-sunlight-or-uv-lamps/)
+- [What a daily king oyster snack did for blood sugar](/journal/what-a-daily-king-oyster-snack-did-for-blood-sugar/)
+- [A fungus grown from carbon dioxide that is 48.5% protein](/journal/a-fungus-grown-from-carbon-dioxide-that-is-48-5-percent-protein/)
 
 ## Sources
 
 1. Cheskin LJ, et al. Lack of energy compensation over 4 days when white button mushrooms are substituted for beef. Appetite. 2008;51(1):50-57. [https://pubmed.ncbi.nlm.nih.gov/18221822/](https://pubmed.ncbi.nlm.nih.gov/18221822/)
 2. Poddar KH, et al. Positive effect of mushrooms substituted for meat on body weight, body composition, and health parameters. A 1-year randomized clinical trial. Appetite. 2013;71:379-387. [https://pubmed.ncbi.nlm.nih.gov/24056209/](https://pubmed.ncbi.nlm.nih.gov/24056209/)
-3. Hess JM, et al. Impact of Agaricus bisporus mushroom consumption on satiety and food intake. Appetite. 2017;117:179-185. [https://pubmed.ncbi.nlm.nih.gov/28647383/](https://pubmed.ncbi.nlm.nih.gov/28647383/)
-4. Hess J, et al. Impact of Agaricus bisporus mushroom consumption on gut health markers in healthy adults. Nutrients. 2018;10(10):1402. [https://pmc.ncbi.nlm.nih.gov/articles/PMC6213353/](https://pmc.ncbi.nlm.nih.gov/articles/PMC6213353/)
+3. Hess JM, et al. Impact of *Agaricus bisporus* mushroom consumption on satiety and food intake. Appetite. 2017;117:179-185. [https://pubmed.ncbi.nlm.nih.gov/28647383/](https://pubmed.ncbi.nlm.nih.gov/28647383/)
+4. Hess J, et al. Impact of *Agaricus bisporus* mushroom consumption on gut health markers in healthy adults. Nutrients. 2018;10(10):1402. [https://pmc.ncbi.nlm.nih.gov/articles/PMC6213353/](https://pmc.ncbi.nlm.nih.gov/articles/PMC6213353/)
 5. Lam L. Mushroom-Beef Blended Burgers. America's Test Kitchen. June 5, 2023. [https://www.americastestkitchen.com/recipes/15809-mushroom-beef-blended-burgers](https://www.americastestkitchen.com/recipes/15809-mushroom-beef-blended-burgers)

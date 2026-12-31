@@ -41,8 +41,8 @@ The authors note that the open-label design, the lack of a control group, and th
 ## Keep reading
 
 - [What the psilocybin trials found about depression](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show/)
-- [Can a compound from psychoactive mushrooms reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window/)
-- [The promising lab study behind the viral neuron post](/journal/the-promising-lab-study-behind-the-viral-psilocin-post/)
+- [Can psilocybin reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window/)
+- [The promising lab study behind the viral psilocin post](/journal/the-promising-lab-study-behind-the-viral-psilocin-post/)
 
 ## Sources
 

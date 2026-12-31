@@ -43,7 +43,7 @@ Spawn comes as wooden dowels (plug spawn) or as sawdust. Plugs are easier for be
 
 Open the box as soon as it arrives and check it. Keep spawn cool, and never freeze it. North Spore says plugs you won't use within three weeks can go in the fridge for up to six months.
 
-Field & Forest's small starter kit has 250 plugs for five logs about 4 inches by 40 inches, so plan on roughly 50 plugs per log.
+Field & Forest's starter kit has 250 plugs for five logs about 4 inches by 40 inches, so plan on about 50 plugs per log.
 
 ## Step 4. Drill
 
@@ -81,7 +81,7 @@ Shiitake usually mature two to seven days after the pins appear. Snap them off c
 
 On oak, years two and three are the most productive, and logs produce for four to five years, Virginia Tech reports. Sweetgum can produce as well early on and then drop off.
 
-Strain makes a huge difference. Ohio State found an 11-fold difference in yield between high- and low-producing strains, and a Minnesota research center saw differences as high as 65-fold. Ask your supplier which strain suits your climate and wood.
+Strain choice sets the yield ceiling. Ohio State found an 11-fold difference in yield between high- and low-producing strains, and a Minnesota research center saw differences as high as 65-fold. Ask your supplier which strain suits your climate and wood.
 
 ## What can go wrong
 
@@ -120,7 +120,7 @@ Comes in three sizes from $24 to $70. The small kit has 250 organic plugs, a 5/1
 3. Cornell Small Farms Program. Best management practices for log-based shiitake cultivation in the northeastern United States. 2013 (UVM Extension Center for Sustainable Agriculture, Northeast SARE). [https://smallfarms.cornell.edu/projects/mushrooms/bmp-shiitake/](https://smallfarms.cornell.edu/projects/mushrooms/bmp-shiitake/)
 4. North Spore. Organic Shiitake Mushroom Plug Spawn. [https://northspore.com/products/shiitake-plug-spawn](https://northspore.com/products/shiitake-plug-spawn)
 5. Field & Forest Products. Shiitake Mushroom Plug Spawn Starter Kit. [https://fieldforest.net/shiitake-plug-spawn-starter-kit/](https://fieldforest.net/shiitake-plug-spawn-starter-kit/)
-6. Dai X, et al. Consuming Lentinula edodes (shiitake) mushrooms daily improves human immunity: a randomized dietary intervention in healthy young adults. J Am Coll Nutr. 2015;34(6):478-87. [https://pubmed.ncbi.nlm.nih.gov/25866155/](https://pubmed.ncbi.nlm.nih.gov/25866155/)
+6. Dai X, et al. Consuming *Lentinula edodes* (shiitake) mushrooms daily improves human immunity: a randomized dietary intervention in healthy young adults. J Am Coll Nutr. 2015;34(6):478-87. [https://pubmed.ncbi.nlm.nih.gov/25866155/](https://pubmed.ncbi.nlm.nih.gov/25866155/)
 
 ## Keep reading
 

@@ -46,7 +46,7 @@ One small group of oligodendrocytes stood out. These cells wrap nerve fibers in 
 
 ## How this fits with the learning window
 
-Our earlier article, [Can a compound from psychoactive mushrooms reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window/), covers changes that were still present a month later. In a 2021 Yale study, also in mice, a single dose increased the size and density of tiny connection points on frontal neurons by about 10% within 24 hours, compared with the mice's own baseline. Those changes were still present a month later.
+Our earlier article, [Can psilocybin reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window/), covers changes that were still present a month later. In a 2021 Yale study, also in mice, a single dose increased the size and density of tiny connection points on frontal neurons by about 10% within 24 hours, compared with the mice's own baseline. Those changes were still present a month later.
 
 Kapri's team suggests that the mitochondrial burst helps pay the energy cost of building new connections. Building them takes energy, and keeping them afterward probably takes much less. That would fit enzyme activity that was 30% to 37% higher at 24 hours and no different from controls at 72 hours. Kapri and colleagues didn't measure learning or new connections, so they didn't test that explanation directly. In the earlier Hopkins mouse study covered in our learning-window article, mice remained open to a form of social learning for about two weeks after psilocybin.
 
@@ -62,12 +62,12 @@ This article is for education and isn't medical advice.
 
 ## Keep reading
 
-- [Can a compound from psychoactive mushrooms reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window/)
-- [The promising lab study behind the viral neuron post](/journal/the-promising-lab-study-behind-the-viral-psilocin-post/)
+- [Can psilocybin reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window/)
+- [The promising lab study behind the viral psilocin post](/journal/the-promising-lab-study-behind-the-viral-psilocin-post/)
 - [Inflammation markers stayed lower a month after psilocybin in Parkinson's](/journal/inflammation-markers-stayed-lower-a-month-after-psilocybin-in-parkinsons/)
 
 ## Sources
 
 1. Kapri D, et al. Psilocybin transiently recalibrates medial prefrontal cortex mitochondrial biology and induces plasma GDF15 in mice. Journal of Psychopharmacology. Published online December 4, 2026. [https://doi.org/10.1177/02698811261506056](https://doi.org/10.1177/02698811261506056)
-2. Mushroom Mob. [Can a compound from psychoactive mushrooms reopen a learning window?](https://mushroommob.org/journal/can-psilocybin-reopen-a-learning-window/)
+2. Mushroom Mob. [Can psilocybin reopen a learning window?](https://mushroommob.org/journal/can-psilocybin-reopen-a-learning-window/)
 3. Mushroom Mob. [Inflammation markers stayed lower a month after psilocybin in Parkinson's](https://mushroommob.org/journal/inflammation-markers-stayed-lower-a-month-after-psilocybin-in-parkinsons/)

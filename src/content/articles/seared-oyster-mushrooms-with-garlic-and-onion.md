@@ -9,7 +9,7 @@ heroAlt: Plate of stir-fried oyster mushrooms with sliced onion.
 pinImage: /images/journal/seared-oyster-mushrooms-with-garlic-and-onion/cluster-of-fresh-oyster-mushrooms-with-gray-white-caps-and-pale-gills.jpg
 ---
 
-*Hyeon-Jeong Suk, CC BY 2.0.*
+*Seared oyster mushrooms (Pleurotus ostreatus) with onion. Hyeon-Jeong Suk, CC BY 2.0.*
 
 Twenty minutes, one pan, and a handful of ingredients. Oyster mushrooms tear into soft, meaty strips that brown quickly, and they take on garlic and soy sauce well. Serve them over rice, on toast, or straight from the skillet.
 
@@ -59,7 +59,7 @@ We like this recipe for the flavor first. Here is what the research says about t
 
 **What's in them.** The University of Florida's extension service describes oyster mushrooms as low in calories, with protein, B vitamins, minerals and fiber. It also notes that some oyster mushrooms contain statin molecules such as lovastatin, which are known for lowering cholesterol. Mushrooms are a welcome addition to a heart-friendly plate, and no one should treat them as a replacement for a prescribed medicine.
 
-**Heart and blood sugar.** [A 2020 systematic review looked at eight clinical trials of oyster mushroom](https://pubmed.ncbi.nlm.nih.gov/32316680/) (Pleurotus ostreatus) intake. Several reported lower fasting or after-meal blood sugar, lower cholesterol or triglycerides, and in some cases lower blood pressure. Body weight did not change. The authors rated the overall evidence as low certainty, so this is an encouraging early signal worth more study.
+**Heart and blood sugar.** [A 2020 systematic review looked at eight clinical trials of oyster mushroom](https://pubmed.ncbi.nlm.nih.gov/32316680/) (*Pleurotus ostreatus*) intake. Several reported lower fasting or after-meal blood sugar, lower cholesterol or triglycerides, and in some cases lower blood pressure. Body weight did not change. The authors rated the overall evidence as low certainty, so this is an encouraging early signal worth more study.
 
 **Ergothioneine.** Mushrooms are a leading food source of this antioxidant. The amounts, the small human trials, and the "longevity vitamin" nickname are in [Ergothioneine, the "longevity vitamin" in your stir-fry](/journal/ergothioneine-the-longevity-vitamin-in-your-stir-fry/).
 
@@ -70,7 +70,7 @@ We like this recipe for the flavor first. Here is what the research says about t
 ## Sources
 
 1. University of Florida IFAS Extension. D.I.Y. FunGuide: Grow Your Own Oyster Mushrooms at Home (SL448/SS662). [https://edis.ifas.ufl.edu/publication/SS662](https://edis.ifas.ufl.edu/publication/SS662)
-2. Dicks L, Ellinger S. Effect of the intake of oyster mushrooms (Pleurotus ostreatus) on cardiometabolic parameters, a systematic review of clinical trials. Nutrients. 2020;12(4):1134. [https://pubmed.ncbi.nlm.nih.gov/32316680/](https://pubmed.ncbi.nlm.nih.gov/32316680/)
+2. Dicks L, Ellinger S. Effect of the intake of oyster mushrooms (*Pleurotus ostreatus*) on cardiometabolic parameters, a systematic review of clinical trials. Nutrients. 2020;12(4):1134. [https://pubmed.ncbi.nlm.nih.gov/32316680/](https://pubmed.ncbi.nlm.nih.gov/32316680/)
 3. Ba DM, et al. Higher mushroom consumption is associated with lower risk of cancer: a systematic review and meta-analysis of observational studies. Adv Nutr. 2021;12(5):1691-1704. [https://pubmed.ncbi.nlm.nih.gov/33724299/](https://pubmed.ncbi.nlm.nih.gov/33724299/)
 4. Ba DM, et al. Mushroom intake and cognitive performance among US older adults: NHANES 2011-2014. Br J Nutr. 2022;128(11):2241-2248. [https://pubmed.ncbi.nlm.nih.gov/35115063/](https://pubmed.ncbi.nlm.nih.gov/35115063/)
 5. Midway Mushrooms. Indoor Mushroom Grow Kit Instructions. [https://www.midwaymushrooms.com/resources/mushroom-growing-kit-instructions](https://www.midwaymushrooms.com/resources/mushroom-growing-kit-instructions)
