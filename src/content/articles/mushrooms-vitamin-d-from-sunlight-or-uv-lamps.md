@@ -50,7 +50,17 @@ The Purdue team also found that 7 of 21 mushroom samples, all collected from Jan
 
 ## Inflammation and immune markers
 
-On December 21, 2026, the same Purdue group published [a second paper in *Foods*](https://doi.org/10.3390/foods15244625) on the same trial, this time looking at inflammation and immune function. They measured a panel of inflammatory proteins, the antibodies IgA, IgM and IgG, the mix of immune cell types in the blood, and how those cells responded when stimulated in the lab. After adjusting for multiple testing, there were no differences between the mushroom and control groups from the start to week 6. People eating the mushrooms also reported slightly fewer headaches and stuffy noses, though the difference wasn't statistically significant. The study was funded by the Mushroom Council, and the authors reported no conflicts of interest.
+Six weeks of eating UV-exposed cremini mushrooms (*Agaricus bisporus*) through the winter didn't significantly change inflammation or immune markers compared with eating breadcrumbs. The same Purdue group reported this on December 21, 2026, in [a second paper in *Foods*](https://www.mdpi.com/2304-8158/15/24/4625) on the trial described above.
+
+Of the 41 adults who finished, 20 ate 84 g of cremini twice a day (168 g, or about 6 ounces) and 21 ate a teaspoon of breadcrumbs twice a day. Everyone was between 30 and 69, had overweight or class I obesity, and had no diagnosed disease. The mushrooms were exposed to UV light and produced to provide 800 IU of vitamin D2 a day. Later testing showed that the samples averaged the equivalent of 1,120 IU a day over the six weeks, and the amount varied widely.
+
+The researchers compared each person's blood at the start and at week 6. Between the two groups, they found no significant differences in inflammatory proteins, antibodies, immune cell types, or the way immune cells responded when stimulated in the lab, once they adjusted for testing so many measures. One inflammatory protein, serum amyloid A, tended to fall more in the mushroom group than in the control group, but that difference didn't hold up after the adjustment.
+
+Reported headaches and runny or stuffy noses were somewhat lower in the mushroom group than in the control group, without a statistically significant difference. Fatigue, mood, and sleep didn't differ between the groups.
+
+One of the 43 people who started the trial developed mild hives on day 7 of eating the mushrooms. The researchers judged this possibly related to the mushrooms. That person left the study, and the hives went away without medical treatment within two months. No other adverse events were reported in either group.
+
+Cremini still add protein and the antioxidant ergothioneine to a winter meal, at about 24 calories per 100 g. The earlier results from this trial showed that their vitamin D2 gets into the blood. The Mushroom Council and the USDA funded the study, and the authors reported no conflicts of interest.
 
 So the clearest finding across these trials is that vitamin D2 from UV-exposed mushrooms gets absorbed. Mushrooms also bring their own nutrients, including the antioxidant ergothioneine, which we cover in [Ergothioneine, the "longevity vitamin" in your stir-fry](/journal/ergothioneine-the-longevity-vitamin-in-your-stir-fry/).
 
