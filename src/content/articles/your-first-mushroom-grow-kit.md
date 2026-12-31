@@ -15,8 +15,8 @@ picks:
     skip: Skip a first kit if you already harvested one and want to grow oyster mushrooms in a five-gallon bucket.
   - name: North Spore Organic Pink Oyster Spray and Grow Mushroom Growing Kit
     href: "https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fproducts%2Fgrow-your-own-pink-oyster-mushrooms"
-    why: The product page calls it a beginner-friendly kit made with organic, non-GMO ingredients, and the company says it guarantees your first flush.
-    skip: Skip pink oyster if your room stays cooler than 65°F, and plan to cook it within about 2 days of picking.
+    why: The product page calls it a beginner-friendly kit made with organic, non-GMO ingredients. The company says it guarantees your first flush.
+    skip: Skip pink oyster if your room stays cooler than 65°F. Plan to cook it within about 2 days of picking.
   - name: North Spore BlocksBox monthly kit subscription
     href: "https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fproducts%2Fblocksbox-monthly-mushroom-kit-subscription"
     why: Three fully colonized fruiting blocks arrive every month, drawn from lion's mane and several oyster varieties.
@@ -27,9 +27,9 @@ picks:
     skip: Skip buying a bottle if you already own a spray bottle.
 ---
 
-*Blue oyster mushrooms (Pleurotus ostreatus) fruiting on a grow block. Zinnmann, CC BY-SA 3.0.*
+*Blue oyster mushrooms (*Pleurotus ostreatus*) fruiting on a grow block. Zinnmann, CC BY-SA 3.0.*
 
-How we sourced this: the advice here comes from a University of Florida extension guide and the instructions of kit sellers, and we say where they disagree. Kit sellers sell kits, so treat their numbers as starting points.
+The advice here comes from University of Florida IFAS Extension's D.I.Y. FunGuide: Grow Your Own Oyster Mushrooms at Home (SL448/SS662). It also uses Midway Mushrooms' indoor kit instructions, Shroom Labs' oyster kit guide and temperature chart, and Cascadia Mushrooms' home growing page. Where those sources disagree, we say so. Midway and Cascadia sell kits, so treat their numbers as starting points.
 
 A mushroom growing kit for beginners is usually an oyster block in a box. You cut the bag, keep the cut damp and airy, and cook the first cluster when the caps flatten. The kits below are the ones whose sellers publish a block weight, a harvest window, a flush count, and a price. Room temperature is listed only where the seller printed it.
 
@@ -37,19 +37,19 @@ A mushroom growing kit for beginners is usually an oyster block in a box. You cu
 
 A kit is a block of sterilized wood fiber, straw or grain that a mushroom's mycelium (the fungus's root-like body) has already grown through. The University of Florida's extension service lists buying a ready-made, already colonized kit as the first of three ways to grow oysters at home. You set it up in a spot where it can fruit.
 
-The mushrooms you eat are the fruit. Cutting the bag open lets in air and light, and a cooler room helps. UF/IFAS lists light and lower temperatures as the triggers. Tiny bumps called pins show up at the cut, then grow quickly into clusters.
+The mushrooms you eat are the fruit. Cutting the bag open lets in air and light. A cooler room helps. UF/IFAS lists light and lower temperatures as the triggers. Tiny bumps called pins show up at the cut, then grow quickly into clusters.
 
 ## Pick your mushroom
 
-**Oyster** is the beginner pick. Midway Mushrooms, a kit seller, lists a fruiting range of 55 to 75°F for blue and classic oysters. That covers most homes.
+**Oyster** is the beginner pick. Midway Mushrooms lists a fruiting range of 55 to 75°F for blue and classic oysters. That covers most homes.
 
 **Pink oyster** likes it warmer, 65 to 80°F per Midway, so it suits a heated house. It spoils faster, so plan to cook it within about 2 days of picking.
 
-**Lion's mane** also works for beginners. Shroom Labs, a grower education site, puts its fruiting temperature near 63°F, a bit cooler than most living rooms, and lists about 33 days from start to harvest.
+**Lion's mane** also works for beginners. Shroom Labs puts its fruiting temperature near 63°F, a bit cooler than most living rooms. It lists about 33 days from start to harvest.
 
 ## Kit comparison
 
-Figures below were read from the sellers' pages on December 31, 2026. A blank cell means that page did not print the figure. Seller numbers are starting points, and the card in the box still wins.
+Figures below were read from the sellers' pages on December 31, 2026. A blank cell means that page did not print the figure. Seller numbers are starting points. The card in the box still wins.
 
 | Kit | Block | Room temperature | Days to harvest | Flushes | Cost |
 | --- | --- | --- | --- | --- | --- |
@@ -60,13 +60,13 @@ Figures below were read from the sellers' pages on December 31, 2026. A blank ce
 | [Mushroom Grow Kit Co. blue oyster Spray and Grow](https://www.mushroomgrowkitco.com/products/blue-oyster-mushroom-growing-kit) | 5 lb | 60 to 85°F for lion's mane and oysters | First harvest ready in 7 days | 3 to 4 | $34.99 sale price; regular price $40.00 |
 | [Mushroom Grow Kit Co. lion's mane Spray and Grow](https://www.mushroomgrowkitco.com/products/lions-mane-mushroom-growing-kit) | 5 lb | 60 to 85°F | Usually 2 to 3 weeks | 3 to 4 | $34.99 sale price; regular price $40.00 |
 
-North Spore's blue oyster fruiting-block page is the one kit page in this set that prints a fruiting range, 55 to 75°F. Mushroom Grow Kit Co. prints one range, 60 to 85°F, for both lion's mane and oysters. North Spore's Spray and Grow pages list kit weight and harvest timing, and they leave the room temperature to the instruction booklet.
+North Spore's blue oyster fruiting-block page is the one kit page in this set that prints a fruiting range, 55 to 75°F. Mushroom Grow Kit Co. prints one range, 60 to 85°F, for both lion's mane and oysters. North Spore's Spray and Grow pages list kit weight and harvest timing. They leave the room temperature to the instruction booklet.
 
 A 4 lb North Spore Spray and Grow kit and a 5 lb Mushroom Grow Kit Co. kit were both listed at $34.99 on December 31, 2026. The heavier block is the one Mushroom Grow Kit Co. sells at that sale price. North Spore lists a first-flush yield of 1/2 pound to 2 lb on the blue oyster, pink oyster, and lion's mane Spray and Grow pages. Mushroom Grow Kit Co. says a blue oyster kit can grow up to 3 lb, and that the first harvest should be 2 to 2.5 pounds.
 
 ## Storing an unopened kit
 
-North Spore says to start a Spray and Grow kit when it arrives, and that an unopened kit can sit in the refrigerator for up to 6 months. The same 6-month refrigerated shelf life is printed on the blue oyster, pink oyster, and lion's mane kit pages. Mushroom Grow Kit Co. says its blue oyster and lion's mane kits can be refrigerated for up to 6 months, or kept in a cool, dry, dark place for up to 6 months. Midway Mushrooms, already cited above, gives a shorter fridge window of up to a month. Use the card that came with your kit if it disagrees with these pages.
+North Spore says to start a Spray and Grow kit when it arrives. An unopened kit can sit in the refrigerator for up to 6 months. The same 6-month refrigerated shelf life is printed on the blue oyster, pink oyster, and lion's mane kit pages. Mushroom Grow Kit Co. says its blue oyster and lion's mane kits can be refrigerated for up to 6 months, or kept in a cool, dry, dark place for up to 6 months. Midway Mushrooms gives a shorter fridge window of up to a month. Use the card that came with your kit if it disagrees with these pages.
 
 ## Making your own
 
@@ -78,24 +78,24 @@ A kit is a finished block. Making your own means spawn plus a substrate. The slo
 
 *A home oyster kit in fruit. Chatama, public domain.*
 
-1. **Check the block.** Shroom Labs says to open a kit that is fully white, and to follow your kit's own card first. If you can't start right away, Midway says an unopened kit keeps for at least a week in moderate conditions, or up to a month in the fridge. Don't freeze it or let it sit above 90°F.
-2. **Choose the spot.** Pick a place with indirect light, steady room temperature and a bit of airflow. Keep it away from heating or cooling vents. Midway warns against placing a block next to an active vent.
+1. **Check the block.** Shroom Labs says to open a kit that is fully white. Follow your kit's own card first. If you can't start right away, Midway says an unopened kit keeps for at least a week in moderate conditions, or up to a month in the fridge. Don't freeze it or let it sit above 90°F.
+2. **Choose the spot.** Pick a place with indirect light, room temperature and a bit of airflow. Keep it away from heating or cooling vents. Midway warns against placing a block next to an active vent.
 3. **Open it.** Many kits come with a marked window or a pre-cut slit. If yours doesn't, Midway suggests an X-shaped cut about 1 cm (a half inch) deep, with a clean, sharp blade. Mushrooms form where the mycelium meets the most air, so the cut decides where the cluster grows. Follow your kit's own card over any general advice, ours included.
-4. **Add a humidity tent if your home is dry.** A loose plastic bag over the block, held away from the surface by a few forks or skewers and punched with air holes, holds humidity and still lets air through. Cascadia Mushrooms, another kit seller, uses this setup.
+4. **Add a humidity tent if your home is dry.** A loose plastic bag over the block, held away from the surface by a few forks or skewers and punched with air holes, holds humidity and still lets air through. Cascadia Mushrooms uses this setup.
 
 ## Misting and light
 
-Water: keep the cut face damp and never let it pool. Kit sellers differ on how often. Midway recommends misting 4 to 8 times a day. Shroom Labs says once or twice a day is enough, more in a dry heated room. Start with your kit's card, then adjust to how the surface looks. If the cut looks dry and cracked, mist more. If you see puddles or brown blotches, mist less.
+Keep the cut face damp and never let it pool. Midway and Shroom Labs differ on how often to mist. Midway recommends misting 4 to 8 times a day. Shroom Labs says once or twice a day is enough, more in a dry heated room. Start with your kit's card, then adjust to how the surface looks. If the cut looks dry and cracked, mist more. If you see puddles or brown blotches, mist less.
 
-Aim the mist at the tent walls and the air around the block, and spray gently when pins appear. Hard spray can damage young pins, and Shroom Labs, citing Penn State, lists a wet mushroom surface as something that makes bacterial blotch worse.
+Aim the mist at the tent walls and the air around the block. Spray gently when pins appear. Hard spray can damage young pins. Shroom Labs, citing Penn State, lists a wet mushroom surface as something that makes bacterial blotch worse.
 
-Light: indirect daylight or a cool LED lamp for about 12 hours a day works (Shroom Labs). UF/IFAS lists light as a fruiting trigger, and its fruiting setup runs a day and night cycle. A 2026 study found that [mushrooms grow better with the lights on](/journal/why-your-mushrooms-grow-better-with-the-lights-on/), especially oyster mushrooms under blue light.
+Indirect daylight or a cool LED lamp for about 12 hours a day works (Shroom Labs). UF/IFAS lists light as a fruiting trigger. Its fruiting setup runs a day and night cycle. Guzmán-de-Casa and colleagues found in 2026 that [mushrooms grow better with the lights on](/journal/why-your-mushrooms-grow-better-with-the-lights-on/), especially oyster mushrooms under blue light.
 
-Air: oysters give off carbon dioxide and need fresh air. UF/IFAS stresses enough air exchange to avoid carbon dioxide build-up. Open the tent or fan it a few times a day. Long, thin stems with small caps are the sign that the air is stale.
+Oysters give off carbon dioxide and need fresh air. UF/IFAS stresses enough air exchange to avoid carbon dioxide build-up. Open the tent or fan it a few times a day. Long, thin stems with small caps are the sign that the air is stale.
 
 ## What to expect
 
-Timing varies with the kit and the room. Shroom Labs says pins can show in 4 to 5 days on a healthy oyster kit. Midway says oysters and lion's mane are fully grown within about 10 days of pinning, and for a 5 to 6 pound kit the first flush runs from the size of a softball to a soccer ball.
+Timing varies with the kit and the room. Shroom Labs says pins can show in 4 to 5 days on a healthy oyster kit. Midway says oysters and lion's mane are fully grown within about 10 days of pinning. For a 5 to 6 pound kit, Midway says the first flush runs from the size of a softball to a soccer ball.
 
 Pins grow fast. Check the kit once or twice a day from here on.
 
@@ -103,7 +103,7 @@ Pins grow fast. Check the kit once or twice a day from here on.
 
 Pick the whole cluster once the caps flatten out and before the edges curl upward. Shroom Labs says this keeps the texture and cuts down on spores. Midway says oysters are ready when caps fade in color or change from domed to flat. Lion's mane is ready when its spines begin to droop and lengthen.
 
-Twist the cluster off at the base or cut it flush with a knife. UF/IFAS describes both. Cook them within a few days, and cook them thoroughly. See our [seared oyster mushrooms with garlic and onion recipe](/journal/seared-oyster-mushrooms-with-garlic-and-onion/).
+Twist the cluster off at the base or cut it flush with a knife. UF/IFAS describes both. Cook them within a few days. Cook them thoroughly. See our [seared oyster mushrooms with garlic and onion recipe](/journal/seared-oyster-mushrooms-with-garlic-and-onion/).
 
 ## A second flush
 
@@ -117,11 +117,11 @@ After picking, pull off any leftover stem bits, give the block a few days of res
 - **Putting it by a vent.** Midway advises keeping the block away from active heating and cooling vents.
 - **Waiting too long to pick.** Oysters grow fast and drop spores once the caps flip up.
 - **Skipping the card.** Kits differ on soaking, where to cut and how often to mist. Follow your kit's own instructions first (Shroom Labs).
-- **Ignoring real contamination.** Green, black, blue or yellow spots mean unwanted fungi or bacteria, and UF/IFAS gives Trichoderma, a fast green mold, as the common one. Midway says a few small green spots on the block can be harmless, but throw the mushrooms away if the fruit itself gets moldy. A heavily contaminated block is best discarded (UF/IFAS).
+- **Ignoring real contamination.** Green, black, blue or yellow spots mean unwanted fungi or bacteria. UF/IFAS gives *Trichoderma*, a fast green mold, as the common one. UF/IFAS says a heavily contaminated block is best discarded. Midway says a few small green spots on the block can be harmless. Throw the mushrooms away if the fruit itself gets moldy.
 
 ## A note on spores
 
-Mature oysters release a lot of spores. [A 1998 case report in Occupational Medicine](https://pubmed.ncbi.nlm.nih.gov/10024747/) described two workers involved in indoor oyster cultivation who developed an allergic lung condition (extrinsic allergic alveolitis) tied to the spores. That report involved workers, not home growers. Still, picking on time and keeping the kit somewhere with airflow is cheap insurance, especially if you have asthma or allergies. This is general information, not medical advice. If you cough or feel short of breath when handling mushrooms, stop and ask your clinician.
+Mature oysters release a lot of spores. [A 1998 case report in Occupational Medicine](https://pubmed.ncbi.nlm.nih.gov/10024747/) described two workers involved in indoor oyster cultivation who developed an allergic lung condition (extrinsic allergic alveolitis) tied to the spores. That report involved workers. Still, picking on time and keeping the kit somewhere with airflow is cheap insurance, especially if you have asthma or allergies. This is general information, not medical advice. If you cough or feel short of breath when handling mushrooms, stop and ask your clinician.
 
 ## What we'd buy
 
@@ -137,13 +137,13 @@ Mushroom Grow Kit Co. sells beginner spray-and-grow kits and fruiting blocks for
 
 ### North Spore Organic Pink Oyster "Spray & Grow" Mushroom Growing Kit
 
-The product page calls it a beginner-friendly best seller, made with organic, non-GMO ingredients from New England and North American farms, and the company says it guarantees your first flush. It was listed at $34.99 when we checked on December 10, 2026, and prices change.
+The product page calls it a beginner-friendly best seller, made with organic, non-GMO ingredients from New England and North American farms. The company says it guarantees your first flush. It was listed at $34.99 when we checked on December 10, 2026, and prices change.
 
 [See the North Spore Organic Pink Oyster Spray and Grow kit](https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fproducts%2Fgrow-your-own-pink-oyster-mushrooms) (affiliate link)
 
 ### North Spore BlocksBox monthly kit subscription
 
-Three fully colonized fruiting blocks arrive every month. The Explorer Box draws from lion's mane and several oyster varieties, and the page lists it at 25% off retail. Choose this if you expect to keep growing.
+Three fully colonized fruiting blocks arrive every month. The Explorer Box draws from lion's mane and several oyster varieties. The page lists it at 25% off retail. Choose this if you expect to keep growing.
 
 [See the North Spore BlocksBox monthly kit subscription](https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fproducts%2Fblocksbox-monthly-mushroom-kit-subscription) (affiliate link)
 
