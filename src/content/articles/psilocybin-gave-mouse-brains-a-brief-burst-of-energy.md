@@ -1,5 +1,5 @@
 ---
-title: Psilocybin gave mouse brains a brief burst of energy
+title: Psilocybin gave mouse brains a burst of energy
 seoTitle: "Psilocybin and brain energy in mice"
 description: "In mice, one dose of psilocybin raised the activity of energy-producing mitochondrial enzymes in the prefrontal cortex by 30% to 37% after 24 hours, compared with control mice. The difference was gone at 72 hours."
 seoDescription: "In mice, psilocybin raised mitochondrial enzyme activity in the prefrontal cortex by 30% to 37% after 24 hours, compared with control mice."
@@ -14,7 +14,7 @@ heroAlt: Golden-brown Psilocybe cubensis mushrooms growing in green grass.
 
 One day after a single dose of psilocybin, three enzymes that mitochondria use to make energy were 30% to 37% more active in the prefrontal cortex of mice than in control mice. By 72 hours, the researchers found no difference between the groups. Darshana Kapri and colleagues at Columbia University and McGill University published the [mouse study in the Journal of Psychopharmacology](https://journals.sagepub.com/doi/10.1177/02698811261506056) on December 4, 2026. It included only mice, and the team didn't report adverse effects. They wrote that they didn't monitor heart or body-temperature responses.
 
-## A brief change around the first day
+## Higher at 24 hours, gone by 72 hours
 
 The researchers injected female and male adult mice with 1 mg of psilocybin per kilogram of body weight. Control mice received an injection without psilocybin. The team collected brain tissue and blood at 1, 24, or 72 hours, using separate groups of mice for each time.
 
@@ -46,9 +46,9 @@ One small group of oligodendrocytes stood out. These cells wrap nerve fibers in 
 
 ## How this fits with the learning window
 
-Our earlier article, [Can a compound from psychoactive mushrooms reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window/), covers the longer-lasting changes seen after psilocybin. In a 2021 Yale study, also in mice, a single dose increased the size and density of tiny connection points on frontal neurons by about 10% within 24 hours, compared with the mice's own baseline. Those changes were still present a month later.
+Our earlier article, [Can a compound from psychoactive mushrooms reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window/), covers changes that were still present a month later. In a 2021 Yale study, also in mice, a single dose increased the size and density of tiny connection points on frontal neurons by about 10% within 24 hours, compared with the mice's own baseline. Those changes were still present a month later.
 
-Kapri's team suggests that the mitochondrial burst helps pay the energy cost of building new connections. Building them takes energy, and keeping them afterward probably takes much less. That would fit a short burst followed by a return to normal. Kapri and colleagues didn't measure learning or new connections, so they didn't test that explanation directly. In the earlier Hopkins mouse study covered in our learning-window article, mice remained open to a form of social learning for about two weeks after psilocybin.
+Kapri's team suggests that the mitochondrial burst helps pay the energy cost of building new connections. Building them takes energy, and keeping them afterward probably takes much less. That would fit enzyme activity that was 30% to 37% higher at 24 hours and no different from controls at 72 hours. Kapri and colleagues didn't measure learning or new connections, so they didn't test that explanation directly. In the earlier Hopkins mouse study covered in our learning-window article, mice remained open to a form of social learning for about two weeks after psilocybin.
 
 ## What the mouse study says about safety
 
