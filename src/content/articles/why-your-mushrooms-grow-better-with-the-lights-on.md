@@ -61,6 +61,8 @@ You don't need special equipment to put this to use. Our [first mushroom grow ki
 
 Pick oyster mushrooms before the caps curl up, since mature ones shed a lot of spores. The grow kit guide covers that too.
 
+If you want a kit to try this at home, [North Spore's indoor grow kits](https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fcollections%2Findoor-grow-kits) include oyster and lion's mane blocks that fruit on a counter. (affiliate link)
+
 For educational purposes only. Nothing here is medical advice.
 
 ## Keep reading

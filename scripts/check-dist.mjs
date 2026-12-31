@@ -341,6 +341,26 @@ else {
   ) {
     fail("Offerings Mushroom Grow Kit Co. link is missing sponsored rel");
   }
+  const northSporeGrowKits =
+    "https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fcollections%2Fgrow-kits";
+  if (!offeringsHtml.includes(northSporeGrowKits)) {
+    fail("Offerings page is missing the North Spore affiliate link");
+  }
+  if (!offeringsHtml.includes("/images/offerings/north-spore-logo.png")) {
+    fail("Offerings page is missing the North Spore logo");
+  }
+  if (!offeringsHtml.includes('alt="North Spore logo"')) {
+    fail("Offerings page is missing the North Spore logo alt text");
+  }
+  if (
+    !offeringsHtml.includes(`href="${northSporeGrowKits}" rel="sponsored noopener noreferrer"`) &&
+    !offeringsHtml.includes(`rel="sponsored noopener noreferrer" href="${northSporeGrowKits}"`)
+  ) {
+    fail("Offerings North Spore link is missing sponsored rel");
+  }
+  if (!offeringsHtml.includes("Affiliate disclosure:")) {
+    fail("Offerings page is missing the affiliate disclosure");
+  }
 }
 if (!readFileSync(join(dist, "admin/index.html"), "utf8").includes("sveltia-cms.js")) {
   fail("Admin page is missing");

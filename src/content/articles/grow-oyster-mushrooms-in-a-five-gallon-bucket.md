@@ -24,6 +24,8 @@ Once you've harvested a countertop [mushroom grow kit](/journal/your-first-mushr
 - 70% isopropyl alcohol for wiping down the bucket
 - A loosely draped trash bag or misting bottle for humidity
 
+If you still need spawn, [North Spore's oyster collection](https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fcollections%2Foyster) lists grain spawn, sawdust spawn, and kits for this kind of grow. (affiliate link)
+
 ## Drill and sanitize the bucket
 
 Wash the bucket and lid with soap and water, then drill holes in a staggered diamond pattern around the sides. North Spore recommends a 1/2-inch bit, while Field & Forest uses a 5/16-inch to 7/16-inch bit spaced roughly 8 inches apart. Smaller holes hold moisture better during colonization; larger holes give thick oyster clusters a little extra room to push out. Either size works well.
