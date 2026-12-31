@@ -6,6 +6,23 @@ order: 16
 category: Grow & Forage
 hero: /images/journal/your-first-mushroom-grow-kit/young-blue-gray-oyster-mushrooms-pushing-out-of-a-white-fully-colonize.jpg
 heroAlt: Young blue-gray oyster mushrooms pushing out of a white, fully colonized grow block.
+picks:
+  - name: "Mushroom Grow Kit Co. oyster and lion's mane kits"
+    href: "https://www.mushroomgrowkitco.com/MUSHMOB"
+    why: Mushroom Grow Kit Co. sells beginner spray-and-grow kits and fruiting blocks for oysters and lion's mane.
+    skip: Skip a first kit if you already harvested one and want to grow oyster mushrooms in a five-gallon bucket.
+  - name: North Spore Organic Pink Oyster Spray and Grow Mushroom Growing Kit
+    href: "https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fproducts%2Fgrow-your-own-pink-oyster-mushrooms"
+    why: The product page calls it a beginner-friendly kit made with organic, non-GMO ingredients, and the company says it guarantees your first flush.
+    skip: Skip pink oyster if your room stays cooler than 65°F, and plan to cook it within about 2 days of picking.
+  - name: North Spore BlocksBox monthly kit subscription
+    href: "https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fproducts%2Fblocksbox-monthly-mushroom-kit-subscription"
+    why: Three fully colonized fruiting blocks arrive every month, drawn from lion's mane and several oyster varieties.
+    skip: Skip the subscription if you want one kit first and do not yet expect to keep growing.
+  - name: Fine mist spray bottle
+    href: "https://www.amazon.com/s?k=fine+mist+spray+bottle&tag=mushroommob-20"
+    why: A bottle with a fine mist setting is all you need, along with a clear plastic bag from your kitchen drawer.
+    skip: Skip buying a bottle if you already own a spray bottle.
 ---
 
 *Blue oyster mushrooms (Pleurotus ostreatus) fruiting on a grow block. Zinnmann, CC BY-SA 3.0.*
@@ -95,11 +112,13 @@ Mushroom Grow Kit Co. sells beginner spray-and-grow kits and fruiting blocks for
 
 The product page calls it a beginner-friendly best seller, made with organic, non-GMO ingredients from New England and North American farms, and the company says it guarantees your first flush. It was listed at $34.99 when we checked on December 10, 2026, and prices change.
 
+[See the North Spore Organic Pink Oyster Spray and Grow kit](https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fproducts%2Fgrow-your-own-pink-oyster-mushrooms) (affiliate link)
+
 ### North Spore BlocksBox monthly kit subscription
 
 Three fully colonized fruiting blocks arrive every month. The Explorer Box draws from lion's mane and several oyster varieties, and the page lists it at 25% off retail. Choose this if you expect to keep growing.
 
-[See North Spore indoor grow kits](https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fcollections%2Findoor-grow-kits) (affiliate link)
+[See the North Spore BlocksBox monthly kit subscription](https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fproducts%2Fblocksbox-monthly-mushroom-kit-subscription) (affiliate link)
 
 *Disclosure: The North Spore link is an affiliate link. If you buy through it, Mushroom Mob earns a commission at no extra cost to you.*
 

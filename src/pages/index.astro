@@ -88,6 +88,28 @@ const basketSize = data.offeringsImage ? imageSize(data.offeringsImage) : null;
     </div>
   </section>
 
+  {
+    data.guidesTitle && (
+      <section class="section" id="guides">
+        <div class="wrap">
+          <p class="eyebrow">{data.guidesEyebrow}</p>
+          <h2>{data.guidesTitle}</h2>
+          {data.guidesLede && <p class="deck">{data.guidesLede}</p>}
+          <div class="picks">
+            {data.guidesLinks?.map((guide) => (
+              <article class="pick">
+                <h3>
+                  <a href={guide.href}>{guide.title}</a>
+                </h3>
+                <p>{guide.text}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
   <section class="section">
     <div class="wrap split">
       <div>

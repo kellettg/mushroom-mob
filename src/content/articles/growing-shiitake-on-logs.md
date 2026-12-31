@@ -7,6 +7,15 @@ order: 2
 category: Grow & Forage
 hero: /images/journal/growing-shiitake-on-logs/shiitake-fruiting-on-oak-logs.jpg
 heroAlt: Brown shiitake caps with pale cracked patterns growing from the bark of upright oak logs.
+picks:
+  - name: North Spore Organic Shiitake Plug Spawn
+    href: "https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fproducts%2Fshiitake-plug-spawn"
+    why: North Spore says these plugs suit projects of 1 to 10 logs.
+    skip: Skip the plugs alone if you would rather get the drill bit, wax, tags, and instructions in one box.
+  - name: Field & Forest Shiitake Plug Spawn Starter Kit
+    href: "https://fieldforest.net/shiitake-plug-spawn-starter-kit/"
+    why: The small kit has 250 organic plugs, a 5/16-inch bit with a stop collar, 3 oz of plug wax, five aluminum tags and instructions, enough for five logs.
+    skip: Skip the starter kit if you already have a drill bit and sealing wax.
 ---
 
 *Home-grown shiitake fruiting on konara oak logs in Japan. Sakurai Midori, CC BY-SA 3.0.*
@@ -101,7 +110,7 @@ When your first flush comes in, try our [shiitake, tofu and mustard greens soup]
 
 100 USDA certified organic plugs for $22.00 on the product page (checked Dec 16, 2026). North Spore says plugs suit projects of 1 to 10 logs. You'll need a drill bit, sealing wax and wax daubers on top.
 
-[See plug spawn at North Spore](https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fcollections%2Fplug-spawn) (affiliate link)
+[See North Spore Organic Shiitake Plug Spawn](https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fproducts%2Fshiitake-plug-spawn) (affiliate link)
 
 ### Field & Forest Shiitake Plug Spawn Starter Kit
 

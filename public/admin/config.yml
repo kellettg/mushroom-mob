@@ -83,6 +83,16 @@ collections:
         widget: image
         required: false
         hint: Optional. Use a vertical 2:3 photo when you have one. Otherwise the hero is used in the RSS feed.
+      - label: Our picks
+        name: picks
+        widget: list
+        required: false
+        hint: Buying-guide pages only. List products the article already recommends. Leave empty on science, research, and Mind and Consciousness articles.
+        fields:
+          - { label: Product name, name: name, widget: string }
+          - { label: Link, name: href, widget: string }
+          - { label: Why we chose it, name: why, widget: text }
+          - { label: Who should skip it, name: skip, widget: text }
       - label: Body
         name: body
         widget: markdown
@@ -191,6 +201,17 @@ collections:
           - { label: Offerings note, name: offeringsNote, widget: string }
           - { label: Offerings photo, name: offeringsImage, widget: image }
           - { label: Offerings photo description, name: offeringsImageAlt, widget: string }
+          - { label: Guides eyebrow, name: guidesEyebrow, widget: string, required: false }
+          - { label: Guides title, name: guidesTitle, widget: string, required: false }
+          - { label: Guides introduction, name: guidesLede, widget: text, required: false }
+          - label: Guides links
+            name: guidesLinks
+            widget: list
+            required: false
+            fields:
+              - { label: Name, name: title, widget: string }
+              - { label: Link, name: href, widget: string }
+              - { label: Text, name: text, widget: text }
           - { label: Newsletter photo, name: newsletterImage, widget: image }
           - { label: Newsletter photo description, name: newsletterImageAlt, widget: string }
           - label: Photo credits

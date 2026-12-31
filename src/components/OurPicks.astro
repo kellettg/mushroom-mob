@@ -1,0 +1,47 @@
+---
+import Disclosure from "./Disclosure.astro";
+
+export interface Pick {
+  name: string;
+  href: string;
+  why: string;
+  skip: string;
+}
+
+interface Props {
+  picks: Pick[];
+}
+
+const { picks } = Astro.props;
+const affiliate =
+  /amazon\.com|realmushrooms\.com|soulcybin\.org|mushroomgrowkitco\.com|northspore\.sjv\.io|tag=mushroommob|snowball=/i;
+const amazon = picks.some((pick) => /amazon\.com|tag=mushroommob/i.test(pick.href));
+
+function relFor(href: string) {
+  if (affiliate.test(href)) return "sponsored noopener noreferrer";
+  if (/^https?:/i.test(href)) return "noopener noreferrer";
+  return undefined;
+}
+---
+
+{
+  picks.length > 0 && (
+    <aside class="our-picks">
+      <h2>Our picks</h2>
+      <ul>
+        {picks.map((pick) => (
+          <li>
+            <p>
+              <a href={pick.href} rel={relFor(pick.href)}>
+                {pick.name}
+              </a>
+            </p>
+            <p>{pick.why}</p>
+            <p>{pick.skip}</p>
+          </li>
+        ))}
+      </ul>
+      <Disclosure amazon={amazon} />
+    </aside>
+  )
+}
