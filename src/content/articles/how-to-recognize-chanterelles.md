@@ -1,8 +1,8 @@
 ---
 title: How to identify chanterelles and their lookalikes
-seoTitle: How to identify chanterelles and their lookalikes
+seoTitle: How to identify chanterelle mushrooms
 description: How to identify chanterelles in California, Oregon, and Washington, including Pacific golden, white, and rainbow chanterelles, and how to tell them from lookalikes.
-seoDescription: "How to identify chanterelles in California, Oregon, and Washington, including Pacific golden, white, and rainbow chanterelles, and their lookalikes."
+seoDescription: "How to identify chanterelle mushrooms in California, Oregon, and Washington. Pacific golden, white, and rainbow chanterelles, plus lookalikes."
 date: '2026-12-16'
 order: 3
 category: Grow & Forage
@@ -37,6 +37,18 @@ The white chanterelle is the pale one. The USDA key describes *C. subalbidus* as
 The rainbow chanterelle is the bright one. The USDA key says *C. roseocanus* fruits with Sitka spruce and shore pine on the coast and Engelmann spruce in the mountains, generally from August through October, and that it is confirmed from British Columbia, Washington, and Oregon. [MykoWeb](https://www.mykoweb.com/CAF/species/Cantharellus_roseocanus.html) describes young caps with a pinkish buff bloom and peachy orange to bright orange gill folds, fruiting from fall through mid-winter on the North Coast and in the Sierra Nevada and Cascade Ranges. The Oregon Encyclopedia says it grows with Sitka spruce and shore pine at low elevations and Engelmann spruce at high elevations.
 
 The Oregon Encyclopedia puts the wider Pacific Northwest chanterelle season from late summer to late winter. Coast forests and Cascade elevations do not fruit on the same week. A dry fall pushes the flush later. Treat the species notes above as the sourced windows. Treat any one calendar date as a guess.
+
+## What do chanterelle mushrooms look like
+
+California golden chanterelles are egg-yolk yellow, with a fleshy cap that is often sunken in the center. MykoWeb puts the cap at 3 to 11 cm across. The underside has blunt, forking ridges that run down the stem. Those ridges separate a chanterelle from a lookalike with true gills.
+
+## How to identify chanterelle mushrooms
+
+Check every feature on every mushroom. A chanterelle grows from the ground. It has ridges instead of true gills. The flesh is solid, whitish, and stringy. Michael Kuo of MushroomExpert.com describes that flesh as thick and stringy, and not changing color when sliced. Never eat a wild mushroom unless an experienced identifier has checked it in person.
+
+## California chanterelles
+
+California golden chanterelles are *Cantharellus californicus*. Michael Kuo describes a messy, egg-yolk yellow mushroom that comes up under live oaks after heavy rains. Arora and Dunham gave it that species name in 2008. The Pacific golden chanterelle, *Cantharellus formosus*, is the smaller gold chanterelle north of the Golden Gate.
 
 ## Six features to check
 
@@ -113,4 +125,4 @@ Each of these is on our [Reading List](/reading-list/). Pair a regional guide wi
 
 ## Keep reading
 
-Start with the mushroom to avoid in [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/). Rather grow your own? Read [Growing shiitake on logs, step by step](/journal/growing-shiitake-on-logs/). Another amatoxin-carrying wild mushroom is covered in [Florida mushroom with psilocybin and amatoxins](/journal/the-little-florida-mushroom-that-makes-psilocybin-and-amatoxins/).
+Start with the mushroom to avoid in [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/). For hen of the woods at the base of an oak, read [how to forage hen of the woods](/journal/why-maitake-makes-people-dance/). Rather grow your own? Read [Growing shiitake on logs, step by step](/journal/growing-shiitake-on-logs/). Another amatoxin-carrying wild mushroom is covered in [Florida mushroom with psilocybin and amatoxins](/journal/the-little-florida-mushroom-that-makes-psilocybin-and-amatoxins/). For a reader's guide to Merlin Sheldrake's Entangled Life, see [Reading Entangled Life by Merlin Sheldrake](/journal/reading-entangled-life/).

@@ -119,4 +119,4 @@ For a first bag grow, the 8 by 5 by 19 inch bags are the easier size. Buy the XL
 
 ## Keep reading
 
-Still on your first kit? Read [Which mushroom grow kit suits your kitchen?](/journal/your-first-mushroom-grow-kit/). Prefer straw and a drill? Read [Grow oyster mushrooms in a five-gallon bucket](/journal/grow-oyster-mushrooms-in-a-five-gallon-bucket/). Ready to cook the first cluster? Try [Seared oyster mushrooms with garlic and onion](/journal/seared-oyster-mushrooms-with-garlic-and-onion/).
+Still on your first kit? Read our [mushroom grow kit instructions for beginners](/journal/your-first-mushroom-grow-kit/). Prefer straw and a drill? Read [Grow oyster mushrooms in a five-gallon bucket](/journal/grow-oyster-mushrooms-in-a-five-gallon-bucket/). Ready to cook the first cluster? Try [Seared oyster mushrooms with garlic and onion](/journal/seared-oyster-mushrooms-with-garlic-and-onion/).

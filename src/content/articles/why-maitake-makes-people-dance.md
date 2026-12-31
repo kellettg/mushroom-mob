@@ -1,7 +1,8 @@
 ---
 title: Why maitake makes people dance
+seoTitle: "How to forage hen of the woods, or maitake"
 description: 'Evidence rating: Promising. Small human trials of maitake extracts found measurable immune changes, fewer severe side effects during chemoradiotherapy for throat cancers, and ovulation in women with PCOS. In 2026, older adults who ate bread made with one maitake strain scored better on a memory test. This is research reporting, and it is not treatment advice.'
-seoDescription: "Promising evidence. Small human trials of maitake extracts found immune changes, and a 2026 study of older adults tracked scores on a memory test."
+seoDescription: "How to forage hen of the woods, also called maitake. Look at the base of an oak. Small human trials of maitake extracts found immune changes."
 date: '2026-12-17'
 order: -3
 category: Medicinal Mushrooms
@@ -21,11 +22,11 @@ English speakers call it hen of the woods, and once you see one you get it. A cl
 
 *Maitake (Grifola frondosa). George Chernilevsky, public domain.*
 
-## Finding hen of the woods
+## How to forage hen of the woods
 
 If you think you or someone else ate a wild mushroom that might be toxic, call Poison Control at 1-800-222-1222 right away, even if nobody feels sick yet. Never eat a wild mushroom unless an experienced identifier has checked it in person.
 
-[Michael Kuo](https://www.mushroomexpert.com/grifola_frondosa.html) says hen of the woods fruits near the bases of oaks and other hardwoods, in summer and fall, and often comes back to the same tree. It is widely distributed east of the Rocky Mountains and rare in the West. Look at the base of a mature oak, not up in the branches. The cluster is a rosette of gray-brown fans on one branched white base. Individual caps are 3 to 14 cm across. The pore surface is lavender-gray when young and does not bruise black.
+To forage hen of the woods, look in summer and fall at the base of a mature oak or other hardwood. [Michael Kuo](https://www.mushroomexpert.com/grifola_frondosa.html) says the mushroom fruits near those bases and often comes back to the same tree. It is widely distributed east of the Rocky Mountains and rare in the West. Look at the base of the tree, not up in the branches. The cluster is a rosette of gray-brown fans on one branched white base. Individual caps are 3 to 14 cm across. The pore surface is lavender-gray when young and does not bruise black.
 
 The lookalike to know is the black-staining polypore, *Meripilus sumstinei*. [Kuo](https://www.mushroomexpert.com/meripilus_sumstinei.html) says it also fruits in large clusters at the bases of hardwoods in summer and fall, east of the Rockies. Its caps are larger, 5 to 20 cm, the young pore surface is pure white, the pores are tinier, and the flesh bruises dark brown to black. Hen of the woods does not bruise black. Older guides sometimes call the black-staining polypore *Meripilus giganteus*, a name Kuo says belongs to a European species.
 
@@ -87,7 +88,7 @@ Maitake also carries vitamin D. [A 2011 survey for the USDA nutrient database, l
 
 Memorial Sloan Kettering says maitake is generally safe to eat as food and that supplements are stronger. Talk with your doctor before taking a maitake supplement if you take a blood thinner such as warfarin, since maitake can raise bleeding risk. The same goes if you take medicine to lower blood sugar, because maitake may lower it too. If you're in cancer treatment or trying to get pregnant, bring your care team in before adding any extract.
 
-Keep reading: [What the human studies found about turkey tail](/journal/what-the-human-studies-found-about-turkey-tail/) and [Hunting morels and cooking them right](/journal/hunting-morels-and-cooking-them-right/).
+Keep reading: [What the human studies found about turkey tail](/journal/what-the-human-studies-found-about-turkey-tail/), [Hunting morels and cooking them right](/journal/hunting-morels-and-cooking-them-right/), and [how to identify chanterelle mushrooms](/journal/how-to-recognize-chanterelles/).
 
 ---
 

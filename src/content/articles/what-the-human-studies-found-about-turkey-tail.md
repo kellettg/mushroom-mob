@@ -83,7 +83,7 @@ If you're in cancer treatment, talk with your oncology team before adding turkey
 
 More of the shops we look at are on [The Family Offerings](/offerings/) page.
 
-Keep reading: [What the studies found about reishi, sleep and fatigue](/journal/reishi-sleep-fatigue-and-a-liver-caution/) and [What three cordyceps trials found](/journal/what-three-cordyceps-trials-found/).
+Keep reading: [What the studies found about reishi, sleep and fatigue](/journal/reishi-sleep-fatigue-and-a-liver-caution/), [what cordyceps trials found on exercise](/journal/what-three-cordyceps-trials-found/), and [chaga on birch trees](/journal/chaga-the-charcoal-black-mushroom-on-birch-trees/).
 
 On the bookshelf: [Mycelium Running by Paul Stamets](https://www.amazon.com/dp/1580085792?tag=mushroommob-20). As an Amazon Associate I earn from qualifying purchases.
 

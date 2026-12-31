@@ -133,4 +133,4 @@ Comes in three sizes from $24 to $70. The small kit has 250 organic plugs, a 5/1
 
 ## Keep reading
 
-New to growing? Start with [Which mushroom grow kit suits your kitchen?](/journal/your-first-mushroom-grow-kit/). Heading into the woods instead? Read [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/) and [How to identify chanterelles and their lookalikes](/journal/how-to-recognize-chanterelles/).
+New to growing? Start with our [mushroom grow kit instructions for beginners](/journal/your-first-mushroom-grow-kit/). Heading into the woods instead? Read [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/) and [how to identify chanterelle mushrooms](/journal/how-to-recognize-chanterelles/).

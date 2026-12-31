@@ -1,8 +1,8 @@
 ---
 title: Which mushroom grow kit suits your kitchen?
-seoTitle: Which mushroom grow kit suits your kitchen?
+seoTitle: Mushroom grow kit instructions for beginners
 description: Compare beginner mushroom growing kits by block weight, room temperature, days to harvest, flushes, and cost, then set one up and store it.
-seoDescription: "Compare beginner mushroom growing kits by block weight, room temperature, harvest days, flushes, and cost, then set one up on the counter."
+seoDescription: "Mushroom grow kit instructions for beginners. Compare kits by harvest days, then set one up, mist the cut, and pick the first cluster."
 date: '2026-12-11'
 order: 16
 category: Grow & Forage
@@ -32,6 +32,22 @@ picks:
 The advice here comes from University of Florida IFAS Extension's D.I.Y. FunGuide: Grow Your Own Oyster Mushrooms at Home (SL448/SS662). It also uses Midway Mushrooms' indoor kit instructions, Shroom Labs' oyster kit guide and temperature chart, and Cascadia Mushrooms' home growing page. Where those sources disagree, we say so. Midway and Cascadia sell kits, so treat their numbers as starting points.
 
 A mushroom growing kit for beginners is usually an oyster block in a box. You cut the bag, keep the cut damp and airy, and cook the first cluster when the caps flatten. The kits below are the ones whose sellers publish a block weight, a harvest window, a flush count, and a price. Room temperature is listed only where the seller printed it.
+
+## Mushroom grow kit instructions
+
+A beginner kit is usually an oyster block. Cut the bag, keep the cut damp and airy, and cook the first cluster when the caps flatten. Follow the card that came with your kit first. Midway Mushrooms suggests an X-shaped cut about 1 cm deep if the bag has no marked window.
+
+## How long do mushroom grow kits take
+
+North Spore lists harvest in as little as 7 days on several Spray and Grow pages. Shroom Labs says pins can show in 4 to 5 days on a healthy oyster kit. Midway Mushrooms says oysters and lion's mane are fully grown within about 10 days of pinning.
+
+## How to maintain a mushroom grow kit
+
+Keep the cut face damp and never let water pool. Mist when the cut looks dry. Open the tent or fan it a few times a day so carbon dioxide does not build up. Midway Mushrooms advises keeping the block away from heating and cooling vents.
+
+## DIY mushroom grow kit
+
+A kit is a finished block. Making your own means spawn plus a substrate. The slower kitchen project is [growing oyster mushrooms in a five-gallon bucket](/journal/grow-oyster-mushrooms-in-a-five-gallon-bucket/), which uses straw or aspen shavings.
 
 ## How a kit works
 

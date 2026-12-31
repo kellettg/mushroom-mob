@@ -61,7 +61,7 @@ A local mushroom club will teach you more in one spring foray than a season of g
 
 On the bookshelf: [The Complete Mushroom Hunter by Gary Lincoff](https://www.amazon.com/dp/1631593013?tag=mushroommob-20). As an Amazon Associate I earn from qualifying purchases.
 
-Keep reading: [How to identify chanterelles and their lookalikes](/journal/how-to-recognize-chanterelles/) and [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/).
+Keep reading: [how to identify chanterelle mushrooms](/journal/how-to-recognize-chanterelles/), [how to forage hen of the woods](/journal/why-maitake-makes-people-dance/), and [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/). For Merlin Sheldrake's Entangled Life, see [Reading Entangled Life by Merlin Sheldrake](/journal/reading-entangled-life/).
 
 ---
 
