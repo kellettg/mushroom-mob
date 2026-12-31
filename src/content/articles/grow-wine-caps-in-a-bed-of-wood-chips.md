@@ -7,6 +7,15 @@ order: -2
 category: Grow & Forage
 hero: /images/journal/grow-wine-caps-in-a-bed-of-wood-chips/wine-cap-mushrooms-in-a-wood-chip-garden-bed.jpg
 heroAlt: Five wine cap mushrooms with burgundy caps and thick cream stems rising from dark mulch and twigs, one tipped over to show gray gills and a ring under the cap.
+picks:
+  - name: North Spore Organic Wine Cap Sawdust Spawn
+    href: "https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fproducts%2Fwine-cap-sawdust-spawn"
+    why: One bag of this USDA certified organic sawdust spawn covers about 16 square feet.
+    skip: Skip this spawn if you want to grow wine caps on logs, because North Spore notes that wine cap won't grow on logs.
+  - name: North Spore Wine Cap Garden Bed Kit
+    href: "https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fproducts%2Fwine-cap-bed-bundle"
+    why: The kit pairs a 5-pound bag of wine cap sawdust spawn with a bale of pre-shredded straw, which helps if you can't find good chips nearby.
+    skip: Skip the kit if you already have hardwood chips or straw for the bed.
 ---
 
 *Wine caps (Stropharia rugosoannulata) pushing up through dark, woody mulch. Ann F. Berger, CC BY-SA 3.0.*
@@ -79,11 +88,13 @@ Top the bed up with fresh chips each year and it keeps fruiting for several seas
 
 USDA certified organic sawdust spawn, $34.99 on the product page. One bag covers about 16 square feet. It's meant for outdoor beds only, and North Spore notes that wine cap won't grow on logs.
 
+[See North Spore Organic Wine Cap Sawdust Spawn](https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fproducts%2Fwine-cap-sawdust-spawn) (affiliate link)
+
 ### North Spore Wine Cap Garden Bed Kit
 
 A 5-pound bag of wine cap sawdust spawn plus a bale of pre-shredded straw, listed at $49.99. Handy if you can't find good chips nearby.
 
-[See wine cap spawn and kits at North Spore](https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fcollections%2Fwine-cap) (affiliate link)
+[See the North Spore Wine Cap Garden Bed Kit](https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fproducts%2Fwine-cap-bed-bundle) (affiliate link)
 
 *The North Spore link is an affiliate link. If you buy through it, Mushroom Mob earns a commission at no extra cost to you. Product pages checked Dec 17, 2026.*
 

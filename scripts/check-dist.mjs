@@ -586,6 +586,67 @@ else {
 }
 if (sitemap.includes("/llms.txt")) fail("Sitemap includes llms.txt");
 
+const growKitPage = pages.find((path) => path.includes("your-first-mushroom-grow-kit"));
+if (!growKitPage) fail("Grow kit article was not built");
+else {
+  const html = readFileSync(growKitPage, "utf8");
+  if (!html.includes("Our picks")) fail("Grow kit article is missing the Our picks box");
+  if (!html.includes("Affiliate disclosure:")) fail("Grow kit picks box is missing the affiliate disclosure");
+  if (!html.includes("grow-your-own-pink-oyster-mushrooms")) {
+    fail("Grow kit article is missing the North Spore pink oyster product link");
+  }
+  if (!html.includes("blocksbox-monthly-mushroom-kit-subscription")) {
+    fail("Grow kit article is missing the North Spore BlocksBox product link");
+  }
+  if (html.includes("collections%2Findoor-grow-kits") || html.includes("collections/indoor-grow-kits")) {
+    fail("Grow kit article still links the indoor grow kits collection");
+  }
+}
+const mousePage = pages.find((path) => path.includes("psilocybin-gave-mouse-brains"));
+if (!mousePage) fail("Mouse brain article was not built");
+else {
+  const html = readFileSync(mousePage, "utf8");
+  if (html.includes("Our picks")) fail("Mouse brain article should not have an Our picks box");
+  if (!html.includes("/journal/your-first-mushroom-grow-kit/")) {
+    fail("Mouse brain article is missing the grow kit guide link");
+  }
+  if (!html.includes("/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/")) {
+    fail("Mouse brain article is missing the lion's mane guide link");
+  }
+}
+const lionsPage = pages.find((path) => path.includes("what-the-human-trials-show-about-lions-mane"));
+if (lionsPage && readFileSync(lionsPage, "utf8").includes("Our picks")) {
+  fail("Lion's mane research article should not have an Our picks box");
+}
+if (!home.includes("Start growing")) fail("Homepage is missing the Start growing guides section");
+if (!home.includes("/journal/your-first-mushroom-grow-kit/")) {
+  fail("Homepage is missing the grow kit guide link");
+}
+const readingPage = pages.find(
+  (path) => path.endsWith("/reading-list/index.html") || path.endsWith("/reading-list.html"),
+);
+if (!readingPage) fail("Reading list page was not built");
+else if (!readFileSync(readingPage, "utf8").includes("/journal/your-first-mushroom-grow-kit/")) {
+  fail("Reading list is missing the grow kit guide link");
+}
+const shiitakePage = pages.find((path) => path.includes("growing-shiitake-on-logs"));
+if (!shiitakePage) fail("Shiitake log article was not built");
+else {
+  const html = readFileSync(shiitakePage, "utf8");
+  if (!html.includes("Our picks")) fail("Shiitake log article is missing the Our picks box");
+  if (!html.includes("products%2Fshiitake-plug-spawn") && !html.includes("products/shiitake-plug-spawn")) {
+    fail("Shiitake log article is missing the plug spawn product link");
+  }
+}
+const winePage = pages.find((path) => path.includes("grow-wine-caps-in-a-bed-of-wood-chips"));
+if (!winePage) fail("Wine cap article was not built");
+else {
+  const html = readFileSync(winePage, "utf8");
+  if (!html.includes("Our picks")) fail("Wine cap article is missing the Our picks box");
+  if (!html.includes("wine-cap-sawdust-spawn")) fail("Wine cap article is missing the spawn product link");
+  if (!html.includes("wine-cap-bed-bundle")) fail("Wine cap article is missing the bed kit product link");
+}
+
 if (failures.length) {
   console.error(failures.join("\n"));
   process.exit(1);

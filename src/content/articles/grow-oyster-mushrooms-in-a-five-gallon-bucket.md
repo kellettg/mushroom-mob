@@ -7,6 +7,11 @@ order: -5
 category: Grow & Forage
 hero: /images/journal/grow-oyster-mushrooms-in-a-five-gallon-bucket/blue-oyster-mushroom-pins-fruiting.jpg
 heroAlt: Tight clusters of dark blue-gray oyster mushroom pins on thick white stems emerging from a home grow container.
+picks:
+  - name: North Spore oyster grain spawn, sawdust spawn, and kits
+    href: "https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fcollections%2Foyster"
+    why: North Spore's oyster collection lists grain spawn, sawdust spawn, and kits for this kind of grow.
+    skip: Skip this collection if you already have 2 to 5 pounds of oyster mushroom grain or sawdust spawn.
 ---
 
 *Blue oyster mushroom (Pleurotus ostreatus) pins forming in a home cultivation setup. Zinnmann, CC BY-SA 3.0.*

@@ -14,6 +14,16 @@ const articles = defineCollection({
     hero: z.string(),
     heroAlt: z.string(),
     pinImage: z.string().optional(),
+    picks: z
+      .array(
+        z.object({
+          name: z.string(),
+          href: z.string(),
+          why: z.string(),
+          skip: z.string(),
+        }),
+      )
+      .optional(),
   }),
 });
 
@@ -70,6 +80,12 @@ const pages = defineCollection({
     offeringsNote: z.string().optional(),
     offeringsImage: z.string().optional(),
     offeringsImageAlt: z.string().optional(),
+    guidesEyebrow: z.string().optional(),
+    guidesTitle: z.string().optional(),
+    guidesLede: z.string().optional(),
+    guidesLinks: z
+      .array(z.object({ title: z.string(), href: z.string(), text: z.string() }))
+      .optional(),
     newsletterImage: z.string().optional(),
     newsletterImageAlt: z.string().optional(),
     photoCredits: z.string().optional(),

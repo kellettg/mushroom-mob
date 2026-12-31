@@ -66,6 +66,8 @@ This article is for education and isn't medical advice.
 - [The promising lab study behind the viral psilocin post](/journal/the-promising-lab-study-behind-the-viral-psilocin-post/)
 - [Inflammation markers stayed lower a month after psilocybin in Parkinson's](/journal/inflammation-markers-stayed-lower-a-month-after-psilocybin-in-parkinsons/)
 
+If you grow culinary mushrooms at home, start with [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit/). For lion's mane sold as a supplement, read [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/).
+
 ## Sources
 
 1. Kapri D, et al. Psilocybin transiently recalibrates medial prefrontal cortex mitochondrial biology and induces plasma GDF15 in mice. Journal of Psychopharmacology. Published online December 4, 2026. [https://doi.org/10.1177/02698811261506056](https://doi.org/10.1177/02698811261506056)
