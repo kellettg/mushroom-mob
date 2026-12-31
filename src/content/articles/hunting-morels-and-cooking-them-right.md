@@ -19,7 +19,7 @@ What you're after is a honeycomb cap on a hollow stem, and for our money the bes
 
 North America has more kinds of morels than the older field guides listed. In 2012, [Michael Kuo and colleagues used DNA](https://pubmed.ncbi.nlm.nih.gov/22495449/) to sort out 19 species in Canada and the United States, 14 of them new to science. The key on Kuo's MushroomExpert site gives a few habits worth knowing out West.
 
-Burn morels (Morchella tomentosa, M. capitata, M. sextelata and M. septimelata) come up in western conifer forests that have burned, usually within a year or two of the fire. Landscaping morels, M. rufobrunnea and M. importuna, show up in wood chip mulch along the West Coast in winter and spring, so the flower beds outside an office park are fair game to look at (ask before you pick). M. populiphila grows under black cottonwoods along western rivers.
+Burn morels (*Morchella tomentosa*, M. capitata, M. sextelata and M. septimelata) come up in western conifer forests that have burned, usually within a year or two of the fire. Landscaping morels, M. rufobrunnea and M. importuna, show up in wood chip mulch along the West Coast in winter and spring, so the flower beds outside an office park are fair game to look at (ask before you pick). M. populiphila grows under black cottonwoods along western rivers.
 
 The DNA work also retired a few campfire names. The eastern "gray morel" turned out to be a young yellow morel, and the "pickles" and "greenies" of western commercial pickers aren't separate species.
 
@@ -35,7 +35,7 @@ A true morel is hollow from top to bottom, one open chamber with nothing wispy i
 
 Verpas fool people every spring. Kuo's key describes a cap attached only at the very top, "like a thimble on the end of a pencil," with wispy fibers like cotton candy often filling the inside.
 
-False morels (Gyromitra) look more like a brain than a honeycomb. Gyromitra esculenta, the one morel hunters meet most, has a wrinkled, lobed, reddish-brown cap, and its flesh can be chambered. It fruits in spring under conifers in northern and mountain country, right where many morels grow.
+False morels (Gyromitra) look more like a brain than a honeycomb. *Gyromitra esculenta*, the one morel hunters meet most, has a wrinkled, lobed, reddish-brown cap, and its flesh can be chambered. It fruits in spring under conifers in northern and mountain country, right where many morels grow.
 
 ## Why false morels are trouble
 
@@ -70,7 +70,7 @@ Keep reading: [How to recognize chanterelles](/journal/how-to-recognize-chantere
 1. USDA Forest Service, Shasta-Trinity National Forest. Spring mushroom season gets underway in Shasta-Trinity National Forest. April 6, 2026. [https://www.fs.usda.gov/r05/shasta-trinity/newsroom/releases/spring-mushroom-season-gets-underway-shasta-trinity-national](https://www.fs.usda.gov/r05/shasta-trinity/newsroom/releases/spring-mushroom-season-gets-underway-shasta-trinity-national)
 2. Kuo M, et al. Taxonomic revision of true morels (Morchella) in Canada and the United States. Mycologia. 2012;104(5):1159-77. [https://pubmed.ncbi.nlm.nih.gov/22495449/](https://pubmed.ncbi.nlm.nih.gov/22495449/)
 3. Kuo M. The Morchellaceae: true morels and verpas. MushroomExpert.com. [https://www.mushroomexpert.com/morchella.html](https://www.mushroomexpert.com/morchella.html)
-4. Kuo M. Gyromitra esculenta. MushroomExpert.com. [https://www.mushroomexpert.com/gyromitra_esculenta.html](https://www.mushroomexpert.com/gyromitra_esculenta.html)
+4. Kuo M. *Gyromitra esculenta*. MushroomExpert.com. [https://www.mushroomexpert.com/gyromitra_esculenta.html](https://www.mushroomexpert.com/gyromitra_esculenta.html)
 5. Vohra V, et al. A 19-year longitudinal assessment of gyromitrin-containing (Gyromitra spp.) mushroom poisonings in Michigan. Toxicon. 2024;247:107825. [https://pubmed.ncbi.nlm.nih.gov/38908526/](https://pubmed.ncbi.nlm.nih.gov/38908526/)
 6. Demorest H, et al. Outbreak linked to morel mushroom exposure, Montana, 2023. MMWR Morb Mortal Wkly Rep. 2024;73:219-224. [https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm](https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm)
 7. López-Alt JK. Sautéed morel mushrooms. Serious Eats. [https://www.seriouseats.com/sauteed-morel-mushrooms](https://www.seriouseats.com/sauteed-morel-mushrooms)

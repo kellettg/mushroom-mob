@@ -9,7 +9,7 @@ hero: /images/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/
 heroAlt: Lion's mane mushroom growing on a log
 ---
 
-*Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.*
+*Lion's mane (Hericium erinaceus) on a log. Nina Filippova, CC BY 4.0.*
 
 **Evidence rating: Promising.** Several small placebo-controlled trials found real changes in memory scores, attention or mood. Trials ran from 4 to 49 weeks.
 
@@ -84,9 +84,9 @@ On the bookshelf: [The Fungal Pharmacy by Robert Rogers](https://www.amazon.com/
 
 ## Sources
 
-1. Mori K, et al. Improving effects of the mushroom Yamabushitake (Hericium erinaceus) on mild cognitive impairment: a double-blind placebo-controlled clinical trial. Phytother Res. 2009;23(3):367-72. [https://pubmed.ncbi.nlm.nih.gov/18844328/](https://pubmed.ncbi.nlm.nih.gov/18844328/)
-2. Li IC, et al. Prevention of early Alzheimer's disease by erinacine A-enriched Hericium erinaceus mycelia pilot double-blind placebo-controlled study. Front Aging Neurosci. 2020;12:155. [https://pubmed.ncbi.nlm.nih.gov/32581767/](https://pubmed.ncbi.nlm.nih.gov/32581767/)
-3. Nagano M, et al. Reduction of depression and anxiety by 4 weeks Hericium erinaceus intake. Biomed Res. 2010;31(4):231-7. [https://pubmed.ncbi.nlm.nih.gov/20834180/](https://pubmed.ncbi.nlm.nih.gov/20834180/)
-4. Vigna L, et al. Hericium erinaceus improves mood and sleep disorders in patients affected by overweight or obesity: could circulating pro-BDNF and BDNF be potential biomarkers? Evid Based Complement Alternat Med. 2019;2019:7861297. [https://pubmed.ncbi.nlm.nih.gov/31118969/](https://pubmed.ncbi.nlm.nih.gov/31118969/)
+1. Mori K, et al. Improving effects of the mushroom Yamabushitake (*Hericium erinaceus*) on mild cognitive impairment: a double-blind placebo-controlled clinical trial. Phytother Res. 2009;23(3):367-72. [https://pubmed.ncbi.nlm.nih.gov/18844328/](https://pubmed.ncbi.nlm.nih.gov/18844328/)
+2. Li IC, et al. Prevention of early Alzheimer's disease by erinacine A-enriched *Hericium erinaceus* mycelia pilot double-blind placebo-controlled study. Front Aging Neurosci. 2020;12:155. [https://pubmed.ncbi.nlm.nih.gov/32581767/](https://pubmed.ncbi.nlm.nih.gov/32581767/)
+3. Nagano M, et al. Reduction of depression and anxiety by 4 weeks *Hericium erinaceus* intake. Biomed Res. 2010;31(4):231-7. [https://pubmed.ncbi.nlm.nih.gov/20834180/](https://pubmed.ncbi.nlm.nih.gov/20834180/)
+4. Vigna L, et al. *Hericium erinaceus* improves mood and sleep disorders in patients affected by overweight or obesity: could circulating pro-BDNF and BDNF be potential biomarkers? Evid Based Complement Alternat Med. 2019;2019:7861297. [https://pubmed.ncbi.nlm.nih.gov/31118969/](https://pubmed.ncbi.nlm.nih.gov/31118969/)
 5. Docherty S, et al. The acute and chronic effects of lion's mane mushroom supplementation on cognitive function, stress and mood in young adults. Nutrients. 2023;15(22):4842. [https://pubmed.ncbi.nlm.nih.gov/38004235/](https://pubmed.ncbi.nlm.nih.gov/38004235/)
 6. La Monica MB, et al. Acute effects of naturally occurring guayusa tea and Nordic lion's mane extracts on cognitive performance. Nutrients. 2023;15(24):5018. [https://pubmed.ncbi.nlm.nih.gov/38140277/](https://pubmed.ncbi.nlm.nih.gov/38140277/)

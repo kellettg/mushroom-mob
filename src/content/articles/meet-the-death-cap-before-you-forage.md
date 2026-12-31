@@ -9,7 +9,7 @@ hero: /images/journal/meet-the-death-cap-before-you-forage/hero-death-caps.jpg
 heroAlt: Two death cap mushrooms on a mossy forest floor, a young one with a rounded olive-green cap and an older one with a flat pale cap, white gills, a skirt on the stem, and a white cup at the base.
 ---
 
-*Two death caps (Amanita phalloides) on the forest floor. Notice the white cup, or volva, around the base of the younger mushroom on the left. Holger Krisp, CC BY-SA 4.0.*
+*Death caps (Amanita phalloides) showing the white volva at the base. Holger Krisp, CC BY-SA 4.0.*
 
 **Safety first.** If you think you or someone else ate a wild mushroom that might be toxic, call Poison Control at 1-800-222-1222 right away, even if nobody feels sick yet. Don't wait for symptoms.
 
@@ -39,7 +39,7 @@ The CDC notes that patients seen early may be sent home, only to come back later
 
 ![A row of death cap mushrooms dug up and laid out by age, from small egg-like buttons wrapped in white tissue on the left to a tall mature mushroom with a flat greenish cap on the right, each with a swollen white base.](/images/journal/meet-the-death-cap-before-you-forage/inline-death-cap-life-stages.jpg)
 
-*Death caps dug up and lined up from button to mature mushroom. At every stage the base is swollen and wrapped in white tissue, which is why identifiers dig out the whole mushroom. Justin Pierce (JPierce), CC BY-SA 3.0.*
+*Death caps (Amanita phalloides) from button to mature, each with a white volva. Justin Pierce, CC BY-SA 3.0.*
 
 ## How to recognize it
 
@@ -78,16 +78,16 @@ Each of these is on our [Reading List](/reading-list/). For a reader's guide to 
 
 ## Sources
 
-1. Vo KT, et al. Amanita phalloides mushroom poisonings, Northern California, December 2016. MMWR Morb Mortal Wkly Rep. 2017;66(21):549-553. https://pubmed.ncbi.nlm.nih.gov/28570504/
-2. Pringle A, et al. The ectomycorrhizal fungus Amanita phalloides was introduced and is expanding its range on the west coast of North America. Mol Ecol. 2009;18(5):817-833. https://pubmed.ncbi.nlm.nih.gov/19207260/
-3. MykoWeb. Amanita phalloides, California Fungi. https://www.mykoweb.com/CAF/species/Amanita_phalloides.html
+1. Vo KT, et al. *Amanita phalloides* mushroom poisonings, Northern California, December 2016. MMWR Morb Mortal Wkly Rep. 2017;66(21):549-553. https://pubmed.ncbi.nlm.nih.gov/28570504/
+2. Pringle A, et al. The ectomycorrhizal fungus *Amanita phalloides* was introduced and is expanding its range on the west coast of North America. Mol Ecol. 2009;18(5):817-833. https://pubmed.ncbi.nlm.nih.gov/19207260/
+3. MykoWeb. *Amanita phalloides*, California Fungi. https://www.mykoweb.com/CAF/species/Amanita_phalloides.html
 4. Poison Control (National Capital Poison Center). Wild mushroom warning. https://www.poison.org/articles/wild-mushroom-warning
 5. Sonoma County Mycological Association (SOMA). https://www.sonomamycology.org
 6. Mycological Society of San Francisco (MSSF). https://mssf.org/
 7. North American Mycological Association. Find a club. https://namyco.org/clubs.php
-8. MykoWeb. Amanita ocreata, California Fungi. https://www.mykoweb.com/CAF/species/Amanita_ocreata.html
+8. MykoWeb. *Amanita ocreata*, California Fungi. https://www.mykoweb.com/CAF/species/Amanita_ocreata.html
 9. Duffy TJ. Toxic Fungi of Western North America, general overview. MykoWeb. https://mykoweb.com/TFWNA/P-03.html
 
 ## Keep reading
 
-Prefer to grow your mushrooms where you know exactly what they are? Read [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit/). Curious about the research on psychoactive mushrooms? The brain studies are in [Can a compound from psychoactive mushrooms reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window/), and the depression trials are in [What the psilocybin trials found about depression](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show/). A Florida Galerina that makes both psilocybin and amatoxins is in [The little Florida mushroom that makes psilocybin and amatoxins](/journal/the-little-florida-mushroom-that-makes-psilocybin-and-amatoxins/).
+Prefer to grow your mushrooms where you know exactly what they are? Read [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit/). Curious about the research on psychoactive mushrooms? The brain studies are in [Can psilocybin reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window/), and the depression trials are in [What the psilocybin trials found about depression](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show/). A Florida Galerina that makes both psilocybin and amatoxins is in [The little Florida mushroom that makes psilocybin and amatoxins](/journal/the-little-florida-mushroom-that-makes-psilocybin-and-amatoxins/).

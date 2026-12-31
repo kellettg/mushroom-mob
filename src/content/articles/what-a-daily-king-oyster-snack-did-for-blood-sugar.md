@@ -13,7 +13,7 @@ heroAlt: A cluster of cultivated king oyster mushrooms with thick white stems an
 
 **Evidence rating: Promising.** Adults with metabolic disorders who ate a 6 g king oyster mushroom snack every day for three months saw their fasting blood sugar drop by about 11 mg/dL. In the group that got the same nutrition counseling without the snack, fasting blood sugar rose by 3 mg/dL. Nobody in the 100-person trial reported side effects. For educational purposes only. Nothing here is medical advice.
 
-King oyster (Pleurotus eryngii) is the mushroom with the fat white stem and the small brown cap. Cooks like it because the stem stays firm and meaty in a hot pan. A research group in Athens wanted to know what it does after you eat it, and they've now published three human studies on that question.
+King oyster (*Pleurotus eryngii*) is the mushroom with the fat white stem and the small brown cap. Cooks like it because the stem stays firm and meaty in a hot pan. A research group in Athens wanted to know what it does after you eat it, and they've now published three human studies on that question.
 
 ## Three months of a 6 g king oyster snack
 
@@ -72,7 +72,7 @@ See how king oyster compares on the label in [Beta-glucans on the mushroom label
 
 ## Sources
 
-1. Kleftaki SA, et al. A randomized controlled trial on Pleurotus eryngii mushrooms with antioxidant compounds and vitamin D2 in managing metabolic disorders. Antioxidants. 2022;11(11):2113. [https://pmc.ncbi.nlm.nih.gov/articles/PMC9686718/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9686718/)
-2. Kleftaki SA, et al. Pleurotus eryngii improves postprandial glycaemia, hunger and fullness perception, and enhances ghrelin suppression in people with metabolically unhealthy obesity. Pharmacol Res. 2022;175:105979. [https://pubmed.ncbi.nlm.nih.gov/34798266/](https://pubmed.ncbi.nlm.nih.gov/34798266/)
-3. Amerikanou C, et al. The performance of Pleurotus eryngii β-glucans on protein digestion and the release of free amino acids in the bloodstream of obese adults. Foods. 2025;14(15):2649. [https://pmc.ncbi.nlm.nih.gov/articles/PMC12346340/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12346340/)
+1. Kleftaki SA, et al. A randomized controlled trial on *Pleurotus eryngii* mushrooms with antioxidant compounds and vitamin D2 in managing metabolic disorders. Antioxidants. 2022;11(11):2113. [https://pmc.ncbi.nlm.nih.gov/articles/PMC9686718/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9686718/)
+2. Kleftaki SA, et al. *Pleurotus eryngii* improves postprandial glycaemia, hunger and fullness perception, and enhances ghrelin suppression in people with metabolically unhealthy obesity. Pharmacol Res. 2022;175:105979. [https://pubmed.ncbi.nlm.nih.gov/34798266/](https://pubmed.ncbi.nlm.nih.gov/34798266/)
+3. Amerikanou C, et al. The performance of *Pleurotus eryngii* β-glucans on protein digestion and the release of free amino acids in the bloodstream of obese adults. Foods. 2025;14(15):2649. [https://pmc.ncbi.nlm.nih.gov/articles/PMC12346340/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12346340/)
 4. McCleary BV, Draga A. Measurement of β-glucan in mushrooms and mycelial products. J AOAC Int. 2016;99(2):364-373. Reviewed in [https://mushroommob.org/journal/beta-glucans-on-the-mushroom-label/](/journal/beta-glucans-on-the-mushroom-label/)

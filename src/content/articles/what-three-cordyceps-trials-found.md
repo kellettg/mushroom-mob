@@ -8,7 +8,7 @@ hero: /images/journal/what-three-cordyceps-trials-found/orange-cordyceps-militar
 heroAlt: Orange Cordyceps militaris fruiting bodies
 ---
 
-*Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.*
+*Cordyceps militaris fruiting bodies. mushroomclinicaltrials.com, CC BY 2.0.*
 
 **Evidence rating: Promising.** A few small placebo-controlled trials found measurable gains in exercise threshold, VO2max, time to exhaustion or blood markers, in older adults, young adults, distance runners and men training at altitude.
 
@@ -20,23 +20,23 @@ Cordyceps tubs promise better oxygen use. VO2max, the most oxygen your body can 
 
 ## The UCLA trial in older adults
 
-[Chen and colleagues](https://pubmed.ncbi.nlm.nih.gov/20804368/) gave 20 healthy adults aged 50 to 75 either a commercial Cordyceps sinensis product called Cs-4 (333 mg, three times a day, about 1 g daily) or placebo for 12 weeks.
+[Chen and colleagues](https://pubmed.ncbi.nlm.nih.gov/20804368/) gave 20 healthy adults aged 50 to 75 either a commercial *Cordyceps sinensis* product called Cs-4 (333 mg, three times a day, about 1 g daily) or placebo for 12 weeks.
 
 In the Cs-4 group, the metabolic threshold, the point where lactate starts building, rose 10.5%, from 0.83 to 0.93 liters of oxygen per minute (p < 0.02). The ventilatory threshold rose 8.5%, from 1.25 to 1.36 liters per minute. The placebo group showed no significant change. VO2max itself didn't move in either group, so the gain was in how hard people could work before fading.
 
 ## The North Carolina trial in young adults
 
-[Hirsch and colleagues](https://pubmed.ncbi.nlm.nih.gov/27408987/) gave 28 young adults (average age 22.7) 4 g a day of a mushroom blend containing Cordyceps militaris, or a maltodextrin placebo. After one week, time to exhaustion on a graded cycle test was 28.1 seconds longer in the mushroom group than at its own starting test.
+[Hirsch and colleagues](https://pubmed.ncbi.nlm.nih.gov/27408987/) gave 28 young adults (average age 22.7) 4 g a day of a mushroom blend containing *Cordyceps militaris*, or a maltodextrin placebo. After one week, time to exhaustion on a graded cycle test was 28.1 seconds longer in the mushroom group than at its own starting test.
 
 Ten people kept going for three weeks. In that subgroup, VO2max rose by 4.8 ml/kg/min with the blend versus 0.9 with placebo (p = 0.042), time to exhaustion grew by 69.8 seconds compared with its own starting test, and ventilatory threshold rose by 0.7 liters per minute. The three-week result is from 10 people, using a blend.
 
 ## Three more trials with measurable changes
 
-**Altitude training, 2014.** [Chen and colleagues](https://pubmed.ncbi.nlm.nih.gov/25251930/) in Taiwan gave 18 men a rhodiola and Cordyceps sinensis supplement (1,400 mg rhodiola plus 600 mg cordyceps a day) or placebo during two weeks of training at 2,200 meters. Run time to exhaustion improved 5.7% in the supplement group versus 2.2% on placebo (p < 0.05). The supplement paired rhodiola with cordyceps.
+**Altitude training, 2014.** [Chen and colleagues](https://pubmed.ncbi.nlm.nih.gov/25251930/) in Taiwan gave 18 men a rhodiola and *Cordyceps sinensis* supplement (1,400 mg rhodiola plus 600 mg cordyceps a day) or placebo during two weeks of training at 2,200 meters. Run time to exhaustion improved 5.7% in the supplement group versus 2.2% on placebo (p < 0.05). The supplement paired rhodiola with cordyceps.
 
-**Long-distance runners, 2024.** [Nakamura and colleagues](https://pubmed.ncbi.nlm.nih.gov/38931190/) gave Japanese distance runners a Cordyceps militaris mycelium extract (n = 11) or placebo (n = 11) for 16 weeks of pre-season training. Serum ferritin, a marker of iron stores, rose in the cordyceps group and fell on placebo, with a significant difference at 4 and 8 weeks. Hemoglobin and hematocrit changes were significantly better at 8 weeks, and creatine kinase, a muscle damage marker, was significantly lower at 16 weeks (all p < 0.05).
+**Long-distance runners, 2024.** [Nakamura and colleagues](https://pubmed.ncbi.nlm.nih.gov/38931190/) gave Japanese distance runners a *Cordyceps militaris* mycelium extract (n = 11) or placebo (n = 11) for 16 weeks of pre-season training. Serum ferritin, a marker of iron stores, rose in the cordyceps group and fell on placebo, with a significant difference at 4 and 8 weeks. Hemoglobin and hematocrit changes were significantly better at 8 weeks, and creatine kinase, a muscle damage marker, was significantly lower at 16 weeks (all p < 0.05).
 
-**A single dose, 2026.** [Farzan and Koushkie Jahromi](https://pubmed.ncbi.nlm.nih.gov/42455764/) gave 12 recreationally active young men 1 g of standardized Cordyceps militaris extract or a cornstarch placebo 30 minutes before an all-out cycling test, in a crossover design. After exercise, Stroop reaction time was faster with cordyceps (963.92 vs 1034.33 ms, p = 0.042, d = 0.88), and resting oxygen uptake was higher (0.37 vs 0.24 L/min, p = 0.022).
+**A single dose, 2026.** [Farzan and Koushkie Jahromi](https://pubmed.ncbi.nlm.nih.gov/42455764/) gave 12 recreationally active young men 1 g of standardized *Cordyceps militaris* extract or a cornstarch placebo 30 minutes before an all-out cycling test, in a crossover design. After exercise, Stroop reaction time was faster with cordyceps (963.92 vs 1034.33 ms, p = 0.042, d = 0.88), and resting oxygen uptake was higher (0.37 vs 0.24 L/min, p = 0.022).
 
 ## Trained cyclists
 
@@ -50,7 +50,7 @@ In family terms, cordyceps has done good work for people who were new to the bus
 
 ## Dose and preparation used
 
-- Cs-4 (Cordyceps sinensis), about 1 g a day for 12 weeks in older adults (Chen 2010).
+- Cs-4 (*Cordyceps sinensis*), about 1 g a day for 12 weeks in older adults (Chen 2010).
 - A C. militaris mushroom blend, 4 g a day for 1 to 3 weeks (Hirsch 2017).
 - C. militaris mycelium extract daily for 16 weeks in runners (Nakamura 2024).
 - 1 g of standardized C. militaris extract 30 minutes before exercise (Farzan 2026).
@@ -67,13 +67,13 @@ Evidence grade for cordyceps: **Promising.** Our two picks follow the label stan
 
 ### Real Mushrooms Organic Cordyceps Extract Capsules
 
-The product page lists Cordyceps militaris fruiting body, no grain or mycelium fillers, beta-glucan content verified by lab on every batch, and third-party testing. It does not print a beta-glucan percentage.
+The product page lists *Cordyceps militaris* fruiting body, no grain or mycelium fillers, beta-glucan content verified by lab on every batch, and third-party testing. It does not print a beta-glucan percentage.
 
 [See it at Real Mushrooms](https://www.realmushrooms.com/products/organic-cordyceps-extract-capsules?snowball=GREGORY61469)
 
 ### FreshCap Cordyceps Capsules
 
-The product page lists a Cordyceps militaris fruiting-body extract standardized to at least 32% beta-glucans, with third-party verification.
+The product page lists a *Cordyceps militaris* fruiting-body extract standardized to at least 32% beta-glucans, with third-party verification.
 
 [See it at FreshCap](https://freshcap.com/products/cordyceps-capsules)
 
@@ -91,9 +91,9 @@ On the bookshelf: [Mycelium Running by Paul Stamets](https://www.amazon.com/dp/1
 
 ## Sources
 
-1. Chen S, et al. Effect of Cs-4 (Cordyceps sinensis) on exercise performance in healthy older subjects: a double-blind, placebo-controlled trial. J Altern Complement Med. 2010;16(5):585-90. [https://pubmed.ncbi.nlm.nih.gov/20804368/](https://pubmed.ncbi.nlm.nih.gov/20804368/)
-2. Hirsch KR, et al. Cordyceps militaris improves tolerance to high-intensity exercise after acute and chronic supplementation. J Diet Suppl. 2017;14(1):42-53. [https://pubmed.ncbi.nlm.nih.gov/27408987/](https://pubmed.ncbi.nlm.nih.gov/27408987/)
-3. Chen CY, et al. Rhodiola crenulata- and Cordyceps sinensis-based supplement boosts aerobic exercise performance after short-term high altitude training. High Alt Med Biol. 2014;15(3):371-9. [https://pubmed.ncbi.nlm.nih.gov/25251930/](https://pubmed.ncbi.nlm.nih.gov/25251930/)
-4. Nakamura A, et al. Effect of the administration of Cordyceps militaris mycelium extract on blood markers for anemia in long-distance runners. Nutrients. 2024;16(12):1835. [https://pubmed.ncbi.nlm.nih.gov/38931190/](https://pubmed.ncbi.nlm.nih.gov/38931190/)
-5. Farzan H, Koushkie Jahromi M. Acute Cordyceps militaris supplementation and elevated resting oxygen uptake with faster reaction times: a randomized crossover trial. PLoS One. 2026;21(7):e0351725. [https://pubmed.ncbi.nlm.nih.gov/42455764/](https://pubmed.ncbi.nlm.nih.gov/42455764/)
-6. Parcell AC, et al. Cordyceps sinensis (CordyMax Cs-4) supplementation does not improve endurance exercise performance. Int J Sport Nutr Exerc Metab. 2004;14(2):236-42. [https://pubmed.ncbi.nlm.nih.gov/15118196/](https://pubmed.ncbi.nlm.nih.gov/15118196/)
+1. Chen S, et al. Effect of Cs-4 (*Cordyceps sinensis*) on exercise performance in healthy older subjects: a double-blind, placebo-controlled trial. J Altern Complement Med. 2010;16(5):585-90. [https://pubmed.ncbi.nlm.nih.gov/20804368/](https://pubmed.ncbi.nlm.nih.gov/20804368/)
+2. Hirsch KR, et al. *Cordyceps militaris* improves tolerance to high-intensity exercise after acute and chronic supplementation. J Diet Suppl. 2017;14(1):42-53. [https://pubmed.ncbi.nlm.nih.gov/27408987/](https://pubmed.ncbi.nlm.nih.gov/27408987/)
+3. Chen CY, et al. Rhodiola crenulata- and *Cordyceps sinensis*-based supplement boosts aerobic exercise performance after short-term high altitude training. High Alt Med Biol. 2014;15(3):371-9. [https://pubmed.ncbi.nlm.nih.gov/25251930/](https://pubmed.ncbi.nlm.nih.gov/25251930/)
+4. Nakamura A, et al. Effect of the administration of *Cordyceps militaris* mycelium extract on blood markers for anemia in long-distance runners. Nutrients. 2024;16(12):1835. [https://pubmed.ncbi.nlm.nih.gov/38931190/](https://pubmed.ncbi.nlm.nih.gov/38931190/)
+5. Farzan H, Koushkie Jahromi M. Acute *Cordyceps militaris* supplementation and elevated resting oxygen uptake with faster reaction times: a randomized crossover trial. PLoS One. 2026;21(7):e0351725. [https://pubmed.ncbi.nlm.nih.gov/42455764/](https://pubmed.ncbi.nlm.nih.gov/42455764/)
+6. Parcell AC, et al. *Cordyceps sinensis* (CordyMax Cs-4) supplementation does not improve endurance exercise performance. Int J Sport Nutr Exerc Metab. 2004;14(2):236-42. [https://pubmed.ncbi.nlm.nih.gov/15118196/](https://pubmed.ncbi.nlm.nih.gov/15118196/)

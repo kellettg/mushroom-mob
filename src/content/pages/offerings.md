@@ -45,7 +45,7 @@ Real Mushrooms and FreshCap made this list because they meet that standard in pu
 
 Organic fruiting-body extracts in capsules and powders. They list beta-glucan content on the Supplement Facts panel, use 100% fruiting body with no grain or mycelium fillers, and test each batch for identity, potency, and contaminants. Certified organic.
 
-**Who it's for:** For anyone who wants a jar they can actually read: the species, the part used, and the lab numbers.
+**Who it's for:** Label-readers who want the species, part used, and lab numbers printed on the jar.
 
 [Shop Real Mushrooms](https://www.realmushrooms.com/GREGORY61469)
 
@@ -55,7 +55,7 @@ Organic fruiting-body extracts in capsules and powders. They list beta-glucan co
 
 Organic fruiting-body extracts, CCOF organic, with third-party beta-glucan testing on every batch and the numbers printed on the pack. Capsules, powders, and blends, with no grain fillers.
 
-**Who it's for:** For anyone who wants a straightforward extract shop and likes seeing the test results on the packaging.
+**Who it's for:** Extract buyers who want third-party beta-glucan numbers right on the pack.
 
 [Shop FreshCap](https://freshcap.com/)
 
@@ -65,7 +65,7 @@ Organic fruiting-body extracts, CCOF organic, with third-party beta-glucan testi
 
 Beginner spray-and-grow kits and fruiting blocks for oysters and lion's mane. The kits arrive ready to mist, with instructions, and the company guarantees the first flush. Use code MUSHMOB at checkout for 10% off.
 
-**Who it's for:** For anyone who wants fresh gourmet mushrooms from a kit on the kitchen counter.
+**Who it's for:** First-time growers starting on a kitchen counter.
 
 [Shop Mushroom Grow Kit Co.](https://www.mushroomgrowkitco.com/MUSHMOB)
 
@@ -75,7 +75,7 @@ Beginner spray-and-grow kits and fruiting blocks for oysters and lion's mane. Th
 
 North Spore is a mushroom farm and supply company in Portland, Maine. They sell grow kits, spawn, and growing supplies for kitchen counters, buckets, logs, and garden beds.
 
-**Who it's for:** For anyone who wants a beginner kit, oyster or wine cap spawn, or plug spawn for a log project.
+**Who it's for:** Home growers ready for buckets, wood-chip beds, or oak logs (plus starter kits).
 
 [Shop North Spore](https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fcollections%2Fgrow-kits)
 

@@ -30,17 +30,17 @@ If you still need spawn, [North Spore's oyster collection](https://northspore.sj
 
 Wash the bucket and lid with soap and water, then drill holes in a staggered diamond pattern around the sides. North Spore recommends a 1/2-inch bit, while Field & Forest uses a 5/16-inch to 7/16-inch bit spaced roughly 8 inches apart. Smaller holes hold moisture better during colonization; larger holes give thick oyster clusters a little extra room to push out. Either size works well.
 
-Before you pack anything inside, wipe down the interior walls and lid with 70% isopropyl alcohol (or dunk the bucket briefly in mildly bleached water and let it drip dry).
+Before you pack anything inside, wipe down the interior walls and lid with 70% isopropyl alcohol (or rinse the bucket in diluted bleach water for 1 to 2 minutes and let it drip dry).
 
 ## Pick one pasteurization method
 
 Pasteurizing knocks back competing molds and bacteria so your oyster mycelium gets a clean head start. Both options below skip specialty gear.
 
-### Option A: Hot-water aspen shavings (easiest for a kitchen)
+### Option A, hot-water aspen shavings (easiest for a kitchen)
 
 Field & Forest's method is hard to beat for a first bucket because you can buy untreated aspen shavings at almost any pet store. Measure out enough dry shavings to fill your 5-gallon bucket (roughly 1,600 cubic inches). Bring 5 to 6 gallons of water to a rolling boil (212°F) in a large pot, pull it off the heat, push the shavings down until they are completely submerged, and slap the lid on. Let the pot sit overnight until the shavings cool to room temperature, then drain off the free water.
 
-### Option B: Cold-water lime bath for chopped straw (scales up easily)
+### Option B, cold-water lime bath for chopped straw (scales up easily)
 
 If you have access to inexpensive straw, North Spore's cold lime soak uses zero stove energy. Chop the straw into short pieces (a leaf mulcher or lawn mower works if you didn't buy pre-chopped straw) and stuff it into 10-pound mesh onion bags. Weigh each dry bag first.
 

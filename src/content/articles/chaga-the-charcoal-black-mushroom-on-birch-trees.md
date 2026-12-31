@@ -41,9 +41,9 @@ In another lab study, [Youn and colleagues](https://pubmed.ncbi.nlm.nih.gov/1820
 
 ## In mice
 
-**Memory.** [Giridharan and colleagues](https://pubmed.ncbi.nlm.nih.gov/21779570/) gave mice scopolamine, a drug that temporarily impairs memory, and then dosed them with a methanol extract of chaga for seven days. The chaga-treated mice significantly improved learning and memory on two standard tests, a passive avoidance task and the Morris water maze. Their brains showed less oxidative stress and lower activity of acetylcholinesterase, the enzyme that breaks down the memory messenger acetylcholine. This is a mouse study.
+**Memory.** [Giridharan and colleagues](https://pubmed.ncbi.nlm.nih.gov/21779570/) gave mice scopolamine, a drug that temporarily impairs memory, and then dosed them with a methanol extract of chaga for seven days. Compared with mice given scopolamine alone, the chaga-treated mice scored significantly better on two standard tests, a passive avoidance task and the Morris water maze, and their brains showed less oxidative stress and lower acetylcholinesterase activity. This is a mouse study.
 
-**Stamina.** [In a 2015 study, mice given chaga polysaccharides](https://pubmed.ncbi.nlm.nih.gov/26427119/) for 14 days swam longer in a forced swimming test, stored more glycogen in their livers and muscles, and had less lactic acid and urea nitrogen in their blood. Under the microscope their livers and other organs showed no damage. This is also a mouse study.
+**Stamina.** [In a 2015 study, mice given chaga polysaccharides](https://pubmed.ncbi.nlm.nih.gov/26427119/) for 14 days swam longer in a forced swimming test, stored more glycogen in their livers and muscles, and had less lactic acid and urea nitrogen in their blood than untreated control mice. Under the microscope their livers and other organs showed no damage. This is also a mouse study.
 
 ## What people have tested
 
@@ -71,14 +71,14 @@ On the bookshelf: [Mycelium Running by Paul Stamets](https://www.amazon.com/dp/1
 
 ## Sources
 
-1. Lee MW, et al. Introduction to distribution and ecology of sterile conks of Inonotus obliquus. Mycobiology. 2008;36(4):199-202. [https://pmc.ncbi.nlm.nih.gov/articles/PMC3755195/](https://pmc.ncbi.nlm.nih.gov/articles/PMC3755195/)
+1. Lee MW, et al. Introduction to distribution and ecology of sterile conks of *Inonotus obliquus*. Mycobiology. 2008;36(4):199-202. [https://pmc.ncbi.nlm.nih.gov/articles/PMC3755195/](https://pmc.ncbi.nlm.nih.gov/articles/PMC3755195/)
 2. Memorial Sloan Kettering Cancer Center. Chaga Mushroom, About Herbs. Last updated Dec 3, 2025. [https://www.mskcc.org/cancer-care/integrative-medicine/herbs/chaga-mushroom](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/chaga-mushroom)
 3. Wikipedia. Cancer Ward (novel by Aleksandr Solzhenitsyn), characters. [https://en.wikipedia.org/wiki/Cancer_Ward](https://en.wikipedia.org/wiki/Cancer_Ward)
-4. Glamočlija J, et al. Chemical characterization and biological activity of Chaga (Inonotus obliquus), a medicinal "mushroom". J Ethnopharmacol. 2015;162:323-32. [https://pubmed.ncbi.nlm.nih.gov/25576897/](https://pubmed.ncbi.nlm.nih.gov/25576897/)
-5. Safronov O, et al. Independent evolution of betulin biosynthesis in Inonotus obliquus. Sci Rep. 2025;15(1):21319. [https://pubmed.ncbi.nlm.nih.gov/40594539/](https://pubmed.ncbi.nlm.nih.gov/40594539/)
+4. Glamočlija J, et al. Chemical characterization and biological activity of Chaga (*Inonotus obliquus*), a medicinal "mushroom". J Ethnopharmacol. 2015;162:323-32. [https://pubmed.ncbi.nlm.nih.gov/25576897/](https://pubmed.ncbi.nlm.nih.gov/25576897/)
+5. Safronov O, et al. Independent evolution of betulin biosynthesis in *Inonotus obliquus*. Sci Rep. 2025;15(1):21319. [https://pubmed.ncbi.nlm.nih.gov/40594539/](https://pubmed.ncbi.nlm.nih.gov/40594539/)
 6. Najafzadeh M, et al. Chaga mushroom extract inhibits oxidative DNA damage in lymphocytes of patients with inflammatory bowel disease. Biofactors. 2007;31(3-4):191-200. [https://pubmed.ncbi.nlm.nih.gov/18997282/](https://pubmed.ncbi.nlm.nih.gov/18997282/)
-7. Youn MJ, et al. Chaga mushroom (Inonotus obliquus) induces G0/G1 arrest and apoptosis in human hepatoma HepG2 cells. World J Gastroenterol. 2008;14(4):511-7. [https://pubmed.ncbi.nlm.nih.gov/18203281/](https://pubmed.ncbi.nlm.nih.gov/18203281/)
-8. Giridharan VV, Thandavarayan RA, Konishi T. Amelioration of scopolamine induced cognitive dysfunction and oxidative stress by Inonotus obliquus, a medicinal mushroom. Food Funct. 2011;2(6):320-7. [https://pubmed.ncbi.nlm.nih.gov/21779570/](https://pubmed.ncbi.nlm.nih.gov/21779570/)
-9. Yue Z, et al. Effect of Inonotus obliquus polysaccharides on physical fatigue in mice. J Tradit Chin Med. 2015;35(4):468-72. [https://pubmed.ncbi.nlm.nih.gov/26427119/](https://pubmed.ncbi.nlm.nih.gov/26427119/)
+7. Youn MJ, et al. Chaga mushroom (*Inonotus obliquus*) induces G0/G1 arrest and apoptosis in human hepatoma HepG2 cells. World J Gastroenterol. 2008;14(4):511-7. [https://pubmed.ncbi.nlm.nih.gov/18203281/](https://pubmed.ncbi.nlm.nih.gov/18203281/)
+8. Giridharan VV, Thandavarayan RA, Konishi T. Amelioration of scopolamine induced cognitive dysfunction and oxidative stress by *Inonotus obliquus*, a medicinal mushroom. Food Funct. 2011;2(6):320-7. [https://pubmed.ncbi.nlm.nih.gov/21779570/](https://pubmed.ncbi.nlm.nih.gov/21779570/)
+9. Yue Z, et al. Effect of *Inonotus obliquus* polysaccharides on physical fatigue in mice. J Tradit Chin Med. 2015;35(4):468-72. [https://pubmed.ncbi.nlm.nih.gov/26427119/](https://pubmed.ncbi.nlm.nih.gov/26427119/)
 10. Kikuchi Y, et al. Chaga mushroom-induced oxalate nephropathy. Clin Nephrol. 2014;81(6):440-4. [https://pubmed.ncbi.nlm.nih.gov/23149251/](https://pubmed.ncbi.nlm.nih.gov/23149251/)
 11. Lee S, et al. Development of end stage renal disease after long-term ingestion of Chaga mushroom: case report and review of literature. J Korean Med Sci. 2020;35(19):e122. [https://pubmed.ncbi.nlm.nih.gov/32419395/](https://pubmed.ncbi.nlm.nih.gov/32419395/)

@@ -13,7 +13,7 @@ heroAlt: A cluster of egg-yolk yellow California chanterelles in oak leaf litter
 
 **Safety first.** If you think you or someone else ate a wild mushroom that might be toxic, call Poison Control at 1-800-222-1222 right away, even if nobody feels sick yet. Don't wait for symptoms. Never eat a wild mushroom unless an experienced identifier has checked it in person.
 
-Our [death cap guide](/journal/meet-the-death-cap-before-you-forage/) opened the Grow & Forage safety arc with the mushroom you need to know so you can avoid it. This one is the mushroom most people go looking for.
+California golden chanterelles (*Cantharellus californicus*) grow under coast live oaks and show blunt, forking ridges instead of thin gills. (If you haven't read our [death cap guide](/journal/meet-the-death-cap-before-you-forage/), start there first.)
 
 Coastal California foragers have a nickname for the big local chanterelle: the mud puppy. [Michael Kuo of MushroomExpert.com describes](https://www.mushroomexpert.com/cantharellus_californicus.html) it as a messy, egg-yolk yellow mushroom that shoves up through mud and leaf litter under live oaks after heavy rains, often leaving lumps in the forest floor before it breaks the surface. For years people called it *Cantharellus cibarius*, the European chanterelle. In 2008 a paper by Arora and Dunham finally gave it its own name, *Cantharellus californicus*.
 
@@ -74,11 +74,11 @@ Each of these is on our [Reading List](/reading-list/). Pair a regional guide wi
 
 ## Sources
 
-1. Wood M, Stevens F. Cantharellus californicus. California Fungi, MykoWeb. https://www.mykoweb.com/CAF/species/Cantharellus_californicus.html
-2. Kuo M. Cantharellus californicus. MushroomExpert.com. https://www.mushroomexpert.com/cantharellus_californicus.html
-3. Wood M, Stevens F. Cantharellus formosus. California Fungi, MykoWeb. https://www.mykoweb.com/CAF/species/Cantharellus_formosus.html
-4. Wood M, Stevens F. Omphalotus olivascens. California Fungi, MykoWeb. https://www.mykoweb.com/CAF/species/Omphalotus_olivascens.html
-5. Wood M, Stevens F. Hygrophoropsis aurantiaca. California Fungi, MykoWeb. https://www.mykoweb.com/CAF/species/Hygrophoropsis_aurantiaca.html
+1. Wood M, Stevens F. *Cantharellus californicus*. California Fungi, MykoWeb. https://www.mykoweb.com/CAF/species/Cantharellus_californicus.html
+2. Kuo M. *Cantharellus californicus*. MushroomExpert.com. https://www.mushroomexpert.com/cantharellus_californicus.html
+3. Wood M, Stevens F. *Cantharellus formosus*. California Fungi, MykoWeb. https://www.mykoweb.com/CAF/species/Cantharellus_formosus.html
+4. Wood M, Stevens F. *Omphalotus olivascens*. California Fungi, MykoWeb. https://www.mykoweb.com/CAF/species/Omphalotus_olivascens.html
+5. Wood M, Stevens F. *Hygrophoropsis aurantiaca*. California Fungi, MykoWeb. https://www.mykoweb.com/CAF/species/Hygrophoropsis_aurantiaca.html
 6. Poison Control (National Capital Poison Center). Wild mushroom warning. https://www.poison.org/articles/wild-mushroom-warning
 7. Sonoma County Mycological Association (SOMA). https://www.sonomamycology.org
 8. Mycological Society of San Francisco (MSSF). https://mssf.org/

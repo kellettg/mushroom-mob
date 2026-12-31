@@ -24,7 +24,7 @@ The gills hold the most ergosterol. In shiitake (*Lentinula edodes*), the gills 
 
 Urbain's team tracked sliced white button mushrooms through sun-drying. Vitamin D2 rose steadily through the first hour, leveled off over the next few hours, and then dropped after two more hours of exposure. How much you get depends on the season, the latitude, the weather and the time of day.
 
-A 2018 review in *Nutrients* summed up the practical side. Fresh button mushrooms set out in midday sun for 15 to 120 minutes usually produced more than 10 μg of vitamin D2 per 100 g. At midday in midsummer in Germany, sliced mushrooms reached 17.5 μg per 100 g after 15 minutes and 32.5 μg per 100 g after 60 minutes.
+[A 2018 review in *Nutrients* by Glenn Cardwell and colleagues](https://doi.org/10.3390/nu10101498) summed up the sun-exposure numbers. Fresh button mushrooms set out in midday sun for 15 to 120 minutes usually produced more than 10 μg of vitamin D2 per 100 g. At midday in midsummer in Germany, sliced mushrooms reached 17.5 μg per 100 g after 15 minutes and 32.5 μg per 100 g after 60 minutes.
 
 ![Bar chart of vitamin D2 in sliced white button mushrooms after midday sun: 17.5 μg per 100 g after 15 minutes and 32.5 μg per 100 g after 60 minutes, with a dashed line at the 15 μg adult daily intake up to age 70.](/images/journal/mushrooms-vitamin-d-from-sunlight-or-uv-lamps/vitamin-d2-after-midday-sun.svg)
 
@@ -70,7 +70,7 @@ If you're being treated for low vitamin D, ask your clinician before counting on
 
 ## Sources
 
-1. Urbain P, Jakobsen J. Dose-response effect of sunlight on vitamin D2 production in Agaricus bisporus mushrooms. J Agric Food Chem. 2015;63(37). [https://doi.org/10.1021/acs.jafc.5b02945](https://doi.org/10.1021/acs.jafc.5b02945)
+1. Urbain P, Jakobsen J. Dose-response effect of sunlight on vitamin D2 production in *Agaricus bisporus* mushrooms. J Agric Food Chem. 2015;63(37). [https://doi.org/10.1021/acs.jafc.5b02945](https://doi.org/10.1021/acs.jafc.5b02945)
 2. Cardwell G, et al. A review of mushrooms as a potential source of dietary vitamin D. Nutrients. 2018;10(10):1498. [https://doi.org/10.3390/nu10101498](https://doi.org/10.3390/nu10101498)
 3. Urbain P, Singler F, Ihorst G, Biesalski HK, Bertz H. Bioavailability of vitamin D2 from UV-B-irradiated button mushrooms in healthy adults deficient in serum 25-hydroxyvitamin D: a randomized controlled trial. Eur J Clin Nutr. 2011;65(8). [https://pubmed.ncbi.nlm.nih.gov/21540874/](https://pubmed.ncbi.nlm.nih.gov/21540874/)
 4. Comboni LM, et al. Does consuming fresh ultraviolet light-exposed mushrooms offset the seasonal decline in serum total 25OHD in adults classified as overweight and class I obese? Results from a randomized controlled trial. Foods. 2026;15(9):1572. [https://doi.org/10.3390/foods15091572](https://doi.org/10.3390/foods15091572)

@@ -15,7 +15,7 @@ heroAlt: A pile of small pale cone mushrooms with pointed caps spread across a g
 
 ## A mushroom grown by termites
 
-The cone mushroom (Termitomyces fuliginosus) belongs to a genus that termites farm. More than 330 termite species in the subfamily Macrotermitinae cultivate Termitomyces, and the partnership goes back at least 31 million years ([Paloi et al., 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC9863917/)). The termites tend the fungus on spongy structures inside their nests called fungal combs. They give it a sheltered place to grow, and the fungus feeds the colony.
+The cone mushroom (*Termitomyces fuliginosus*) belongs to a genus that termites farm. More than 330 termite species in the subfamily Macrotermitinae cultivate Termitomyces, and the partnership goes back at least 31 million years ([Paloi et al., 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC9863917/)). The termites tend the fungus on spongy structures inside their nests called fungal combs. They give it a sheltered place to grow, and the fungus feeds the colony.
 
 When the rains come, mushrooms push up from those combs. People across Asia gather them during the monsoon and sell them at roadside stalls and city markets. Cone mushroom itself has been recorded in Guinea, Côte d'Ivoire, Thailand and Vietnam. The same review says nobody has yet worked out how to cultivate Termitomyces artificially, so these mushrooms still come from the wild.
 
@@ -57,5 +57,5 @@ For more on mushrooms and memory, read [What a December review of 15 trials foun
 
 ## Sources
 
-1. Muchimapura S, et al. Effects of a functional cone mushroom (Termitomyces fuliginosus) protein snack bar on cognitive function in middle age: a randomized double-blind placebo-controlled trial. Nutrients. 2024;16(21):3616. [https://pmc.ncbi.nlm.nih.gov/articles/PMC11548036/](https://pmc.ncbi.nlm.nih.gov/articles/PMC11548036/)
+1. Muchimapura S, et al. Effects of a functional cone mushroom (*Termitomyces fuliginosus*) protein snack bar on cognitive function in middle age: a randomized double-blind placebo-controlled trial. Nutrients. 2024;16(21):3616. [https://pmc.ncbi.nlm.nih.gov/articles/PMC11548036/](https://pmc.ncbi.nlm.nih.gov/articles/PMC11548036/)
 2. Paloi S, et al. Termite mushrooms (Termitomyces), a potential source of nutrients and bioactive compounds exhibiting human health benefits: a review. J Fungi. 2023;9(1):112. [https://pmc.ncbi.nlm.nih.gov/articles/PMC9863917/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9863917/)
