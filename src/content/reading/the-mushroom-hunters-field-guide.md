@@ -10,4 +10,4 @@ coverAlt: The Mushroom Hunter's Field Guide
 order: 3
 ---
 
-Smith was a University of Michigan botanist, and he and Nancy Smith Weber put some wit into the descriptions. It covers most of the fine edible species and the most dangerous ones, all in color. The authors say plainly that each region has species the book leaves out. Its coverage is strongest in the Northeast, the Great Lakes, the Rockies and the Pacific Northwest.
+Smith was a University of Michigan botanist. He and Nancy Smith Weber put some wit into the descriptions. It covers most of the fine edible species and the most dangerous ones, all in color. The authors say each region has species the book leaves out. Its coverage is strongest in the Northeast, the Great Lakes, the Rockies and the Pacific Northwest.

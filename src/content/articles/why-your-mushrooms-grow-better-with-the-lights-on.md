@@ -11,7 +11,7 @@ heroAlt: A dense cluster of cultivated pink oyster mushrooms with ruffled salmon
 
 *Cultivated pink oyster mushrooms (Pleurotus djamor). Zinnmann, CC BY-SA 3.0.*
 
-Pink oyster mushrooms grown under blue light produced 311 g per bag. The same mushrooms grown in darkness produced 59 g. That 2026 study from Mexico tested five species, and the oyster mushrooms responded most to the light.
+Pink oyster mushrooms grown under blue light produced 311 g per bag. The same mushrooms grown in darkness produced 59 g. Guzmán-de-Casa and colleagues' 2026 study tested five species. The oyster mushrooms responded most to the light.
 
 Many mushrooms sense light and use it as a cue to start fruiting and to form proper caps.
 
@@ -67,7 +67,7 @@ For educational purposes only. Nothing here is medical advice.
 
 ## Keep reading
 
-Start with [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit/). Ready for a bigger oyster project? Read [Grow oyster mushrooms in a five-gallon bucket](/journal/grow-oyster-mushrooms-in-a-five-gallon-bucket/). Growing outdoors instead? Read [Growing shiitake on logs, step by step](/journal/growing-shiitake-on-logs/).
+Start with [Which mushroom grow kit suits your kitchen?](/journal/your-first-mushroom-grow-kit/). Ready for a bigger oyster project? Read [Grow oyster mushrooms in a five-gallon bucket](/journal/grow-oyster-mushrooms-in-a-five-gallon-bucket/). Growing outdoors instead? Read [Growing shiitake on logs, step by step](/journal/growing-shiitake-on-logs/).
 
 ## Sources
 

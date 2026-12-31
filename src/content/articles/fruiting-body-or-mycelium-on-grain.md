@@ -1,5 +1,5 @@
 ---
-title: Fruiting body or mycelium on grain? The iodine test you can do at home
+title: Fruiting body or mycelium on grain? An iodine test
 seoTitle: "Fruiting body or mycelium on grain"
 description: A drop of iodine can show whether a powder carries starch from grain. It's a two-minute kitchen check, and it can't identify a mushroom or measure its beta-glucans.
 date: '2026-12-11'
@@ -13,7 +13,7 @@ heroAlt: Bag of mushroom spawn colonized by white mycelium
 
 **Evidence rating:** Well supported for what it does. Iodine reliably flags starch. It can't name a species or measure beta-glucans.
 
-A brown bottle of iodine, a spoonful of mushroom powder and a white saucer. Two minutes later you know whether your "mushroom" supplement is carrying a lot of grain. The test is old chemistry, and [a 2026 study used it on real products](/journal/beta-glucans-on-the-mushroom-label/) off the internet.
+A brown bottle of iodine, a spoonful of mushroom powder and a white saucer. Two minutes later you know whether your "mushroom" supplement is carrying a lot of grain. The test is old chemistry. [Atuahene and Silver's 2026 study](/journal/beta-glucans-on-the-mushroom-label/) used it on real products bought online.
 
 ## Why grain shows up as starch
 
@@ -34,7 +34,7 @@ Chaga is a useful example because the wild harvest is not a typical mushroom cap
 
 The authors describe these cutoffs as a good starting point drawn from a small set of products. Color strength is a quick screen, and a lab measures how much starch is present.
 
-One more thing in fairness: one of the two authors works for Real Mushrooms and Nammex, which sell fruiting body products. Real Mushrooms is also one of the shops we link to below. The chemistry holds up either way, and you can check it on your own saucer.
+One of the two authors works for Real Mushrooms and Nammex, which sell fruiting body products. Real Mushrooms is also one of the shops we link to below. You can check the chemistry on your own saucer.
 
 ## What you need
 

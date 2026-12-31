@@ -11,7 +11,7 @@ heroAlt: A large maitake cluster of ruffled brown and cream caps growing from th
 
 *Maitake (Grifola frondosa) at the mossy base of a tree trunk. caspar s, CC BY 2.0.*
 
-**Evidence rating: Promising.** Maitake extracts shifted immune cell activity in women after breast cancer treatment and in people with a bone marrow disorder. In a placebo-controlled trial they cut severe side effects during chemoradiotherapy for throat cancers, and in an open trial they helped women with polycystic ovary syndrome ovulate. A 2026 Japanese trial found better memory scores in older adults who ate bread baked with one maitake strain. This is research reporting, and it is not treatment advice.
+**Evidence rating: Promising.** Maitake extracts shifted immune cell activity in women after breast cancer treatment and in people with a bone marrow disorder. In a placebo-controlled trial they cut severe side effects during chemoradiotherapy for throat cancers. In an open trial they helped women with polycystic ovary syndrome ovulate. A 2026 Japanese trial found better memory scores in older adults who ate bread baked with one maitake strain. This is research reporting, and it is not treatment advice.
 
 In Japanese, maitake is written 舞茸, "dancing mushroom." Nobody agrees on why. Nippon.com lists a few theories: people who found one in the woods danced for joy, or the frilly caps looked like a fluttering butterfly, or like the hem of a dancer's kimono. Wild maitake was rare enough that in the Edo period (1603 to 1868), as the story goes, anyone who brought one to a feudal lord was paid its weight in silver coins.
 
@@ -85,7 +85,7 @@ Maitake also carries vitamin D. [A 2011 survey for the USDA nutrient database, l
 
 ## Who should ask first
 
-Memorial Sloan Kettering says maitake is generally safe to eat as food and that supplements are stronger. Talk with your doctor before taking a maitake supplement if you take a blood thinner such as warfarin, since maitake can raise bleeding risk, or if you take medicine to lower blood sugar, because maitake may lower it too. If you're in cancer treatment or trying to get pregnant, bring your care team in before adding any extract.
+Memorial Sloan Kettering says maitake is generally safe to eat as food and that supplements are stronger. Talk with your doctor before taking a maitake supplement if you take a blood thinner such as warfarin, since maitake can raise bleeding risk. The same goes if you take medicine to lower blood sugar, because maitake may lower it too. If you're in cancer treatment or trying to get pregnant, bring your care team in before adding any extract.
 
 Keep reading: [What the human studies found about turkey tail](/journal/what-the-human-studies-found-about-turkey-tail/) and [Hunting morels and cooking them right](/journal/hunting-morels-and-cooking-them-right/).
 

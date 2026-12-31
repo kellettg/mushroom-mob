@@ -13,7 +13,7 @@ heroAlt: Stir-fried shiitake mushrooms with sesame seeds
 
 **Evidence rating: Promising.** Placebo-controlled trials show that ergothioneine raises blood levels and, in small studies, improved memory scores, sleep ratings and skin measures. Long-term observational studies link higher blood levels to lower heart disease and death rates.
 
-Ergothioneine (ET for short) is an antioxidant made by fungi and some bacteria. People can't make it, so it has to come from food, and mushrooms are the richest source we eat. The "longevity vitamin" nickname comes from biochemist [Bruce Ames, who in 2018 proposed](https://pubmed.ncbi.nlm.nih.gov/30322941/) ET as one of ten candidate "longevity vitamins." The nickname is his proposal, which is why we put it in quote marks.
+Ergothioneine (ET for short) is an antioxidant made by fungi and some bacteria. People can't make it, so it has to come from food. Mushrooms are the richest source we eat. The "longevity vitamin" nickname comes from biochemist [Bruce Ames, who in 2018 proposed](https://pubmed.ncbi.nlm.nih.gov/30322941/) ET as one of ten candidate "longevity vitamins." The nickname is his proposal, which is why we put it in quote marks.
 
 For the kitchen, the fun question is what changes when people eat more of it.
 
@@ -49,7 +49,7 @@ Hanayama and colleagues gave 80 healthy women tablets of an ET-rich hiratake mus
 
 ## How to read these results
 
-Blood levels clearly go up when you eat more ET, and memory, sleep and skin measures improved in separate trials. Long-term studies link higher blood ET to lower heart disease and death rates ([Smith, 2020](https://pubmed.ncbi.nlm.nih.gov/31672783/)), and a trial of whether ET helps people live longer is the next test.
+Blood levels clearly go up when you eat more ET. Memory, sleep and skin measures improved in separate trials. Long-term studies link higher blood ET to lower heart disease and death rates ([Smith, 2020](https://pubmed.ncbi.nlm.nih.gov/31672783/)). A trial of whether ET helps people live longer is the next test.
 
 The family keeps this one in the kitchen, where the downside is a good dinner.
 

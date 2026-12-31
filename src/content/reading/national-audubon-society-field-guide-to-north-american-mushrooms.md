@@ -11,4 +11,4 @@ coverAlt: National Audubon Society Field Guide to North American Mushrooms
 order: 2
 ---
 
-More than 700 mushrooms, each shown in a color photograph, with the photos sorted by color and shape so you can start from what you see in the field. Every entry covers edibility, season, habitat and look-alikes, and a short section at the back covers cooking wild mushrooms. The vinyl binding is built for a daypack.
+More than 700 mushrooms, each shown in a color photograph, with the photos sorted by color and shape so you can start from what you see in the field. Every entry covers edibility, season, habitat and look-alikes. A short section at the back covers cooking wild mushrooms. The vinyl binding is built for a daypack.

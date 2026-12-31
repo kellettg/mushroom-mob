@@ -10,7 +10,7 @@ hero: /images/journal/how-to-recognize-chanterelles/california-golden-chanterell
 heroAlt: A cluster of egg-yolk yellow California chanterelles in oak leaf litter, one turned over to show blunt, forking ridges running down the stem.
 ---
 
-*California golden chanterelles (Cantharellus californicus) photographed under coast live oak in Oakland. Alan Rockefeller, CC BY-SA 4.0.*
+*California golden chanterelles (*Cantharellus californicus*) photographed under coast live oak in Oakland. Alan Rockefeller, CC BY-SA 4.0.*
 
 **Safety first.** If you think you or someone else ate a wild mushroom that might be toxic, call Poison Control at 1-800-222-1222 right away, even if nobody feels sick yet. Don't wait for symptoms. Never eat a wild mushroom unless an experienced identifier has checked it in person.
 
@@ -36,7 +36,7 @@ The white chanterelle is the pale one. The USDA key describes *C. subalbidus* as
 
 The rainbow chanterelle is the bright one. The USDA key says *C. roseocanus* fruits with Sitka spruce and shore pine on the coast and Engelmann spruce in the mountains, generally from August through October, and that it is confirmed from British Columbia, Washington, and Oregon. [MykoWeb](https://www.mykoweb.com/CAF/species/Cantharellus_roseocanus.html) describes young caps with a pinkish buff bloom and peachy orange to bright orange gill folds, fruiting from fall through mid-winter on the North Coast and in the Sierra Nevada and Cascade Ranges. The Oregon Encyclopedia says it grows with Sitka spruce and shore pine at low elevations and Engelmann spruce at high elevations.
 
-The Oregon Encyclopedia puts the wider Pacific Northwest chanterelle season from late summer to late winter. Coast forests and Cascade elevations do not fruit on the same week, and a dry fall pushes the flush later. Treat the species notes above as the sourced windows, and treat any one calendar date as a guess.
+The Oregon Encyclopedia puts the wider Pacific Northwest chanterelle season from late summer to late winter. Coast forests and Cascade elevations do not fruit on the same week. A dry fall pushes the flush later. Treat the species notes above as the sourced windows. Treat any one calendar date as a guess.
 
 ## Six features to check
 
@@ -70,7 +70,7 @@ The western jack-o'-lantern, *Omphalotus olivascens*, is mostly a California spe
 
 ## Learn it with people
 
-The fastest way to get confident is to see chanterelles in the field, and on the identification table, with people who already know them.
+The fastest way to get confident is to see chanterelles in the field and on the identification table, with people who already know them.
 
 - **[Sonoma County Mycological Association (SOMA)](https://www.sonomamycology.org)** runs forays, almost always on Saturdays, in November, December, February and March at Salt Point State Park.
 - **[Mycological Society of San Francisco (MSSF)](https://mssf.org/)** holds monthly meetings from September through May that open with mushroom identification, teaches identification classes, and helps the California Poison Control system identify mushrooms in suspected poisonings.
@@ -113,4 +113,4 @@ Each of these is on our [Reading List](/reading-list/). Pair a regional guide wi
 
 ## Keep reading
 
-Start with the mushroom to avoid in [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/). Rather grow your own? Read [Growing shiitake on logs, step by step](/journal/growing-shiitake-on-logs/). Another amatoxin-carrying wild mushroom is covered in [The little Florida mushroom that makes psilocybin and amatoxins](/journal/the-little-florida-mushroom-that-makes-psilocybin-and-amatoxins/).
+Start with the mushroom to avoid in [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/). Rather grow your own? Read [Growing shiitake on logs, step by step](/journal/growing-shiitake-on-logs/). Another amatoxin-carrying wild mushroom is covered in [Florida mushroom with psilocybin and amatoxins](/journal/the-little-florida-mushroom-that-makes-psilocybin-and-amatoxins/).

@@ -1,7 +1,7 @@
 ---
 title: Why mushroom coffee feels smoother than a regular cup
 seoTitle: "How to choose a mushroom coffee by what's in the cup"
-description: No study has tested mushroom coffee itself. The lion's mane and cordyceps trials behind the focus and energy claims used gram-level doses, and a cup with less coffee carries less caffeine.
+description: No study has tested mushroom coffee itself. The lion's mane and cordyceps trials behind the focus and energy claims used gram-level doses. A cup with less coffee carries less caffeine.
 seoDescription: "No study has tested mushroom coffee itself. Lion's mane and cordyceps trials used gram-level doses, and a cup with less coffee carries less caffeine."
 date: '2026-12-25'
 order: -7
@@ -12,7 +12,7 @@ heroAlt: A white, shaggy lion's mane mushroom (Hericium erinaceus) on burlap at 
 
 *Lion's mane (Hericium erinaceus) at a USDA farmers market. USDA, public domain.*
 
-Mushroom coffee is having a big moment, and the ads promise sharper focus and no afternoon crash. When [PolitiFact checked five of those selling points](https://politifact.com/article/2026/nov/18/mushroom-coffee-health-studies-research-gut-health/) on November 18, 2026, its reporters found no scientific studies that tested mushroom coffee itself. The research behind the claims comes from trials of lion's mane (*Hericium erinaceus*), cordyceps and other mushrooms taken on their own, usually as capsules. Several of those trials found real changes in attention and memory scores.
+Mushroom coffee ads promise sharper focus and no afternoon crash. When [PolitiFact checked five of those selling points](https://politifact.com/article/2026/nov/18/mushroom-coffee-health-studies-research-gut-health/) on November 18, 2026, its reporters found no scientific studies that tested mushroom coffee itself. The research behind the claims comes from trials of lion's mane (*Hericium erinaceus*), cordyceps and other mushrooms taken on their own, usually as capsules. Several of those trials found changes in attention and memory scores.
 
 ## What goes into the cup
 
@@ -62,7 +62,7 @@ A mushroom coffee fixes the caffeine and the mushroom amount together. If the la
 
 The other route is ordinary coffee plus a measured extract. [Real Mushrooms Organic Lion's Mane powder](https://www.realmushrooms.com/products/organic-lions-mane-mushroom-powder-supplement) lists a serving of 1/2 teaspoon, about 1 gram, and says the powder can be mixed into coffee. The brand page listed the 60 gram pouch at $34.95 on December 31, 2026. At 1 gram a day, that pouch holds 60 servings, about $0.58 for the extract. The coffee is extra, and its caffeine is whatever that coffee contains.
 
-The lion's mane trials used about 1 to 3 g a day of mushroom material, as the dose section above describes. A 1 gram extract serving is still not the same thing as 1 gram of the dried powder used in Mori's trial, because an extract is concentrated. The useful comparison is narrower. A blend with no per-species amount cannot be lined up with those trials at all. A labeled 1 gram extract serving can at least be weighed.
+The lion's mane trials used about 1 to 3 g a day of mushroom material, as the dose section above describes. A 1 gram extract serving is a different amount of starting material from 1 gram of the dried powder used in Mori's trial, because an extract is concentrated. A blend with no per-species amount cannot be lined up with those trials. A labeled 1 gram extract serving can at least be weighed.
 
 ## How to read a mushroom coffee label
 
@@ -82,7 +82,7 @@ If you'd like to try the mushrooms on their own, [Real Mushrooms lion's mane pow
 
 ## Keep reading
 
-Want the lion's mane trials behind the focus claim? Read [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/). Curious how those trials sat in a later review? Read [What a December review of 15 trials found about mushrooms, memory and mood](/journal/what-a-december-review-of-15-trials-found-about-mushrooms-memory-and-mood/). Shopping the label? Read [Beta-glucans on the mushroom label and what the percentage tells you](/journal/beta-glucans-on-the-mushroom-label/).
+Want the lion's mane trials behind the focus claim? Read [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/). Curious how those trials sat in a later review? Read [Review of 15 mushroom trials on memory and mood](/journal/what-a-december-review-of-15-trials-found-about-mushrooms-memory-and-mood/). Shopping the label? Read [Beta-glucans on the mushroom label](/journal/beta-glucans-on-the-mushroom-label/).
 
 ## Sources
 

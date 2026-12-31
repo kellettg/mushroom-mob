@@ -45,7 +45,7 @@ False morels contain gyromitrin, which the body breaks down into monomethylhydra
 
 In the spring of 2023, 51 people got sick after eating at one restaurant in Bozeman, Montana. Three were hospitalized and two died, both of whom had chronic health conditions. [The CDC's report in MMWR](https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm) traced the outbreak to a special sushi roll made with morels that had been cultivated in China and shipped in fresh. On some days the morels were served raw and cold-marinated, and on one day a hot sauce was poured over them before marinating.
 
-People who ate raw morels were more likely to get sick than people who ate partly cooked ones, and the more morels someone ate, the higher the risk. Testing never found the culprit. The CDC advises cooking morels before eating them, and we do it every time.
+People who ate raw morels were more likely to get sick than people who ate partly cooked ones. The more morels someone ate, the higher the risk. Testing never found the culprit. The CDC advises cooking morels before eating them. We do it every time.
 
 ## How we cook them
 

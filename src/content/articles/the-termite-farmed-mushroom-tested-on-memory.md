@@ -25,7 +25,7 @@ When the rains come, mushrooms push up from those combs. People across Asia gath
 
 ## The six-week snack bar trial
 
-Supaporn Muchimapura and colleagues at Khon Kaen University extracted a protein concentrate from cone mushrooms and baked it into 20 g snack bars ([Muchimapura et al., 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11548036/)). The bars also held almonds, cashews, pumpkin and watermelon seeds, dried fruit, cocoa and a little shiitake powder. The placebo bar had the same ingredients without the cone mushroom protein, and it looked and tasted the same.
+Supaporn Muchimapura and colleagues at Khon Kaen University extracted a protein concentrate from cone mushrooms and baked it into 20 g snack bars ([Muchimapura et al., 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11548036/)). The bars also held almonds, cashews, pumpkin and watermelon seeds, dried fruit, cocoa and a little shiitake powder. The placebo bar had the same ingredients without the cone mushroom protein. It looked and tasted the same.
 
 Twenty-six healthy adults aged 45 to 60 joined the randomized, double-blind trial. Eight ate the placebo bar, nine ate a bar with 1 g of cone mushroom protein, and nine ate a bar with 2 g. Each person ate one bar a day for six weeks. Twenty-three of the 26 participants were women.
 
@@ -47,13 +47,13 @@ Blood pressure, heart rate, body weight and body composition didn't change signi
 
 With eight or nine people per group, this is an early result. A larger trial would tell us whether the memory gain holds up.
 
-For more on mushrooms and memory, read [What a December review of 15 trials found about mushrooms, memory and mood](/journal/what-a-december-review-of-15-trials-found-about-mushrooms-memory-and-mood/) and [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/).
+For more on mushrooms and memory, read [Review of 15 mushroom trials on memory and mood](/journal/what-a-december-review-of-15-trials-found-about-mushrooms-memory-and-mood/) and [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/).
 
 Never eat a wild mushroom unless an expert has confirmed what it is. For educational purposes only. Nothing here is medical advice.
 
 ## Keep reading
 
-For more on mushrooms and memory, read [What a December review of 15 trials found about mushrooms, memory and mood](/journal/what-a-december-review-of-15-trials-found-about-mushrooms-memory-and-mood/). Lion's mane trials are in [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/). Snow fungus has its own memory trial in [Snow fungus for memory and hydrated skin](/journal/snow-fungus-for-memory-and-hydrated-skin/).
+For more on mushrooms and memory, read [Review of 15 mushroom trials on memory and mood](/journal/what-a-december-review-of-15-trials-found-about-mushrooms-memory-and-mood/). Lion's mane trials are in [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/). Snow fungus has its own memory trial in [Snow fungus for memory and hydrated skin](/journal/snow-fungus-for-memory-and-hydrated-skin/).
 
 ## Sources
 

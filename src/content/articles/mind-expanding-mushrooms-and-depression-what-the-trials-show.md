@@ -12,7 +12,7 @@ heroAlt: Psilocybe cubensis mushrooms with golden-brown caps in green grass, one
 
 *Psilocybe cubensis in grass at Coyopolan, Veracruz, Mexico. Alan Rockefeller, CC BY-SA 3.0.*
 
-**Evidence rating: Promising.** People with depression who took psilocybin in supervised sessions saw their depression scores fall in randomized trials. Several of those trials found larger drops than in people who waited for treatment, took a niacin capsule, or got a very small dose of psilocybin, and the improvements were followed for weeks, and in one group for a full year. In the trial that compared psilocybin with an SSRI, scores fell with both treatments, and more people on psilocybin responded or reached remission. Psilocybin is still not an approved medicine.
+**Evidence rating: Promising.** People with depression who took psilocybin in supervised sessions saw their depression scores fall in randomized trials. Several of those trials found larger drops than in people who waited for treatment, took a niacin capsule, or got a very small dose of psilocybin. The improvements were followed for weeks, and in one group for a full year. In the trial that compared psilocybin with an SSRI, scores fell with both treatments. More people on psilocybin responded or reached remission. Psilocybin is still not an approved medicine.
 
 Psilocybin is the active compound in the *Psilocybe cubensis* pictured above and in other Psilocybe mushrooms. Once swallowed, the body turns it into psilocin, which acts on the brain. The trials below gave screened adults psilocybin alongside hours of preparation and support from trained staff, so the results describe that whole package.
 
@@ -78,7 +78,7 @@ On April 24, 2026, [Compass said the FDA had granted a rolling review](https://i
 
 ## How the trials handled blinding
 
-People can usually tell when they have taken psilocybin, so research teams have tried several designs. Hopkins used a waiting list. Goodwin and the Imperial College team used a very small dose of psilocybin itself. Raison used niacin, an active placebo that causes a flush. [A 2026 JAMA Psychiatry review by Daniel Orsini](https://pubmed.ncbi.nlm.nih.gov/41984443/) covered 112 randomized trials of several mind-altering drugs, not depression alone, and 33 of them checked whether participants could tell which group they were in. In the studies that checked, many participants and raters could tell.
+People can usually tell when they have taken psilocybin, so research teams have tried several designs. Hopkins used a waiting list. Goodwin and the Imperial College team used a very small dose of psilocybin itself. Raison used niacin, an active placebo that causes a flush. [A 2026 JAMA Psychiatry review by Daniel Orsini](https://pubmed.ncbi.nlm.nih.gov/41984443/) covered 112 randomized trials of several mind-altering drugs, not depression alone. 33 of them checked whether participants could tell which group they were in. In the studies that checked, many participants and raters could tell.
 
 ## Who the trials enrolled
 
@@ -151,4 +151,4 @@ Several questions are still open. Trials with stronger dose and control designs 
 
 ## Keep reading
 
-The mouse, dish, and brain-scan work is in [Can psilocybin reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window/). The dish study on its own is in [The promising lab study behind the viral psilocin post](/journal/the-promising-lab-study-behind-the-viral-psilocin-post/). If you are thinking about wild mushrooms, start with [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/). A Parkinson's pilot that tracked blood inflammation markers after psilocybin is in [Inflammation markers stayed lower a month after psilocybin in Parkinson's](/journal/inflammation-markers-stayed-lower-a-month-after-psilocybin-in-parkinsons/).
+The mouse, dish, and brain-scan work is in [Can psilocybin reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window/). The dish study on its own is in [The promising lab study behind the viral psilocin post](/journal/the-promising-lab-study-behind-the-viral-psilocin-post/). If you are thinking about wild mushrooms, start with [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/). A Parkinson's pilot that tracked blood inflammation markers after psilocybin is in [Inflammation markers after psilocybin in Parkinson's](/journal/inflammation-markers-stayed-lower-a-month-after-psilocybin-in-parkinsons/).

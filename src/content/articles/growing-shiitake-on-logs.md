@@ -1,6 +1,6 @@
 ---
 title: Growing shiitake on logs, step by step
-description: Cut hardwood logs in the dormant season, plug them with spawn, keep them shaded and damp, and in six to 18 months they start fruiting for years. A step-by-step guide from university extension guides and spawn suppliers.
+description: Cut hardwood logs in the dormant season, plug them with spawn, keep them shaded and damp, and in six to 18 months they start fruiting for years. Steps from Ohio State, Virginia Tech, Cornell, North Spore, and Field & Forest.
 seoDescription: "Cut fresh hardwood logs in the dormant season, plug them with shiitake spawn, then keep the logs shaded and damp until they fruit for years."
 date: '2026-12-16'
 order: 2
@@ -20,7 +20,7 @@ picks:
 
 *Home-grown shiitake fruiting on konara oak logs in Japan. Sakurai Midori, CC BY-SA 3.0.*
 
-How we sourced this: the steps come from extension guides at Ohio State University and Virginia Tech, plus the Northeast best-practices manual from Cornell Small Farms and the University of Vermont, and product pages from two spawn suppliers. Where the guides disagree, we say so.
+The steps come from Ohio State University Extension's shiitake factsheet F-0039 and Virginia Cooperative Extension's ANR-102. They also use the Northeast best-practices manual from Cornell Small Farms and the University of Vermont, plus product pages from North Spore and Field & Forest Products. Where the guides disagree, we say so.
 
 Our [grow kit guide](/journal/your-first-mushroom-grow-kit/) got oysters fruiting on a kitchen counter in about two weeks. Logs are the slow, patient next step. You spend one winter afternoon drilling and plugging, then wait six months to a year and a half. After that, the same logs keep fruiting for three to five years.
 
@@ -58,7 +58,7 @@ Field & Forest's starter kit has 250 plugs for five logs about 4 inches by 40 in
 
 Most plug spawn is made for a 5/16-inch bit, and sawdust spawn works with a 12 mm bit, per Virginia Tech. A stop collar on the bit keeps every hole the same depth.
 
-Ohio State spaces holes 3 to 4 inches apart along each row, with rows about 3 inches apart, or roughly one row per inch of log diameter. Offset each row from the one beside it so the holes make a diamond pattern.
+Ohio State spaces holes 3 to 4 inches apart along each row, with rows about 3 inches apart, or about one row per inch of log diameter. Offset each row from the one beside it so the holes make a diamond pattern.
 
 ## Step 5. Plug and seal
 
@@ -133,4 +133,4 @@ Comes in three sizes from $24 to $70. The small kit has 250 organic plugs, a 5/1
 
 ## Keep reading
 
-New to growing? Start with [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit/). Heading into the woods instead? Read [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/) and [How to identify chanterelles and their lookalikes](/journal/how-to-recognize-chanterelles/).
+New to growing? Start with [Which mushroom grow kit suits your kitchen?](/journal/your-first-mushroom-grow-kit/). Heading into the woods instead? Read [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/) and [How to identify chanterelles and their lookalikes](/journal/how-to-recognize-chanterelles/).

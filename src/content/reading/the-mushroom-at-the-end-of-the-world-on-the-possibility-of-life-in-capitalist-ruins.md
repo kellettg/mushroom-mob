@@ -10,4 +10,4 @@ coverAlt: 'The Mushroom at the End of the World: On the Possibility of Life in C
 order: 5
 ---
 
-Anthropologist Anna Tsing follows the matsutake, one of the most valuable mushrooms in the world, from human-disturbed forests to Japanese markets. Along the way she meets Japanese gourmets, traders, Hmong jungle fighters, Yi Chinese goat herders and Finnish nature guides. There are no identification keys in it. Read it for the question it asks: what manages to live in the ruins we have made?
+Anthropologist Anna Tsing follows the matsutake from human-disturbed forests to Japanese markets. Along the way she meets Japanese gourmets, traders, Hmong jungle fighters, Yi Chinese goat herders and Finnish nature guides. There are no identification keys in it. Read it for the question it asks: what manages to live in the ruins we have made?
