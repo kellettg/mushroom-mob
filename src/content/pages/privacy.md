@@ -21,6 +21,10 @@ We use no advertising trackers on this site.
 
 The homepage embeds a video hosted on Google Drive. When that player loads, Google may receive technical details about the visit under Google's own practices.
 
+## Analytics
+
+We use Umami Cloud, a cookie-free analytics service, to count visits, time on page, and link clicks in aggregate. It does not use cookies or collect personal information. We also use Cloudflare Web Analytics.
+
 ## Newsletter emails
 
 The site includes a Kit signup form for the Mushroom Evidence Cheat Sheet and monthly Mushroom Mob updates. When you submit your email address, Kit stores it so we can send those messages. You can unsubscribe from any email we send. We never sell your email.

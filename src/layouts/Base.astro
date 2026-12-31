@@ -75,6 +75,7 @@ const pageTitle =
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={imageUrl} />
     <meta name="twitter:image:alt" content={imageAlt} />
+    <script is:inline defer src="https://cloud.umami.is/script.js" data-website-id="e82d4561-373e-4b52-a6ef-88e14d55a733" data-domains="mushroommob.org"></script>
   </head>
   <body>
     <Header />
@@ -87,5 +88,34 @@ const pageTitle =
       )}
     </main>
     <Footer photoCredits={photoCredits} />
+    <script is:inline>
+      document.addEventListener("click", (event) => {
+        const link = event.target instanceof Element ? event.target.closest("a") : null;
+        if (!link || !window.umami) return;
+        let url;
+        try { url = new URL(link.href); } catch { return; }
+        if (url.protocol !== "http:" && url.protocol !== "https:") return;
+        if (url.hostname === location.hostname) return;
+        const host = url.hostname.toLowerCase();
+        const href = link.href;
+        const page = location.pathname;
+        const programs = [
+          ["Amazon", /(?:^|\.)amazon\.com$|(?:^|\.)amzn\.to$/],
+          ["North Spore", /(?:^|\.)northspore\.sjv\.io$|(?:^|\.)northspore\.com$/],
+          ["Real Mushrooms", /(?:^|\.)realmushrooms\.com$/],
+          ["SoulCybin", /(?:^|\.)soulcybin\.org$/],
+          ["Cariloha", /cariloha/],
+          ["Mushroom Grow Kit Co.", /mushroomgrowkit/],
+          ["Om", /(?:^|\.)awin1\.com$|(?:^|\.)ommushrooms\.com$/],
+        ];
+        const match = programs.find(([, re]) => re.test(host));
+        const sponsored = (link.getAttribute("rel") || "").toLowerCase().includes("sponsored");
+        if (match || sponsored) {
+          window.umami.track("affiliate-click", { program: match ? match[0] : "sponsored", href, page });
+        } else {
+          window.umami.track("outbound-click", { href, page });
+        }
+      });
+    </script>
   </body>
 </html>
