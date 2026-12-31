@@ -19,9 +19,9 @@ The cone mushroom (*Termitomyces fuliginosus*) belongs to a genus that termites 
 
 When the rains come, mushrooms push up from those combs. People across Asia gather them during the monsoon and sell them at roadside stalls and city markets. Cone mushroom itself has been recorded in Guinea, Côte d'Ivoire, Thailand and Vietnam. The same review says nobody has yet worked out how to cultivate Termitomyces artificially, so these mushrooms still come from the wild.
 
-![A tangled mound of tiny pale cone mushrooms with long stems on a banana leaf.](/images/journal/the-termite-farmed-mushroom-tested-on-memory/heap-of-cone-mushrooms-termitomyces-fuliginosus.jpg)
+![A young white Termitomyces mushroom with a cracked cap emerging from reddish-brown soil.](/images/journal/the-termite-farmed-mushroom-tested-on-memory/termitomyces-mushroom-on-termite-mound.jpg)
 
-*A heap of small cone mushrooms (Termitomyces fuliginosus) with long, thin stems. Renaudsechet, CC BY-SA 4.0.*
+*Termite mushroom (*Termitomyces*) on a termite mound. Photo: HakmoWahPaulin, CC BY-SA 4.0. Resized.*
 
 ## The six-week snack bar trial
 
