@@ -6,10 +6,10 @@ date: '2026-12-27'
 order: -11
 category: Kitchen
 hero: /images/journal/swapping-some-of-your-beef-for-white-button-mushrooms/burger-topped-with-sauteed-mushrooms.jpg
-heroAlt: A burger on a long bun topped with melted cheese and sautéed mushrooms, with parsley and fried onions on the plate.
+heroAlt: A grilled burger on a toasted bun topped with melted Swiss cheese, sliced mushrooms, lettuce, tomato, and red onion, with seasoned fries beside it.
 ---
 
-*A burger topped with sautéed mushrooms. jeffreyw, CC BY 2.0.*
+*A burger topped with melted Swiss cheese and sliced mushrooms. mosespreciado, CC BY 2.0.*
 
 When 54 adults ate a lunch made with white button mushrooms in place of beef, they took in 310 calories at that meal, compared with 730 calories when the same people ate the beef version. They rated both lunches about equally tasty and filling. If you'd like to try a version of that swap at home, the blended burger recipe is further down.
 

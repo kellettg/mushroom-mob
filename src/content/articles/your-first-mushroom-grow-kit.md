@@ -90,9 +90,9 @@ A kit is a finished block. Making your own means spawn plus a substrate. The slo
 
 ## Setup, day one
 
-![Blue oyster mushroom cluster growing from the top of a home grow kit, with the plastic bag peeled back around the block.](/images/journal/your-first-mushroom-grow-kit/blue-oyster-mushroom-cluster-growing-from-the-top-of-a-home-grow-kit-w.jpg)
+[![North Spore Organic Pink Oyster Spray & Grow Mushroom Growing Kit box with a cluster of fresh pink oyster mushrooms (Pleurotus djamor).](/images/journal/your-first-mushroom-grow-kit/organic-pink-oyster-spray-and-grow-mushroom-growing-kit.jpg)](https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fproducts%2Fgrow-your-own-pink-oyster-mushrooms)
 
-*A home oyster kit in fruit. Chatama, public domain.*
+*Organic Pink Oyster "Spray & Grow" kit (*Pleurotus djamor*). Photo: North Spore.*
 
 1. **Check the block.** Shroom Labs says to open a kit that is fully white. Follow your kit's own card first. If you can't start right away, Midway says an unopened kit keeps for at least a week in moderate conditions, or up to a month in the fridge. Don't freeze it or let it sit above 90°F.
 2. **Choose the spot.** Pick a place with indirect light, room temperature and a bit of airflow. Keep it away from heating or cooling vents. Midway warns against placing a block next to an active vent.

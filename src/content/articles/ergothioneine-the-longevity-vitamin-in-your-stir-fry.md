@@ -9,7 +9,7 @@ hero: /images/journal/ergothioneine-the-longevity-vitamin-in-your-stir-fry/stir-
 heroAlt: Stir-fried shiitake mushrooms with sesame seeds
 ---
 
-*Nina Filippova, CC BY 4.0; Zenyrgarden, CC BY-SA 4.0; mushroomclinicaltrials.com, CC BY 2.0; RevDanielElisAxelrod, CC0; Hyeon-Jeong Suk, CC BY 2.0; Sergb95, CC BY-SA 4.0.*
+*Stir-fried shiitake mushrooms with sesame seeds.*
 
 **Evidence rating: Promising.** Placebo-controlled trials show that ergothioneine raises blood levels and, in small studies, improved memory scores, sleep ratings and skin measures. Long-term observational studies link higher blood levels to lower heart disease and death rates.
 
