@@ -90,7 +90,7 @@ Shiitake usually mature two to seven days after the pins appear. Snap them off c
 
 On oak, years two and three are the most productive, and logs produce for four to five years, Virginia Tech reports. Sweetgum can produce as well early on and then drop off.
 
-Strain choice sets the yield ceiling. Ohio State found an 11-fold difference in yield between high- and low-producing strains, and a Minnesota research center saw differences as high as 65-fold. Ask your supplier which strain suits your climate and wood.
+Strain choice sets the yield ceiling. [Ohio State University Extension's shiitake factsheet F-0039](https://ohioline.osu.edu/factsheet/f-0039) reports an 11-fold yield difference between high- and low-producing strains. The same factsheet says the Southeastern Minnesota Forest Resource Center reported yield variations between strains as high as 65-fold. Ask your supplier which strain suits your climate and wood.
 
 ## What can go wrong
 
@@ -124,7 +124,7 @@ Comes in three sizes from $24 to $70. The small kit has 250 organic plugs, a 5/1
 
 ## Sources
 
-1. Lyon E, Amante M, Londo A, Toland K (revised; original by Bratkovich SM). Shiitake mushroom production: steps to cultivation and considerations for production (F-0039). Ohio State University Extension, Ohioline. 2023. [https://ohioline.osu.edu/factsheet/f-0039](https://ohioline.osu.edu/factsheet/f-0039)
+1. Lyon E, Amante M, Londo A, Toland K (revised; original by Bratkovich SM). Shiitake mushroom production: steps to cultivation and considerations for production (F-0039). Ohio State University Extension, Ohioline. 2023. [https://ohioline.osu.edu/factsheet/f-0039](https://ohioline.osu.edu/factsheet/f-0039). The factsheet reports the 11-fold Ohio State figure and the Southeastern Minnesota Forest Resource Center's 65-fold strain figure.
 2. Virginia Cooperative Extension. The basics of hardwood-log shiitake mushroom production and marketing (ANR-102). Virginia Tech. [https://pubs.ext.vt.edu/ANR/ANR-102/ANR-102.html](https://pubs.ext.vt.edu/ANR/ANR-102/ANR-102.html)
 3. Cornell Small Farms Program. Best management practices for log-based shiitake cultivation in the northeastern United States. 2013 (UVM Extension Center for Sustainable Agriculture, Northeast SARE). [https://smallfarms.cornell.edu/projects/mushrooms/bmp-shiitake/](https://smallfarms.cornell.edu/projects/mushrooms/bmp-shiitake/)
 4. North Spore. Organic Shiitake Mushroom Plug Spawn. [https://northspore.com/products/shiitake-plug-spawn](https://northspore.com/products/shiitake-plug-spawn)
