@@ -79,15 +79,13 @@ Top the bed up with fresh chips each year and it keeps fruiting for several seas
 
 USDA certified organic sawdust spawn, $34.99 on the product page. One bag covers about 16 square feet. It's meant for outdoor beds only, and North Spore notes that wine cap won't grow on logs.
 
-[See it at North Spore](https://northspore.com/products/wine-cap-sawdust-spawn)
-
 ### North Spore Wine Cap Garden Bed Kit
 
 A 5-pound bag of wine cap sawdust spawn plus a bale of pre-shredded straw, listed at $49.99. Handy if you can't find good chips nearby.
 
-[See it at North Spore](https://northspore.com/products/wine-cap-bed-bundle)
+[See wine cap spawn and kits at North Spore](https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fcollections%2Fwine-cap) (affiliate link)
 
-*Neither link is an affiliate link. Product pages checked Dec 17, 2026.*
+*The North Spore link is an affiliate link. If you buy through it, Mushroom Mob earns a commission at no extra cost to you. Product pages checked Dec 17, 2026.*
 
 Keep reading: [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit/) and [Growing shiitake on logs, step by step](/journal/growing-shiitake-on-logs/).
 

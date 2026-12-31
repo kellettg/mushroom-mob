@@ -425,6 +425,14 @@ button:hover {
   max-width: 16rem;
 }
 
+.prose img[alt="North Spore logo"] {
+  height: auto;
+  width: min(100%, 16rem);
+  max-width: 16rem;
+  background: #111111;
+  padding: 0.85rem 1.1rem;
+}
+
 .prose img[alt="SoulCybin logo"] {
   height: auto;
   width: min(100%, 26rem);

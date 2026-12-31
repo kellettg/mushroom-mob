@@ -99,6 +99,10 @@ The product page calls it a beginner-friendly best seller, made with organic, no
 
 Three fully colonized fruiting blocks arrive every month. The Explorer Box draws from lion's mane and several oyster varieties, and the page lists it at 25% off retail. Choose this if you expect to keep growing.
 
+[See North Spore indoor grow kits](https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fcollections%2Findoor-grow-kits) (affiliate link)
+
+*Disclosure: The North Spore link is an affiliate link. If you buy through it, Mushroom Mob earns a commission at no extra cost to you.*
+
 ### A spray bottle and a little humidity tent
 
 You may already own a spray bottle. If not, a bottle with a fine mist setting is all you need, along with a clear plastic bag from your kitchen drawer.

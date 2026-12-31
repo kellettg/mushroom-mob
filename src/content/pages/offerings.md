@@ -1,13 +1,13 @@
 ---
 title: Offers you can't refuse from the family
-description: "Two fruiting-body extract shops that print beta-glucan numbers, a grow-kit shop for oysters and lion's mane, and a membership for psychoactive mushroom education where that work is legal."
+description: "Two fruiting-body extract shops that print beta-glucan numbers, two grow shops for kits, spawn, and supplies, and a membership for psychoactive mushroom education where that work is legal."
 hero: /images/offerings/mushrooms.jpg
 heroAlt: Shiitake, oyster, enoki, maitake, king oyster, and shimeji mushrooms in a bamboo basket
 ---
 
 # Offers you can't refuse from the family
 
-Four places the family actually sends people. Two extract shops that put fruiting-body content and beta-glucan numbers on the label. One shop for beginner oyster and lion's mane grow kits. One membership community for education and guidance about psychoactive mushrooms, in places where that work is legal.
+Five places the family actually sends people. Two extract shops that put fruiting-body content and beta-glucan numbers on the label. Two shops for mushroom grow kits, spawn, and growing supplies. One membership community for education and guidance about psychoactive mushrooms, in places where that work is legal.
 
 *We earn a commission on some links, at no cost to you.*
 
@@ -35,7 +35,7 @@ We look for third-party testing for potency and contaminants.
 
 No disease claims, ever.
 
-Real Mushrooms and FreshCap made this list because they meet that standard in public, on the label. For the human trials behind two of the best-known extracts, read [what the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/). Mushroom Grow Kit Co. is here for growing kits. If a kit is your first grow, start with [your first mushroom grow kit](/journal/your-first-mushroom-grow-kit/). After a kit, [growing shiitake on logs](/journal/growing-shiitake-on-logs/) is the slower outdoor project. SoulCybin is a different kind of invitation, and we say so plainly below.
+Real Mushrooms and FreshCap made this list because they meet that standard in public, on the label. For the human trials behind two of the best-known extracts, read [what the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/). Mushroom Grow Kit Co. is here for growing kits. North Spore is here for grow kits, spawn, and growing supplies. If a kit is your first grow, start with [your first mushroom grow kit](/journal/your-first-mushroom-grow-kit/). After a kit, [growing shiitake on logs](/journal/growing-shiitake-on-logs/) is the slower outdoor project. SoulCybin is a different kind of invitation, and we say so plainly below.
 
 <div id="picks"></div>
 
@@ -68,6 +68,16 @@ Beginner spray-and-grow kits and fruiting blocks for oysters and lion's mane. Th
 **Who it's for:** For anyone who wants fresh gourmet mushrooms from a kit on the kitchen counter.
 
 [Shop Mushroom Grow Kit Co.](https://www.mushroomgrowkitco.com/MUSHMOB)
+
+### North Spore
+
+<img src="/images/offerings/north-spore-logo.png" alt="North Spore logo" width="632" height="241" loading="lazy" decoding="async" />
+
+North Spore is a mushroom farm and supply company in Portland, Maine. They sell grow kits, spawn, and growing supplies for kitchen counters, buckets, logs, and garden beds.
+
+**Who it's for:** For anyone who wants a beginner kit, oyster or wine cap spawn, or plug spawn for a log project.
+
+[Shop North Spore](https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fcollections%2Fgrow-kits)
 
 ### SoulCybin
 

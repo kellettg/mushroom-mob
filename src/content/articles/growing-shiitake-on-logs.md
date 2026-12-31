@@ -101,7 +101,7 @@ When your first flush comes in, try our [shiitake, tofu and mustard greens soup]
 
 100 USDA certified organic plugs for $22.00 on the product page (checked Dec 16, 2026). North Spore says plugs suit projects of 1 to 10 logs. You'll need a drill bit, sealing wax and wax daubers on top.
 
-[See it at North Spore](https://northspore.com/products/shiitake-plug-spawn)
+[See plug spawn at North Spore](https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fcollections%2Fplug-spawn) (affiliate link)
 
 ### Field & Forest Shiitake Plug Spawn Starter Kit
 
@@ -109,7 +109,7 @@ Comes in three sizes from $24 to $70. The small kit has 250 organic plugs, a 5/1
 
 [See it at Field & Forest](https://fieldforest.net/shiitake-plug-spawn-starter-kit/)
 
-*Neither link is an affiliate link. Product pages checked Dec 16, 2026.*
+*The North Spore link is an affiliate link. If you buy through it, Mushroom Mob earns a commission at no extra cost to you. The Field & Forest link is not an affiliate link. Product pages checked Dec 16, 2026.*
 
 ---
 
