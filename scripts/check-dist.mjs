@@ -113,6 +113,7 @@ for (const needle of [
   'rel="alternate" type="application/rss+xml"',
   'name="description"',
   '<meta name="p:domain_verify" content="39c4b9ffb77fa9eb434c51d9dd2eeb71">',
+  '<meta name="impact-site-verification" value="85039c77-683b-452b-a63d-3a97458465cc">',
   'property="og:image"',
   'name="twitter:image"',
   "Get the Mushroom Evidence Cheat Sheet",
