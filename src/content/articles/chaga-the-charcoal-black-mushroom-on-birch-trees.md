@@ -21,6 +21,12 @@ The black lump is the sterile stage of a fungus called *Inonotus obliquus*. It c
 
 *Chaga (Inonotus obliquus) on a birch near Liège, Belgium. DidierFy, CC BY-SA 4.0.*
 
+## Chaga and a birch burl
+
+A birch burl is a swelling of the tree's own wood. Chaga is a fungal mass that pushes out through the bark. [Michael Kuo](https://www.mushroomexpert.com/inonotus_obliquus.html) describes chaga as a black, crusty lump, broken into charcoal-like cubes, with orange-brown flesh where the inside shows. The [Maine Forest Service chaga fact sheet](https://www.maine.gov/dacf/mfs/forest_health/documents/Chaga_Cinder%20Conk_MFS_FactSheet.pdf) shows a cut birch with chaga beside stained, decaying wood, and a nearby burl with no sign of that decay. A USDA Forest Service hazard-tree guide for Oregon and Washington describes burls as abnormal swellings of stems and branches, usually made of undecayed wood, and notes that a mossy burl high in a tree can look like a conk until someone checks it.
+
+Look at the surface first. Bark that continues over a rounded swelling points to a burl. A black, cracked crust that interrupts the bark points to chaga. Do not cut a tree open to settle the question. If the growth is high, mossy, or hard to see from the ground, leave it.
+
 ## Where it grows and where the tradition comes from
 
 Chaga circles the cold northern forests: Canada, the United States, Siberia, Scandinavia, Central and Eastern Europe, Japan and Korea. The classic black conks form on birches and alders.
@@ -82,3 +88,6 @@ On the bookshelf: [Mycelium Running by Paul Stamets](https://www.amazon.com/dp/1
 9. Yue Z, et al. Effect of *Inonotus obliquus* polysaccharides on physical fatigue in mice. J Tradit Chin Med. 2015;35(4):468-72. [https://pubmed.ncbi.nlm.nih.gov/26427119/](https://pubmed.ncbi.nlm.nih.gov/26427119/)
 10. Kikuchi Y, et al. Chaga mushroom-induced oxalate nephropathy. Clin Nephrol. 2014;81(6):440-4. [https://pubmed.ncbi.nlm.nih.gov/23149251/](https://pubmed.ncbi.nlm.nih.gov/23149251/)
 11. Lee S, et al. Development of end stage renal disease after long-term ingestion of Chaga mushroom: case report and review of literature. J Korean Med Sci. 2020;35(19):e122. [https://pubmed.ncbi.nlm.nih.gov/32419395/](https://pubmed.ncbi.nlm.nih.gov/32419395/)
+12. Kuo M. *Inonotus obliquus*. MushroomExpert.com. [https://www.mushroomexpert.com/inonotus_obliquus.html](https://www.mushroomexpert.com/inonotus_obliquus.html)
+13. Maine Forest Service. Chaga/Cinder Conk (*Inonotus obliquus*). Revised May 8, 2023. [https://www.maine.gov/dacf/mfs/forest_health/documents/Chaga_Cinder%20Conk_MFS_FactSheet.pdf](https://www.maine.gov/dacf/mfs/forest_health/documents/Chaga_Cinder%20Conk_MFS_FactSheet.pdf)
+14. USDA Forest Service. Field Guide for Tree Risk Assessments and Hazard Tree Mitigation in Oregon and Washington Forests. FS-1273, December 2025. [https://www.fs.usda.gov/sites/default/files/fs_media/fs_document/hazard-tree-field-guide.pdf](https://www.fs.usda.gov/sites/default/files/fs_media/fs_document/hazard-tree-field-guide.pdf)

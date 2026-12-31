@@ -21,6 +21,14 @@ English speakers call it hen of the woods, and once you see one you get it. A cl
 
 *Maitake (Grifola frondosa). George Chernilevsky, public domain.*
 
+## Finding hen of the woods
+
+If you think you or someone else ate a wild mushroom that might be toxic, call Poison Control at 1-800-222-1222 right away, even if nobody feels sick yet. Never eat a wild mushroom unless an experienced identifier has checked it in person.
+
+[Michael Kuo](https://www.mushroomexpert.com/grifola_frondosa.html) says hen of the woods fruits near the bases of oaks and other hardwoods, in summer and fall, and often comes back to the same tree. It is widely distributed east of the Rocky Mountains and rare in the West. Look at the base of a mature oak, not up in the branches. The cluster is a rosette of gray-brown fans on one branched white base. Individual caps are 3 to 14 cm across. The pore surface is lavender-gray when young and does not bruise black.
+
+The lookalike to know is the black-staining polypore, *Meripilus sumstinei*. [Kuo](https://www.mushroomexpert.com/meripilus_sumstinei.html) says it also fruits in large clusters at the bases of hardwoods in summer and fall, east of the Rockies. Its caps are larger, 5 to 20 cm, the young pore surface is pure white, the pores are tinier, and the flesh bruises dark brown to black. Hen of the woods does not bruise black. Older guides sometimes call the black-staining polypore *Meripilus giganteus*, a name Kuo says belongs to a European species.
+
 ## Women after breast cancer treatment
 
 At Memorial Sloan Kettering, [Gary Deng and colleagues](https://pubmed.ncbi.nlm.nih.gov/19253021/) gave a liquid maitake extract to 34 postmenopausal women who were free of disease after their first breast cancer treatment. Five groups took doses from 0.1 to 5 mg per kilogram of body weight, twice a day for three weeks.
@@ -95,3 +103,5 @@ Keep reading: [What the human studies found about turkey tail](/journal/what-the
 8. Kubo K, Aoki H, Nanba H. Anti-diabetic activity present in the fruit body of *Grifola frondosa* (Maitake). I. Biol Pharm Bull. 1994;17(8):1106-10. [https://pubmed.ncbi.nlm.nih.gov/7820117/](https://pubmed.ncbi.nlm.nih.gov/7820117/)
 9. Phillips KM, et al. Vitamin D and sterol composition of 10 types of mushrooms from retail suppliers in the United States. J Agric Food Chem. 2011;59(14):7841-53. [https://pubmed.ncbi.nlm.nih.gov/21663327/](https://pubmed.ncbi.nlm.nih.gov/21663327/)
 10. Memorial Sloan Kettering Cancer Center. Maitake, About Herbs. [https://www.mskcc.org/cancer-care/integrative-medicine/herbs/maitake](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/maitake)
+11. Kuo M. *Meripilus sumstinei*. MushroomExpert.com. [https://www.mushroomexpert.com/meripilus_sumstinei.html](https://www.mushroomexpert.com/meripilus_sumstinei.html)
+12. Poison Control. Wild mushroom warning. [https://www.poison.org/articles/wild-mushroom-warning](https://www.poison.org/articles/wild-mushroom-warning)
