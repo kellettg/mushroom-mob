@@ -8,17 +8,15 @@ hero: /images/journal/reading-entangled-life/hero-honey-fungus.jpg
 heroAlt: A cluster of honey fungus mushrooms with tan, scaly caps and sturdy stems growing from leaf litter on a forest floor.
 ---
 
-*Honey fungus (Armillaria). George Chernilevsky, public domain.*
+*Honey fungus (*Armillaria*). George Chernilevsky, public domain.*
 
 Merlin Sheldrake's *Entangled Life* (2020), winner of the 2021 Royal Society Science Book Prize, introduces readers to fungal networks from the Oregon honey fungus to mycorrhizal tree roots.
 
-
-
-A note on how this guide was put together: it draws on the publisher's free sample of the prologue and introduction, the full chapter list, published reviews, and later ecology research. We haven't read the book cover to cover for this piece, so we stick to what those sources show and say where the science has moved since.
+This guide draws on the publisher's free sample of the prologue and introduction, the full chapter list, reviews in The Guardian and The New York Times, and Justine Karst's 2023 review of common mycorrhizal network claims. We haven't read the book cover to cover for this piece. We stick to what those sources show. Where the science has moved since, we say so.
 
 ## A biologist on his stomach in Panama
 
-The prologue finds Sheldrake, then a doctoral student studying mycorrhizal relationships in tropical forests, lying on his stomach in Panama and following a tree root through the soil by smell. He scratches each root with a fingernail and sniffs. Some roots smell sharp and nutty, others woody and bitter, and his tree's roots had what he calls a spicy resinous kick. He follows the rootlets to their tips, where a fungal network laces out into the soil and around the roots of nearby trees.
+The prologue finds Sheldrake, then a doctoral student studying mycorrhizal relationships in tropical forests, lying on his stomach in Panama and following a tree root through the soil by smell. He scratches each root with a fingernail and sniffs. Some roots smell sharp and nutty, others woody and bitter. His tree's roots had what he calls a spicy resinous kick. He follows the rootlets to their tips, where a fungal network laces out into the soil and around the roots of nearby trees.
 
 The introduction widens the lens fast. Fungi, Sheldrake writes, are eating rock, making soil, digesting pollutants, nourishing and killing plants, producing food and making medicines. He also points out how little of the kingdom has been catalogued, with more than 90 percent of fungal species still undocumented.
 
@@ -37,7 +35,7 @@ The contents page lays out a prologue, an introduction ("What Is It Like to Be a
 7. Radical Mycology
 8. Making Sense of Fungi
 
-The titles alone hint at the range, from "Mycelial Minds" to "Wood Wide Webs" to "Radical Mycology".
+The titles alone hint at the range. "Mycelial Minds," "Wood Wide Webs" and "Radical Mycology" sit on the same contents page.
 
 ## What the critics said
 
@@ -51,15 +49,15 @@ In The Guardian (August 27, 2020), the critic Richard Kerridge called it a "door
 
 ## The wood wide web and the field research
 
-The phrase "wood wide web" gave chapter 6 its title, and it has become shorthand for the idea that trees are linked underground by shared fungal networks that pass nutrients, and perhaps signals, between them.
+The phrase "wood wide web" gave chapter 6 its title. It has become shorthand for the idea that trees are linked underground by shared fungal networks that pass nutrients, and perhaps signals, between them.
 
-In 2023, [Justine Karst and colleagues published a review](https://pubmed.ncbi.nlm.nih.gov/36782032/) in *Nature Ecology & Evolution* that examined those popular claims. They found that field evidence for common mycorrhizal networks in forests is still thin, and that the popular "mother tree" idea, of old trees nurturing seedlings through the network, has little peer-reviewed support so far. The underground partnerships between plants and fungi are real, and the bigger network stories give field researchers plenty to test.
+In 2023, [Justine Karst and colleagues published a review](https://pubmed.ncbi.nlm.nih.gov/36782032/) in *Nature Ecology & Evolution* that examined those popular claims. They found that field evidence for common mycorrhizal networks in forests is still thin. The popular "mother tree" idea, of old trees nurturing seedlings through the network, has little peer-reviewed support so far. The underground partnerships between plants and fungi are real. The bigger network stories give field researchers more to test.
 
-Chapter 6 pairs well with Karst's review, and Sheldrake's book is a lively way into a debate that is still developing.
+Chapter 6 pairs well with Karst's review. Sheldrake's book is a way into a debate that is still developing.
 
 ## Who it's for, and where to start
 
-If you're new to fungi, this is a friendly first book, and the prologue is a good test. If the image of a biologist sniffing roots in a trench makes you smile, you'll probably enjoy the rest. Readers who want the research debate in more detail can follow up with Karst's 2023 review.
+If you're new to fungi, this is a friendly first book. The prologue is a good test. If the image of a biologist sniffing roots in a trench makes you smile, you'll probably enjoy the rest. Readers who want the research debate in more detail can follow up with Karst's 2023 review.
 
 The book ends with an epilogue called "This Compost," a title that suits a kingdom famous for breaking down the dead. If you finish the book and want to see fungi in person, the club list in [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/) is a good next step.
 

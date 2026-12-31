@@ -1,6 +1,6 @@
 ---
 title: Seared oyster mushrooms with garlic and onion
-description: A 20-minute, one-pan recipe, with a lion's mane swap and an honest look at what the research says about eating oysters.
+description: A 20-minute, one-pan recipe, with a lion's mane swap and a look at what the research says about eating oysters.
 date: '2026-12-11'
 order: 15
 category: Kitchen
@@ -9,11 +9,11 @@ heroAlt: Plate of stir-fried oyster mushrooms with sliced onion.
 pinImage: /images/journal/seared-oyster-mushrooms-with-garlic-and-onion/cluster-of-fresh-oyster-mushrooms-with-gray-white-caps-and-pale-gills.jpg
 ---
 
-*Seared oyster mushrooms (Pleurotus ostreatus) with onion. Hyeon-Jeong Suk, CC BY 2.0.*
+*Seared oyster mushrooms (*Pleurotus ostreatus*) with onion. Hyeon-Jeong Suk, CC BY 2.0.*
 
-Twenty minutes, one pan, and a handful of ingredients. Oyster mushrooms tear into soft, meaty strips that brown quickly, and they take on garlic and soy sauce well. Serve them over rice, on toast, or straight from the skillet.
+Twenty minutes, one pan, and a handful of ingredients. Oyster mushrooms tear into soft, meaty strips that brown quickly. They take on garlic and soy sauce well. Serve them over rice, on toast, or straight from the skillet.
 
-You can find oysters at most grocery stores and farmers markets, and you can grow your own (see our [first grow kit guide](/journal/your-first-mushroom-grow-kit/)). If you have lion's mane instead, there is a swap near the end.
+You can find oysters at most grocery stores and farmers markets. You can also grow your own (see our [first grow kit guide](/journal/your-first-mushroom-grow-kit/)). If you have lion's mane instead, there is a swap near the end.
 
 **Serves 2. Time: 20 minutes.**
 
@@ -43,11 +43,11 @@ You can find oysters at most grocery stores and farmers markets, and you can gro
 6. Take the pan off the heat and add the lemon. Taste, and add salt only if you need it.
 7. Pile onto rice or toast and top with scallion or parsley.
 
-**Cook them through.** A thorough pan-sear until browned is how Midway Mushrooms, a kit seller, recommends handling oysters from a grow kit, and it brings out the flavor.
+**Cook them through.** Midway Mushrooms recommends a thorough pan-sear until browned for oysters from a grow kit. That sear also brings out the flavor.
 
 ## Swaps and leftovers
 
-**Lion's mane.** Slice it into thick pieces, about 3/4 inch (2 cm). Sear in the butter for 4 to 5 minutes per side, pressing gently with a spatula, then finish with the garlic and soy sauce as above. Cook until it is deeply golden on both sides. This is our own kitchen suggestion, and we have not tested it against a published recipe.
+**Lion's mane.** Slice it into thick pieces, about 3/4 inch (2 cm). Sear in the butter for 4 to 5 minutes per side, pressing gently with a spatula, then finish with the garlic and soy sauce as above. Cook until it is deeply golden on both sides. This is our own kitchen suggestion. We have not tested it against a published recipe.
 
 **Pink or golden oysters.** They work the same way. Pink oysters spoil faster. The timing is in the [grow kit guide](/journal/your-first-mushroom-grow-kit/).
 
@@ -55,17 +55,17 @@ You can find oysters at most grocery stores and farmers markets, and you can gro
 
 ## Why it's good for you
 
-We like this recipe for the flavor first. Here is what the research says about the mushrooms.
+We like this recipe for the flavor first. The research on the mushrooms is below.
 
-**What's in them.** The University of Florida's extension service describes oyster mushrooms as low in calories, with protein, B vitamins, minerals and fiber. It also notes that some oyster mushrooms contain statin molecules such as lovastatin, which are known for lowering cholesterol. Mushrooms are a welcome addition to a heart-friendly plate, and no one should treat them as a replacement for a prescribed medicine.
+**What's in them.** University of Florida IFAS Extension's D.I.Y. FunGuide describes oyster mushrooms as low in calories, with protein, B vitamins, minerals and fiber. It also notes that some oyster mushrooms contain statin molecules such as lovastatin, which are known for lowering cholesterol. Mushrooms belong on a heart-friendly plate. No one should treat them as a replacement for a prescribed medicine.
 
-**Heart and blood sugar.** [A 2020 systematic review looked at eight clinical trials of oyster mushroom](https://pubmed.ncbi.nlm.nih.gov/32316680/) (*Pleurotus ostreatus*) intake. Several reported lower fasting or after-meal blood sugar, lower cholesterol or triglycerides, and in some cases lower blood pressure. Body weight did not change. The authors rated the overall evidence as low certainty, so this is an encouraging early signal worth more study.
+**Heart and blood sugar.** [Dicks and Ellinger's 2020 systematic review](https://pubmed.ncbi.nlm.nih.gov/32316680/) looked at eight clinical trials of oyster mushroom (*Pleurotus ostreatus*) intake. Several reported lower fasting or after-meal blood sugar, lower cholesterol or triglycerides, and in some cases lower blood pressure. Body weight did not change. The authors rated the overall evidence as low certainty, so this is an encouraging early signal.
 
 **Ergothioneine.** Mushrooms are a leading food source of this antioxidant. The amounts, the small human trials, and the "longevity vitamin" nickname are in [Ergothioneine, the "longevity vitamin" in your stir-fry](/journal/ergothioneine-the-longevity-vitamin-in-your-stir-fry/).
 
-**Large population studies.** [A 2021 meta-analysis of 17 observational studies](https://pubmed.ncbi.nlm.nih.gov/33724299/) found that people who ate the most mushrooms had a lower risk of cancer than people who ate the least (pooled relative risk 0.66). Most of that signal came from breast cancer. [A 2022 analysis of 2,840 older US adults](https://pubmed.ncbi.nlm.nih.gov/35115063/) found that higher mushroom intake went with better scores on two of four memory and thinking tests. Both are observational studies, which show an association.
+**Large population studies.** [Ba and colleagues' 2021 meta-analysis of 17 observational studies](https://pubmed.ncbi.nlm.nih.gov/33724299/) found that people who ate the most mushrooms had a lower risk of cancer than people who ate the least (pooled relative risk 0.66). Most of that signal came from breast cancer. [Ba and colleagues' 2022 analysis of 2,840 older US adults](https://pubmed.ncbi.nlm.nih.gov/35115063/) found that higher mushroom intake went with better scores on two of four memory and thinking tests. Both are observational studies, which show an association.
 
-**Our read.** Oysters are a tasty way to add protein, fiber and B vitamins, and the research so far is encouraging: the oyster trials on blood sugar and cholesterol are early signals, and large population studies point the same direction. None of this is medical advice. If you take medicine for cholesterol, blood sugar or blood pressure, or you have a mushroom allergy, talk with your clinician before making big changes to what you eat.
+Oysters are a tasty way to add protein, fiber and B vitamins. The research so far is encouraging. The oyster trials on blood sugar and cholesterol are early signals. Large population studies point the same direction. None of this is medical advice. If you take medicine for cholesterol, blood sugar or blood pressure, or you have a mushroom allergy, talk with your clinician before making big changes to what you eat.
 
 ## Sources
 

@@ -1,7 +1,7 @@
 ---
 title: What the human trials show about lion's mane and the brain
 seoTitle: "Lion's mane trials and the brain"
-description: Small placebo-controlled trials found changes in memory scores, attention and mood. Here are the doses and the details.
+description: Small placebo-controlled trials found changes in memory scores, attention and mood. The doses from those trials are listed below.
 date: '2026-12-11'
 order: 9
 category: Medicinal Mushrooms
@@ -9,17 +9,17 @@ hero: /images/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/
 heroAlt: Lion's mane mushroom growing on a log
 ---
 
-*Lion's mane (Hericium erinaceus) on a log. Nina Filippova, CC BY 4.0.*
+*Lion's mane (*Hericium erinaceus*) on a log. Nina Filippova, CC BY 4.0.*
 
 **Evidence rating: Promising.** Several small placebo-controlled trials found real changes in memory scores, attention or mood. Trials ran from 4 to 49 weeks.
 
-Lion's mane got famous for an exciting lab result: extracts made brain-type cells produce more nerve growth factor (NGF) in a dish. The human trials below measured what people could feel or score. When people take it, does anything change? In a handful of trials, yes, and that is what makes it fun to follow.
+Lion's mane got famous after lab work showed that extracts made brain-type cells produce more nerve growth factor (NGF) in a dish. The human trials below measured what people could feel or score. In a handful of trials, people scored differently on memory, attention or mood.
 
 ## The 2009 Japanese memory trial
 
 [Mori and colleagues](https://pubmed.ncbi.nlm.nih.gov/18844328/) gave 30 Japanese adults aged 50 to 80 with mild cognitive impairment either placebo or tablets of dried lion's mane fruiting body: four 250 mg tablets, three times a day, about 3 g daily, for 16 weeks. Fifteen people per group.
 
-The lion's mane group scored significantly higher than placebo on a cognitive scale based on the Revised Hasegawa Dementia Scale at weeks 8, 12 and 16, and their scores climbed the longer they took it. Four weeks after stopping, the scores fell again. Lab tests showed no adverse effects. The lead author worked for Hokuto Corporation, a mushroom grower.
+The lion's mane group scored significantly higher than placebo on a cognitive scale based on the Revised Hasegawa Dementia Scale at weeks 8, 12 and 16. Their scores climbed the longer they took it. Four weeks after stopping, the scores fell again. Lab tests showed no adverse effects. The lead author worked for Hokuto Corporation, a mushroom grower.
 
 ## The 49-week Alzheimer's pilot
 
@@ -27,7 +27,7 @@ The lion's mane group scored significantly higher than placebo on a cognitive sc
 
 ## Mood and sleep trials
 
-[Nagano and colleagues](https://pubmed.ncbi.nlm.nih.gov/20834180/) gave 30 Japanese women cookies with or without lion's mane for 4 weeks. Depression scores (CES-D) and a general-complaints index dropped significantly in the lion's mane group compared with their own starting point, and two items on that index scored lower than in the placebo group.
+[Nagano and colleagues](https://pubmed.ncbi.nlm.nih.gov/20834180/) gave 30 Japanese women cookies with or without lion's mane for 4 weeks. Depression scores (CES-D) and a general-complaints index dropped significantly in the lion's mane group compared with their own starting point. Two items on that index scored lower than in the placebo group.
 
 [Vigna and colleagues](https://pubmed.ncbi.nlm.nih.gov/31118969/) in Milan enrolled 77 adults with overweight or obesity who also reported low mood, poor sleep or binge eating. All followed a low-calorie diet. The 40 in the supplement group took three capsules a day (1,200 mg mycelium plus 300 mg fruiting body extract) for 8 weeks. Depression, anxiety and sleep-disorder scores fell in that group. The trial wasn't described as placebo-controlled, so we count it as supporting evidence.
 
@@ -37,13 +37,13 @@ Two trials looked at fast effects in younger people.
 
 [Docherty and colleagues](https://pubmed.ncbi.nlm.nih.gov/38004235/) at Northumbria University gave 41 healthy adults aged 18 to 45 either 1.8 g of lion's mane or placebo. Sixty minutes after one dose, the lion's mane group was faster on the Stroop test than it had been before the dose (p = 0.005). The Stroop test measures attention and processing speed. After 28 days, stress scores trended lower (p = 0.051).
 
-[La Monica and colleagues](https://pubmed.ncbi.nlm.nih.gov/38140277/) ran a crossover trial in 40 healthy adults: each person tried 1 g of Nordic-grown lion's mane, a guayusa tea extract and a placebo on separate days. After lion's mane, people attempted more Serial 7s (counting backwards by sevens) at 2 hours than before the dose, N-Back reaction time was quicker at 2 hours than at 1 hour, and Go/No-go reaction time was quicker at 2 hours than before the dose (p ≤ 0.05). People also rated themselves happier within an hour compared with their own pre-dose baseline.
+[La Monica and colleagues](https://pubmed.ncbi.nlm.nih.gov/38140277/) ran a crossover trial in 40 healthy adults: each person tried 1 g of Nordic-grown lion's mane, a guayusa tea extract and a placebo on separate days. After lion's mane, people attempted more Serial 7s (counting backwards by sevens) at 2 hours than before the dose. N-Back reaction time was quicker at 2 hours than at 1 hour. Go/No-go reaction time was quicker at 2 hours than before the dose (p ≤ 0.05). People also rated themselves happier within an hour compared with their own pre-dose baseline.
 
 ## How to read these results
 
-The effects look real across memory scores, attention, mood and sleep. The trials ranged from 30 to 77 people, and the longest ran just under a year. In the 2009 trial, scores were highest at week 16, while people were still taking it.
+The effects look real across memory scores, attention, mood and sleep. The trials ranged from 30 to 77 people. The longest ran just under a year. In the 2009 trial, scores were highest at week 16, while people were still taking it.
 
-The family verdict: a promising new associate with a good record on small jobs. We are keen to see what bigger trials show.
+The family verdict is a promising new associate with a good record on small jobs. We are keen to see what bigger trials show.
 
 ## Dose and preparation used
 
