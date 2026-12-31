@@ -121,8 +121,17 @@ for (const needle of [
   "Jens Heidler",
   "https://www.youtube.com/channel/UCIZpKZH73Xr8udmjGmzp_IA",
   "We earn a commission on some links, at no cost to you. For educational purposes only, not medical advice.",
+  'localStorage.setItem("umami.disabled", "1")',
+  'localStorage.removeItem("umami.disabled")',
+  "newsletter-signup",
+  "Analytics off for this browser",
 ]) {
   if (!home.includes(needle)) fail(`Homepage missing ${needle}`);
+}
+const umamiOffAt = home.indexOf('localStorage.setItem("umami.disabled", "1")');
+const umamiScriptAt = home.indexOf("https://cloud.umami.is/script.js");
+if (umamiOffAt === -1 || umamiScriptAt === -1 || umamiOffAt > umamiScriptAt) {
+  fail("Umami opt-out must run before the tracker script");
 }
 
 const newsletterSource = readFileSync("src/config/newsletter.ts", "utf8");

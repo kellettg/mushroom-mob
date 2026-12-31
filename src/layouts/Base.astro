@@ -75,6 +75,20 @@ const pageTitle =
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={imageUrl} />
     <meta name="twitter:image:alt" content={imageAlt} />
+    <script is:inline>
+      (function () {
+        try {
+          const flag = new URLSearchParams(location.search).get("umami");
+          if (flag === "off") {
+            localStorage.setItem("umami.disabled", "1");
+            window.__umamiNotice = "Analytics off for this browser";
+          } else if (flag === "on") {
+            localStorage.removeItem("umami.disabled");
+            window.__umamiNotice = "Analytics on for this browser";
+          }
+        } catch {}
+      })();
+    </script>
     <script is:inline defer src="https://cloud.umami.is/script.js" data-website-id="e82d4561-373e-4b52-a6ef-88e14d55a733" data-domains="mushroommob.org"></script>
   </head>
   <body>
@@ -89,6 +103,31 @@ const pageTitle =
     </main>
     <Footer photoCredits={photoCredits} />
     <script is:inline>
+      if (window.__umamiNotice) {
+        const toast = document.createElement("div");
+        toast.setAttribute("role", "status");
+        toast.textContent = window.__umamiNotice;
+        toast.style.cssText =
+          "position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);z-index:20;max-width:calc(100% - 2rem);padding:0.45rem 0.8rem;background:#1f3a2c;color:#fff4f7;border:1px solid #4d6b58;font:500 0.9rem/1.4 Jost,sans-serif;";
+        document.body.appendChild(toast);
+        setTimeout(() => toast.remove(), 4000);
+      }
+      const kitAction = /^https:\/\/app\.kit\.com\/forms\/\d+\/subscriptions$/;
+      const signupLocation = (form) => {
+        if (form.closest("article")) return "article";
+        if (location.pathname === "/") return "home";
+        return "footer";
+      };
+      document.addEventListener("submit", (event) => {
+        const form = event.target;
+        if (!(form instanceof HTMLFormElement) || !window.umami) return;
+        const action = form.getAttribute("action") || "";
+        if (!kitAction.test(action) && !form.hasAttribute("data-sv-form")) return;
+        window.umami.track("newsletter-signup", {
+          page: location.pathname,
+          location: signupLocation(form),
+        });
+      });
       document.addEventListener("click", (event) => {
         const link = event.target instanceof Element ? event.target.closest("a") : null;
         if (!link || !window.umami) return;
