@@ -1,6 +1,8 @@
 ---
 title: What three cordyceps trials found
-description: Why the study population and the supplement matter when you compare endurance results.
+description: A cordyceps supplement for exercise depends on the species, the part used, and whether the trial enrolled trained athletes or other participants.
+seoTitle: "Is a cordyceps supplement worth buying for exercise?"
+seoDescription: "Cordyceps trials used Cs-4 mycelium or Cordyceps militaris, and trained cyclists did not gain endurance from Cs-4."
 date: '2026-12-11'
 order: 11
 category: Medicinal Mushrooms
@@ -57,11 +59,33 @@ In family terms, cordyceps has done good work for people who were new to the bus
 
 Ask the brand which species you're getting and which part (fruiting body or mycelium), and look for cordycepin and beta-glucan values on a certificate of analysis with the test method named.
 
+## Trial preparations and current labels
+
+The trials did not all use the same fungus, or the same part of it.
+
+Cs-4, used by [Chen in 2010](https://pubmed.ncbi.nlm.nih.gov/20804368/) and by [Parcell in 2004](https://pubmed.ncbi.nlm.nih.gov/15118196/), is a fermented mycelium product. [Chen's paper](https://pubmed.ncbi.nlm.nih.gov/20804368/) names it as a commercial *Cordyceps sinensis* product. A [Drugs.com monograph for CordyMax Cs-4](https://www.drugs.com/drp/cordymax-cs-4-capsules.html) describes each capsule as 525 mg of mycelia of *Paecilomyces hepiali* Chen Cs-4, a strain isolated from *Cordyceps sinensis*. That monograph lists a direction of two capsules, two or three times a day. We did not confirm a current manufacturer price, so no cost figure is given here.
+
+The *Cordyceps militaris* trials used other preparations. [Hirsch and colleagues](https://pubmed.ncbi.nlm.nih.gov/27408987/) used 4 g a day of a mushroom blend containing *C. militaris*. [Nakamura and colleagues](https://pubmed.ncbi.nlm.nih.gov/38931190/) used a *C. militaris* mycelium extract. [Farzan and Koushkie Jahromi](https://pubmed.ncbi.nlm.nih.gov/42455764/) used 1 g of a standardized *C. militaris* extract.
+
+Two current fruiting-body products are easy to find, and neither was the product in those trials. [Real Mushrooms Organic Cordyceps-M Extract Capsules](https://www.realmushrooms.com/products/organic-cordyceps-extract-capsules) are listed as 120 capsules of cultivated *Cordyceps militaris* fruiting body, with a suggested use of 2 capsules, about 1 gram, a day. [iHerb's supplement facts](https://www.iherb.com/pr/real-mushrooms-cordycep-m-mushroom-extract-powder-120-capsules/112243) for the 120-count bottle list 1,000 mg extract and 80 mg beta-glucans per 2 capsules, at $34.95 on December 31, 2026. [FreshCap's cordyceps capsules](https://freshcap.com/products/cordyceps-capsules) list *Cordyceps militaris* fruiting-body extract, 1,000 mg per 2 capsules, standardized to at least 32% beta-glucans, 120 capsules, at $39.99 on December 31, 2026.
+
+A shopper looking for "cordyceps" can land on Cs-4 mycelium, a *C. militaris* mycelium extract, or a *C. militaris* fruiting-body extract. Those are different preparations. The species name and the part used have to match before a bottle can be compared with a trial.
+
+## Trained athletes and other participants
+
+The clearest split in this set is training status.
+
+[Parcell and colleagues](https://pubmed.ncbi.nlm.nih.gov/15118196/) studied trained male cyclists taking 3 g a day of Cs-4 for 5 weeks. VO2max and time-trial results stayed the same, compared with the study's own control condition as reported in that paper.
+
+The trials that found a change were in other groups. [Chen 2010](https://pubmed.ncbi.nlm.nih.gov/20804368/) enrolled 20 healthy adults aged 50 to 75, not a trained cycling squad, and VO2max did not move. The metabolic threshold rose 10.5% in the Cs-4 group, compared with no significant change on placebo. [Hirsch 2017](https://pubmed.ncbi.nlm.nih.gov/27408987/) enrolled 28 young adults with an average age of 22.7. [Chen 2014](https://pubmed.ncbi.nlm.nih.gov/25251930/) studied 18 men during altitude training, on a blend of rhodiola and cordyceps, so the result is not cordyceps alone. [Nakamura 2024](https://pubmed.ncbi.nlm.nih.gov/38931190/) followed distance runners and measured blood markers, not a race time. [Farzan 2026](https://pubmed.ncbi.nlm.nih.gov/42455764/) enrolled 12 recreationally active young men and measured reaction time and resting oxygen uptake after one dose.
+
+If you already train hard, the cyclist trial is the one that matches that situation, and it found no endurance gain from Cs-4. The threshold and time-to-exhaustion findings come from older adults, young adults, and a blended altitude supplement.
+
 To test it on yourself, run the same workout, like a 20-minute ride or a timed run, for four weeks before starting and four weeks on. Same course, same conditions.
 
 ## What we'd buy
 
-*We earn a commission on the Real Mushrooms link at no cost to you. Product pages checked Dec 10, 2026. Read "Who should skip it or ask first" below before you buy.*
+*We earn a commission on the Real Mushrooms link at no cost to you. Product pages checked December 31, 2026. Read "Who should skip it or ask first" below before you buy.*
 
 Evidence grade for cordyceps: **Promising.** Our two picks follow the label standards from our [iodine test article](/journal/fruiting-body-or-mycelium-on-grain/): fruiting body, a beta-glucan percentage, and third-party testing. None of these products was used in the trials above.
 
@@ -97,3 +121,7 @@ On the bookshelf: [Mycelium Running by Paul Stamets](https://www.amazon.com/dp/1
 4. Nakamura A, et al. Effect of the administration of *Cordyceps militaris* mycelium extract on blood markers for anemia in long-distance runners. Nutrients. 2024;16(12):1835. [https://pubmed.ncbi.nlm.nih.gov/38931190/](https://pubmed.ncbi.nlm.nih.gov/38931190/)
 5. Farzan H, Koushkie Jahromi M. Acute *Cordyceps militaris* supplementation and elevated resting oxygen uptake with faster reaction times: a randomized crossover trial. PLoS One. 2026;21(7):e0351725. [https://pubmed.ncbi.nlm.nih.gov/42455764/](https://pubmed.ncbi.nlm.nih.gov/42455764/)
 6. Parcell AC, et al. *Cordyceps sinensis* (CordyMax Cs-4) supplementation does not improve endurance exercise performance. Int J Sport Nutr Exerc Metab. 2004;14(2):236-42. [https://pubmed.ncbi.nlm.nih.gov/15118196/](https://pubmed.ncbi.nlm.nih.gov/15118196/)
+7. Drugs.com. CordyMax CS-4 capsules. [https://www.drugs.com/drp/cordymax-cs-4-capsules.html](https://www.drugs.com/drp/cordymax-cs-4-capsules.html)
+8. Real Mushrooms. Organic Cordyceps-M Extract Capsules. [https://www.realmushrooms.com/products/organic-cordyceps-extract-capsules](https://www.realmushrooms.com/products/organic-cordyceps-extract-capsules)
+9. FreshCap. Organic Cordyceps Mushroom Supplement Capsules. [https://freshcap.com/products/cordyceps-capsules](https://freshcap.com/products/cordyceps-capsules)
+10. iHerb. Real Mushrooms Cordyceps-M capsules, 120 count. [https://www.iherb.com/pr/real-mushrooms-cordycep-m-mushroom-extract-powder-120-capsules/112243](https://www.iherb.com/pr/real-mushrooms-cordycep-m-mushroom-extract-powder-120-capsules/112243)

@@ -79,4 +79,4 @@ Oysters are a tasty way to add protein, fiber and B vitamins. The research so fa
 
 ## Keep reading
 
-Curious whether lion's mane does anything for the brain? Read [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/). Want to grow the mushrooms you just cooked? Read our guide, [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit/). Swapping mushrooms into a burger instead? Read [Swapping some of your beef for white button mushrooms](/journal/swapping-some-of-your-beef-for-white-button-mushrooms/).
+Curious whether lion's mane does anything for the brain? Read [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/). Want to grow the mushrooms you just cooked? Read our guide, [Which mushroom grow kit suits your kitchen?](/journal/your-first-mushroom-grow-kit/). Swapping mushrooms into a burger instead? Read [Swapping some of your beef for white button mushrooms](/journal/swapping-some-of-your-beef-for-white-button-mushrooms/).

@@ -1,7 +1,8 @@
 ---
-title: How to recognize chanterelles
-description: Safety first. If you think you or someone else ate a wild mushroom that might be toxic, call Poison Control at 1-800-222-1222 right away, even if nobody feels sick yet. How to know a California chanterelle, and how to tell it from the jack-o'-lantern.
-seoDescription: "How to know a California golden chanterelle by its forked ridges, color, and oak habitat, and how to tell it from the toxic jack-o'-lantern."
+title: How to identify chanterelles and their lookalikes
+seoTitle: How to identify chanterelles and their lookalikes
+description: How to identify chanterelles in California, Oregon, and Washington, including Pacific golden, white, and rainbow chanterelles, and how to tell them from lookalikes.
+seoDescription: "How to identify chanterelles in California, Oregon, and Washington, including Pacific golden, white, and rainbow chanterelles, and their lookalikes."
 date: '2026-12-16'
 order: 3
 category: Grow & Forage
@@ -24,6 +25,18 @@ The California golden chanterelle grows on the ground in partnership with coast 
 MykoWeb adds a less welcome detail: it often grows well protected in a thick understory of poison oak. Wear long sleeves.
 
 North of the Golden Gate there's a second gold chanterelle. The Pacific golden chanterelle, *Cantharellus formosus*, grows in moss and duff under Douglas fir, western hemlock and Sitka spruce, from Marin County north along the coast. It's smaller and more slender, its cap is yellowish orange to salmon, and its ridges are often tinged pink. It's the most important commercially picked chanterelle in the Pacific Northwest.
+
+## Chanterelles in Oregon and Washington
+
+Oregon named the Pacific golden chanterelle its state mushroom in 1999, according to the [Oregon Encyclopedia](https://www.oregonencyclopedia.org/articles/mushroomschanterelles/). The same entry lists three true chanterelles that foragers meet in Oregon and the wider Pacific Northwest: *Cantharellus formosus*, the white chanterelle *Cantharellus subalbidus*, and the rainbow chanterelle *Cantharellus roseocanus*.
+
+[Michael Kuo](https://www.mushroomexpert.com/cantharellus_formosus.html) describes *C. formosus* as mycorrhizal with western hemlock and other conifers, fruiting in fall and winter in British Columbia, Oregon, and northern California. The cap is 3 to 10 cm, bright to dull orange-yellow, often with tiny darker scales in dry weather, and the false gills often have a pinkish cast. [MykoWeb](https://www.mykoweb.com/CAF/species/Cantharellus_formosus.html) says it fruits from early fall through mid-winter from Marin County northward. A USDA Forest Service key, excerpted by the [Pacific Northwest Key Council](https://www.svims.ca/council/Chante.htm), puts fruiting from midsummer through late fall under hemlock, Douglas fir, and spruce.
+
+The white chanterelle is the pale one. The USDA key describes *C. subalbidus* as cream to ivory, fruiting in late summer and early fall with Douglas fir and hemlock, in coastal and montane forests of British Columbia, Washington, Oregon, and California. [MykoWeb's California page](https://www.mykoweb.com/CAF/species/Cantharellus_subalbidus.html) describes a whitish to cream cap 5 to 10 cm across, blunt forked ridges, and fruiting from late fall to mid-winter under pines, Douglas fir, and madrone. The Oregon Encyclopedia calls it a creamy white version of the golden chanterelle in similar habitats.
+
+The rainbow chanterelle is the bright one. The USDA key says *C. roseocanus* fruits with Sitka spruce and shore pine on the coast and Engelmann spruce in the mountains, generally from August through October, and that it is confirmed from British Columbia, Washington, and Oregon. [MykoWeb](https://www.mykoweb.com/CAF/species/Cantharellus_roseocanus.html) describes young caps with a pinkish buff bloom and peachy orange to bright orange gill folds, fruiting from fall through mid-winter on the North Coast and in the Sierra Nevada and Cascade Ranges. The Oregon Encyclopedia says it grows with Sitka spruce and shore pine at low elevations and Engelmann spruce at high elevations.
+
+The Oregon Encyclopedia puts the wider Pacific Northwest chanterelle season from late summer to late winter. Coast forests and Cascade elevations do not fruit on the same week, and a dry fall pushes the flush later. Treat the species notes above as the sourced windows, and treat any one calendar date as a guess.
 
 ## Six features to check
 
@@ -51,6 +64,10 @@ It fruits from late fall through midwinter, right in chanterelle season.
 
 You may also meet the false chanterelle, *Hygrophoropsis aurantiaca*, on wood chips in Bay Area parks. It's thin-fleshed and orange, with a fuzzy cap and true gills that fork over and over, and MykoWeb says there's too little local experience to recommend eating it.
 
+In Oregon and Washington the same two lookalikes still matter, with a different local weight. The [University of British Columbia Beaty Museum](https://explore.beatymuseum.ubc.ca/mushroomsup/H_aurantiaca.html) describes the false chanterelle as widespread, with a cap 2 to 9 cm across, thin crowded gills that fork again and again, and a habit on conifer wood, raw humus, and wood chips. True chanterelles have blunt ridges and firm, stringy flesh. The Beaty Museum page says edibility reports conflict, and that anyone who becomes ill after eating false chanterelles should call Poison Control.
+
+The western jack-o'-lantern, *Omphalotus olivascens*, is mostly a California species. The chanterelle guide from [Salish Mushrooms](https://salishmushrooms.com/mushrooms/chanterelles/) calls it rare in the Pacific Northwest, growing in clusters on hardwood stumps and roots, with true gills, and says it causes severe vomiting and diarrhea. Keep the California checks above if you forage in oak woods in southern Oregon. In conifer forest, the false chanterelle is the lookalike you are more likely to meet. Neither one has the blunt, forking ridges of a chanterelle.
+
 ## Learn it with people
 
 The fastest way to get confident is to see chanterelles in the field, and on the identification table, with people who already know them.
@@ -69,6 +86,9 @@ Each of these is on our [Reading List](/reading-list/). Pair a regional guide wi
 - [National Audubon Society Field Guide to North American Mushrooms](https://www.amazon.com/dp/0394519922?tag=mushroommob-20) (affiliate link)
 - [The Mushroom Hunter's Field Guide by Smith and Weber](https://www.amazon.com/dp/0472856103?tag=mushroommob-20) (affiliate link)
 - [The New Savory Wild Mushroom](https://www.amazon.com/dp/0295964804?tag=mushroommob-20) (affiliate link)
+- [Mushrooms of the Pacific Northwest, revised edition](https://www.amazon.com/dp/1643260863?tag=mushroommob-20) (affiliate link)
+- [All That the Rain Promises and More](https://www.amazon.com/dp/0898153883?tag=mushroommob-20) (affiliate link)
+- [Mushrooms of Cascadia by Siegel and Schwarz](https://www.amazon.com/dp/1941624197?tag=mushroommob-20) (affiliate link)
 
 *Disclosure: Amazon links are affiliate links. As an Amazon Associate I earn from qualifying purchases.*
 
@@ -83,6 +103,13 @@ Each of these is on our [Reading List](/reading-list/). Pair a regional guide wi
 7. Sonoma County Mycological Association (SOMA). https://www.sonomamycology.org
 8. Mycological Society of San Francisco (MSSF). https://mssf.org/
 9. North American Mycological Association. Find a club. https://namyco.org/clubs.php
+10. Baer D. Chanterelle Mushrooms. Oregon Encyclopedia. Updated March 13, 2023. https://www.oregonencyclopedia.org/articles/mushroomschanterelles/
+11. Kuo M. *Cantharellus formosus*. MushroomExpert.com. https://www.mushroomexpert.com/cantharellus_formosus.html
+12. Pilz D, Norvell L, Danell E, Molina R. Ecology and Management of Commercially Harvested Chanterelle Mushrooms. USDA Forest Service PNW-GTR-576, 2003. Excerpted by the Pacific Northwest Key Council. https://www.svims.ca/council/Chante.htm
+13. Wood M, Stevens F. *Cantharellus subalbidus*. California Fungi, MykoWeb. https://www.mykoweb.com/CAF/species/Cantharellus_subalbidus.html
+14. Wood M, Stevens F. *Cantharellus roseocanus*. California Fungi, MykoWeb. https://www.mykoweb.com/CAF/species/Cantharellus_roseocanus.html
+15. Beaty Biodiversity Museum, University of British Columbia. *Hygrophoropsis aurantiaca*, false chanterelle. https://explore.beatymuseum.ubc.ca/mushroomsup/H_aurantiaca.html
+16. Salish Mushrooms. Chanterelle mushrooms of the Pacific Northwest. https://salishmushrooms.com/mushrooms/chanterelles/
 
 ## Keep reading
 

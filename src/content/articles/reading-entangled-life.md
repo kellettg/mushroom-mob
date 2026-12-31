@@ -82,4 +82,4 @@ For the next stop, browse our [Reading List](/reading-list/), which includes fie
 
 ## Keep reading
 
-Heading into the woods? Read [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit/), or browse the full [Mushroom Mob Reading List](/reading-list/).
+Heading into the woods? Read [Which mushroom grow kit suits your kitchen?](/journal/your-first-mushroom-grow-kit/), or browse the full [Mushroom Mob Reading List](/reading-list/).

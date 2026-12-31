@@ -75,7 +75,7 @@ Cook them that night (our [seared oyster mushrooms with garlic and onion](/journ
 
 ## Keep reading
 
-New to kits? Start with [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit/). Curious why fruiting wants light? Read [Why your mushrooms grow better with the lights on](/journal/why-your-mushrooms-grow-better-with-the-lights-on/). Ready to cook the first cluster? Try [Seared oyster mushrooms with garlic and onion](/journal/seared-oyster-mushrooms-with-garlic-and-onion/).
+New to kits? Start with [Which mushroom grow kit suits your kitchen?](/journal/your-first-mushroom-grow-kit/). Ready for bags and a pressure cooker? Read [How to choose mushroom grow bags for oyster mushrooms](/journal/how-to-choose-mushroom-grow-bags-for-oyster-mushrooms/). Curious why fruiting wants light? Read [Why your mushrooms grow better with the lights on](/journal/why-your-mushrooms-grow-better-with-the-lights-on/). Ready to cook the first cluster? Try [Seared oyster mushrooms with garlic and onion](/journal/seared-oyster-mushrooms-with-garlic-and-onion/).
 
 ## Sources
 
