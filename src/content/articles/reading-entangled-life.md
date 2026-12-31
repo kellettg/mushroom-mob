@@ -12,6 +12,8 @@ heroAlt: A cluster of honey fungus mushrooms with tan, scaly caps and sturdy ste
 
 Merlin Sheldrake's *Entangled Life* (2020), winner of the 2021 Royal Society Science Book Prize, introduces readers to fungal networks from the Oregon honey fungus to mycorrhizal tree roots.
 
+Sheldrake is a biologist and writer. [His own biography](https://www.merlinsheldrake.com/about) says he took a Ph.D. in tropical ecology at Cambridge for work on underground fungal networks in Panama, where he was a predoctoral fellow of the Smithsonian Tropical Research Institute. The book grew out of that research. The prologue's root-sniffing scene is set in the same forests. He later presented the giant-screen documentary *Fungi: Web of Life*. *Entangled Life* is the book version of that same subject, written for readers who have never followed a root through the soil.
+
 
 
 A note on how this guide was put together: it draws on the publisher's free sample of the prologue and introduction, the full chapter list, published reviews, and later ecology research. We haven't read the book cover to cover for this piece, so we stick to what those sources show and say where the science has moved since.
@@ -81,6 +83,7 @@ For the next stop, browse our [Reading List](/reading-list/), which includes fie
 4. Szalai J. Whether You're Making a Meal or Cleaning an Oil Spill, There's a Fungus for That. The New York Times. May 27, 2020.
 5. Karst J, et al. Review of common mycorrhizal network claims in forests. Nat Ecol Evol. 2023. https://pubmed.ncbi.nlm.nih.gov/36782032/
 6. The Mushroom Mob Reading List. /reading-list
+7. Sheldrake M. About Merlin. https://www.merlinsheldrake.com/about
 
 ## Keep reading
 
