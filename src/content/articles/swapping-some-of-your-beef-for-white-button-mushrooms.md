@@ -41,7 +41,7 @@ A follow-up paper on the same 32 people looked at digestion ([Hess et al., 2018]
 
 ## Mushroom and beef blended burgers
 
-This recipe is adapted from Lan Lam's Mushroom-Beef Blended Burgers at America's Test Kitchen (June 5, 2023). Her method turns the mushrooms into a paste and removes some of their water, so the patties hold together and stay juicy. The studies above replaced meat entirely, and this burger replaces part of it.
+This recipe is adapted from Lan Lam's Mushroom-Beef Blended Burgers at America's Test Kitchen (June 5, 2023). Her method turns the mushrooms into a paste and removes some of their water, so the patties hold together and stay juicy. The studies above replaced meat entirely. This burger replaces part of it.
 
 Makes 4 burgers. About 35 minutes, plus 20 minutes to cool the mushrooms.
 

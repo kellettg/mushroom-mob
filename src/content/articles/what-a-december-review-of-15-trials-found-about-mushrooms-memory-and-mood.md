@@ -1,7 +1,7 @@
 ---
-title: What a December review of 15 trials found about mushrooms, memory and mood
+title: Review of 15 mushroom trials on memory and mood
 seoTitle: "Review of 15 mushroom trials on memory and mood"
-description: A December 16, 2026 review in Nutrients pooled 15 randomized trials of lion's mane, reishi and cordyceps. The clearest cognitive results came from lion's mane in older adults, and the mushrooms were well tolerated.
+description: A December 16, 2026 review in Nutrients pooled 15 randomized trials of lion's mane, reishi and cordyceps. The clearest cognitive results came from lion's mane in older adults. The mushrooms were well tolerated.
 seoDescription: "A December 16, 2026 Nutrients review pooled 15 trials. Lion's mane in older adults had the clearest cognitive results, and the mushrooms were well tolerated."
 date: '2026-12-25'
 order: -8

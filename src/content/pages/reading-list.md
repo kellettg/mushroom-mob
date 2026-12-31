@@ -12,6 +12,6 @@ These are the books we'd hand you if you walked into the house and said you want
 
 For a reader's guide to Merlin Sheldrake's Entangled Life, start with our journal piece [Reading Entangled Life by Merlin Sheldrake](/journal/reading-entangled-life/).
 
-If you want to grow mushrooms at home, start with [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit/). After a kit, [grow oyster mushrooms in a five-gallon bucket](/journal/grow-oyster-mushrooms-in-a-five-gallon-bucket/), [grow shiitake on logs](/journal/growing-shiitake-on-logs/), or [grow wine caps in a bed of wood chips](/journal/grow-wine-caps-in-a-bed-of-wood-chips/). For the human trials behind lion's mane, reishi, cordyceps, and turkey tail, start with [what the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/).
+If you want to grow mushrooms at home, start with [Which mushroom grow kit suits your kitchen?](/journal/your-first-mushroom-grow-kit/). After a kit, [grow oyster mushrooms in a five-gallon bucket](/journal/grow-oyster-mushrooms-in-a-five-gallon-bucket/), [grow shiitake on logs](/journal/growing-shiitake-on-logs/), or [grow wine caps in a bed of wood chips](/journal/grow-wine-caps-in-a-bed-of-wood-chips/). For the human trials behind lion's mane, reishi, cordyceps, and turkey tail, start with [what the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/).
 
 *As an Amazon Associate I earn from qualifying purchases.*

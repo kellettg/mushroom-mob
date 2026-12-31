@@ -1,5 +1,5 @@
 ---
-title: The little Florida mushroom that makes psilocybin and amatoxins
+title: Florida mushroom with psilocybin and amatoxins
 seoTitle: "Florida mushroom with psilocybin and amatoxins"
 description: "Galerina indica, a moss-dwelling mushroom from Florida wetlands, makes psilocybin, psilocin, and amatoxins. Why blue bruising is a poor safety test for an unknown wild mushroom."
 seoDescription: "Galerina indica, a moss-dwelling mushroom from Florida wetlands, makes psilocybin, psilocin, and amatoxins. Why blue bruising is a poor safety test."
@@ -16,7 +16,7 @@ heroAlt: Small orange-brown funeral bells (Galerina marginata) growing from a mo
 
 ## A mushroom that bruised blue and still carried amatoxins
 
-*Galerina indica* makes psilocybin and psilocin, and it also makes amatoxins, the poisons behind most fatal mushroom poisonings. Andrew Kunik and colleagues at the University of Florida reported that combination in Current Biology on November 11, 2026 ([Kunik et al., 2026](https://www.cell.com/current-biology/fulltext/S0960-9822(26)01428-4)). Until this paper, those two families of compounds had been found in separate mushroom groups.
+*Galerina indica* makes psilocybin and psilocin. It also makes amatoxins, the poisons behind most fatal mushroom poisonings. Andrew Kunik and colleagues at the University of Florida reported that combination in Current Biology on November 11, 2026 ([Kunik et al., 2026](https://www.cell.com/current-biology/fulltext/S0960-9822(26)01428-4)). Until this paper, those two families of compounds had been found in separate mushroom groups.
 
 The team calls *Galerina indica* the "dark magic mushroom." The Florida specimens grew out of moss-covered palm trunks in forested wetlands. The authors show that the blueing reaction, a color change people often treat as a clue that a mushroom makes psilocybin, can accompany amatoxins in *Galerina indica*.
 
@@ -38,7 +38,7 @@ All five genes of the Psi cluster, the usual set behind psilocybin production, w
 
 The authors warn against reading a blue bruise as proof that an unknown mushroom is free of amatoxins. Blueing can help tell apart well-known cultivated species with a long history of human use, such as *Psilocybe cubensis*. In *Galerina indica*, the same color change showed up alongside amatoxins.
 
-Funeral bells (*Galerina marginata*) are the better-known deadly members of this genus, and they make amatoxins without making psilocybin. Death caps (*Amanita phalloides*) carry amatoxins too. Our guide [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/) covers how those poisonings unfold, including the delay of 6 to 24 hours before stomach symptoms start.
+Funeral bells (*Galerina marginata*) are the better-known deadly members of this genus. They make amatoxins without making psilocybin. Death caps (*Amanita phalloides*) carry amatoxins too. Our guide [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/) covers how those poisonings unfold, including the delay of 6 to 24 hours before stomach symptoms start.
 
 Never eat a wild mushroom unless an expert has confirmed what it is. If you think you or someone else ate a wild mushroom that might be toxic, call Poison Control at 1-800-222-1222 right away, even if nobody feels sick yet.
 

@@ -14,7 +14,7 @@ heroAlt: Orange Cordyceps militaris fruiting bodies
 
 **Evidence rating: Promising.** A few small placebo-controlled trials found measurable gains in exercise threshold, VO2max, time to exhaustion or blood markers, in older adults, young adults, distance runners and men training at altitude.
 
-Cordyceps tubs promise better oxygen use. VO2max, the most oxygen your body can use at full effort, is hard to move once you're fit, so we went looking for trials where something on the treadmill or in the blood shifted. Here they are, with sizes and numbers as published.
+Cordyceps tubs promise better oxygen use. VO2max, the most oxygen your body can use at full effort, is hard to move once you're fit. The trials below are the ones where something on the treadmill or in the blood shifted. Sizes and numbers are as published.
 
 ![Orange club-shaped fruiting bodies of Cordyceps militaris rising from moss and leaf litter on a forest floor.](/images/journal/what-three-cordyceps-trials-found/cordyceps-militaris-in-forest-litter.jpg)
 
@@ -67,7 +67,7 @@ Cs-4, used by [Chen in 2010](https://pubmed.ncbi.nlm.nih.gov/20804368/) and by [
 
 The *Cordyceps militaris* trials used other preparations. [Hirsch and colleagues](https://pubmed.ncbi.nlm.nih.gov/27408987/) used 4 g a day of a mushroom blend containing *C. militaris*. [Nakamura and colleagues](https://pubmed.ncbi.nlm.nih.gov/38931190/) used a *C. militaris* mycelium extract. [Farzan and Koushkie Jahromi](https://pubmed.ncbi.nlm.nih.gov/42455764/) used 1 g of a standardized *C. militaris* extract.
 
-Two current fruiting-body products are easy to find, and neither was the product in those trials. [Real Mushrooms Organic Cordyceps-M Extract Capsules](https://www.realmushrooms.com/products/organic-cordyceps-extract-capsules) are listed as 120 capsules of cultivated *Cordyceps militaris* fruiting body, with a suggested use of 2 capsules, about 1 gram, a day. [iHerb's supplement facts](https://www.iherb.com/pr/real-mushrooms-cordycep-m-mushroom-extract-powder-120-capsules/112243) for the 120-count bottle list 1,000 mg extract and 80 mg beta-glucans per 2 capsules, at $34.95 on December 31, 2026. [FreshCap's cordyceps capsules](https://freshcap.com/products/cordyceps-capsules) list *Cordyceps militaris* fruiting-body extract, 1,000 mg per 2 capsules, standardized to at least 32% beta-glucans, 120 capsules, at $39.99 on December 31, 2026.
+Two current fruiting-body products are easy to find. Neither was the product in those trials. [Real Mushrooms Organic Cordyceps-M Extract Capsules](https://www.realmushrooms.com/products/organic-cordyceps-extract-capsules) are listed as 120 capsules of cultivated *Cordyceps militaris* fruiting body, with a suggested use of 2 capsules, about 1 gram, a day. [iHerb's supplement facts](https://www.iherb.com/pr/real-mushrooms-cordycep-m-mushroom-extract-powder-120-capsules/112243) for the 120-count bottle list 1,000 mg extract and 80 mg beta-glucans per 2 capsules, at $34.95 on December 31, 2026. [FreshCap's cordyceps capsules](https://freshcap.com/products/cordyceps-capsules) list *Cordyceps militaris* fruiting-body extract, 1,000 mg per 2 capsules, standardized to at least 32% beta-glucans, 120 capsules, at $39.99 on December 31, 2026.
 
 A shopper looking for "cordyceps" can land on Cs-4 mycelium, a *C. militaris* mycelium extract, or a *C. militaris* fruiting-body extract. Those are different preparations. The species name and the part used have to match before a bottle can be compared with a trial.
 
@@ -79,7 +79,7 @@ The clearest split in this set is training status.
 
 The trials that found a change were in other groups. [Chen 2010](https://pubmed.ncbi.nlm.nih.gov/20804368/) enrolled 20 healthy adults aged 50 to 75, not a trained cycling squad, and VO2max did not move. The metabolic threshold rose 10.5% in the Cs-4 group, compared with no significant change on placebo. [Hirsch 2017](https://pubmed.ncbi.nlm.nih.gov/27408987/) enrolled 28 young adults with an average age of 22.7. [Chen 2014](https://pubmed.ncbi.nlm.nih.gov/25251930/) studied 18 men during altitude training, on a blend of rhodiola and cordyceps, so the result is not cordyceps alone. [Nakamura 2024](https://pubmed.ncbi.nlm.nih.gov/38931190/) followed distance runners and measured blood markers, not a race time. [Farzan 2026](https://pubmed.ncbi.nlm.nih.gov/42455764/) enrolled 12 recreationally active young men and measured reaction time and resting oxygen uptake after one dose.
 
-If you already train hard, the cyclist trial is the one that matches that situation, and it found no endurance gain from Cs-4. The threshold and time-to-exhaustion findings come from older adults, young adults, and a blended altitude supplement.
+If you already train hard, the cyclist trial is the one that matches that situation. It found no endurance gain from Cs-4. The threshold and time-to-exhaustion findings come from older adults, young adults, and a blended altitude supplement.
 
 To test it on yourself, run the same workout, like a 20-minute ride or a timed run, for four weeks before starting and four weeks on. Same course, same conditions.
 

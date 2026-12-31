@@ -12,7 +12,7 @@ heroAlt: Sliced white button mushrooms (Agaricus bisporus) on a cutting board, w
 
 *Sliced white button mushrooms (Agaricus bisporus), with the gills showing. Brooke Ottley, CC BY 3.0.*
 
-Mushrooms are one of the few foods that can make vitamin D, and they do it the way our skin does, with ultraviolet light. [In a 2015 study, Paul Urbain and colleagues](https://doi.org/10.1021/acs.jafc.5b02945) left sliced white button mushrooms (*Agaricus bisporus*) in the sun. After just 15 minutes, the vitamin D2 content had climbed to the equivalent of 17.6 μg, or 704 IU, per 100 g of fresh mushrooms, which the authors compared to levels in Atlantic salmon.
+Mushrooms are one of the few foods that can make vitamin D. They do it the way our skin does, with ultraviolet light. [In a 2015 study, Paul Urbain and colleagues](https://doi.org/10.1021/acs.jafc.5b02945) left sliced white button mushrooms (*Agaricus bisporus*) in the sun. After just 15 minutes, the vitamin D2 content had climbed to the equivalent of 17.6 μg, or 704 IU, per 100 g of fresh mushrooms, which the authors compared to levels in Atlantic salmon.
 
 ## How a mushroom makes vitamin D2
 
@@ -66,7 +66,7 @@ So the clearest finding across these trials is that vitamin D2 from UV-exposed m
 
 To grow your own oyster or lion's mane mushrooms and set them in the sun, [Mushroom Grow Kit Co.](https://www.mushroomgrowkitco.com/MUSHMOB) sells beginner kits, and code MUSHMOB takes 10% off. It's listed on [The Family Offerings](/offerings/). We earn a commission on that link at no cost to you.
 
-If you're being treated for low vitamin D, ask your clinician before counting on mushrooms to cover it. This is kitchen and research reporting, and it is not medical advice.
+If you're being treated for low vitamin D, ask your clinician before counting on mushrooms to cover it. This is kitchen and research reporting. It is not medical advice.
 
 ## Sources
 

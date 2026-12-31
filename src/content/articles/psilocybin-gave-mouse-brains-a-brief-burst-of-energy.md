@@ -12,7 +12,7 @@ heroAlt: Golden-brown Psilocybe cubensis mushrooms growing in green grass.
 
 *Psilocybe cubensis, a psilocybin mushroom, in Jalisco, Mexico. Alan Rockefeller, CC BY.*
 
-One day after a single dose of psilocybin, three enzymes that mitochondria use to make energy were 30% to 37% more active in the prefrontal cortex of mice than in control mice. By 72 hours, the researchers found no difference between the groups. Darshana Kapri and colleagues at Columbia University and McGill University published the [mouse study in the Journal of Psychopharmacology](https://journals.sagepub.com/doi/10.1177/02698811261506056) on December 4, 2026. It included only mice, and the team didn't report adverse effects. They wrote that they didn't monitor heart or body-temperature responses.
+One day after a single dose of psilocybin, three enzymes that mitochondria use to make energy were 30% to 37% more active in the prefrontal cortex of mice than in control mice. By 72 hours, the researchers found no difference between the groups. Darshana Kapri and colleagues at Columbia University and McGill University published the [mouse study in the Journal of Psychopharmacology](https://journals.sagepub.com/doi/10.1177/02698811261506056) on December 4, 2026. It included only mice. The team didn't report adverse effects. They wrote that they didn't monitor heart or body-temperature responses.
 
 ## Higher at 24 hours, gone by 72 hours
 
@@ -34,7 +34,7 @@ At 24 hours, GDF15 in the blood was 36% higher in the psilocybin mice than in th
 
 Most GDF15 comes from outside the brain. The researchers didn't collect other organs, so they don't know which one produced it. They suspect the rise in the blood and the changes in the brain were two parallel responses.
 
-People may respond differently. In a UCSF pilot with 9 people who had Parkinson's disease, described in [Inflammation markers stayed lower a month after psilocybin in Parkinson's](/journal/inflammation-markers-stayed-lower-a-month-after-psilocybin-in-parkinsons/), GDF15 was significantly lower one day after psilocybin than at the participants' own baseline. That pilot had no control group.
+People may respond differently. In a UCSF pilot with 9 people who had Parkinson's disease, described in [Inflammation markers after psilocybin in Parkinson's](/journal/inflammation-markers-stayed-lower-a-month-after-psilocybin-in-parkinsons/), GDF15 was significantly lower one day after psilocybin than at the participants' own baseline. That pilot had no control group.
 
 ## Different brain cells shifted their gene activity
 
@@ -64,12 +64,12 @@ This article is for education and isn't medical advice.
 
 - [Can psilocybin reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window/)
 - [The promising lab study behind the viral psilocin post](/journal/the-promising-lab-study-behind-the-viral-psilocin-post/)
-- [Inflammation markers stayed lower a month after psilocybin in Parkinson's](/journal/inflammation-markers-stayed-lower-a-month-after-psilocybin-in-parkinsons/)
+- [Inflammation markers after psilocybin in Parkinson's](/journal/inflammation-markers-stayed-lower-a-month-after-psilocybin-in-parkinsons/)
 
-If you grow culinary mushrooms at home, start with [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit/). For lion's mane sold as a supplement, read [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/).
+If you grow culinary mushrooms at home, start with [Which mushroom grow kit suits your kitchen?](/journal/your-first-mushroom-grow-kit/). For lion's mane sold as a supplement, read [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/).
 
 ## Sources
 
 1. Kapri D, et al. Psilocybin transiently recalibrates medial prefrontal cortex mitochondrial biology and induces plasma GDF15 in mice. Journal of Psychopharmacology. Published online December 4, 2026. [https://doi.org/10.1177/02698811261506056](https://doi.org/10.1177/02698811261506056)
 2. Mushroom Mob. [Can psilocybin reopen a learning window?](https://mushroommob.org/journal/can-psilocybin-reopen-a-learning-window/)
-3. Mushroom Mob. [Inflammation markers stayed lower a month after psilocybin in Parkinson's](https://mushroommob.org/journal/inflammation-markers-stayed-lower-a-month-after-psilocybin-in-parkinsons/)
+3. Mushroom Mob. [Inflammation markers after psilocybin in Parkinson's](https://mushroommob.org/journal/inflammation-markers-stayed-lower-a-month-after-psilocybin-in-parkinsons/)

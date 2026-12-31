@@ -1,8 +1,8 @@
 ---
-title: Beta-glucans on the mushroom label and what the percentage tells you
+title: Beta-glucans on the mushroom label
 seoTitle: "Beta-glucans on the mushroom label"
-description: Whole mushrooms tested by McCleary and Draga ran from about 6% to 74% beta-glucan, while several capsule products sold as mushrooms came in under 5%. Here's how to read that number on a label.
-seoDescription: "Whole mushrooms ran from about 6% to 74% beta-glucan, while several capsule products sold as mushrooms came in under 5%. Here's how to read that label."
+description: Whole mushrooms tested by McCleary and Draga ran from about 6% to 74% beta-glucan, while several capsule products sold as mushrooms came in under 5%. How to read that number on a label.
+seoDescription: "Whole mushrooms ran from about 6% to 74% beta-glucan, while several capsule products sold as mushrooms came in under 5%. How to read that label."
 date: '2026-12-25'
 order: -9
 category: Medicinal Mushrooms

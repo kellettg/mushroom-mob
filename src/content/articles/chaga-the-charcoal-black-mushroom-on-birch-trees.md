@@ -23,7 +23,7 @@ The black lump is the sterile stage of a fungus called *Inonotus obliquus*. It c
 
 ## Chaga and a birch burl
 
-A birch burl is a swelling of the tree's own wood. Chaga is a fungal mass that pushes out through the bark. [Michael Kuo](https://www.mushroomexpert.com/inonotus_obliquus.html) describes chaga as a black, crusty lump, broken into charcoal-like cubes, with orange-brown flesh where the inside shows. The [Maine Forest Service chaga fact sheet](https://www.maine.gov/dacf/mfs/forest_health/documents/Chaga_Cinder%20Conk_MFS_FactSheet.pdf) shows a cut birch with chaga beside stained, decaying wood, and a nearby burl with no sign of that decay. A USDA Forest Service hazard-tree guide for Oregon and Washington describes burls as abnormal swellings of stems and branches, usually made of undecayed wood, and notes that a mossy burl high in a tree can look like a conk until someone checks it.
+A birch burl is a swelling of the tree's own wood. Chaga is a fungal mass that pushes out through the bark. [Michael Kuo](https://www.mushroomexpert.com/inonotus_obliquus.html) describes chaga as a black, crusty lump, broken into charcoal-like cubes, with orange-brown flesh where the inside shows. The [Maine Forest Service chaga fact sheet](https://www.maine.gov/dacf/mfs/forest_health/documents/Chaga_Cinder%20Conk_MFS_FactSheet.pdf) shows a cut birch with chaga beside stained, decaying wood, and a nearby burl with no sign of that decay. A USDA Forest Service hazard-tree guide for Oregon and Washington describes burls as abnormal swellings of stems and branches, usually made of undecayed wood. It notes that a mossy burl high in a tree can look like a conk until someone checks it.
 
 Look at the surface first. Bark that continues over a rounded swelling points to a burl. A black, cracked crust that interrupts the bark points to chaga. Do not cut a tree open to settle the question. If the growth is high, mossy, or hard to see from the ground, leave it.
 
@@ -37,7 +37,7 @@ People in Northern Europe, especially Russia, Poland and the Baltic countries, r
 
 [A 2015 study by Glamočlija and colleagues](https://pubmed.ncbi.nlm.nih.gov/25576897/) analyzed chaga from Finland, Russia and Thailand. They found gallic, protocatechuic and p-hydroxybenzoic acids in every sample, and oxalic acid as the main organic acid. The extracts showed strong antioxidant and antimicrobial activity. They also interfered with quorum sensing, the chemical signaling bacteria use to coordinate, in *Pseudomonas aeruginosa*. All of that was in the lab.
 
-Chaga's chemistry also ties it to its host tree. Birch bark is loaded with betulin. When [researchers sequenced the chaga genome in 2025](https://pubmed.ncbi.nlm.nih.gov/40594539/), they found that chaga had evolved its own route to making betulin, and that a whole-genome duplication about 1.3 million years ago gave it an unusually rich terpene chemistry. Their explanation is co-evolution: birches built up high betulin in their bark 4 to 8 million years ago, and the fungus kept pace.
+Chaga's chemistry also ties it to its host tree. Birch bark is loaded with betulin. When [Safronov and colleagues sequenced the chaga genome in 2025](https://pubmed.ncbi.nlm.nih.gov/40594539/), they found that chaga had evolved its own route to making betulin. A whole-genome duplication about 1.3 million years ago gave it an unusually rich terpene chemistry. Their explanation is co-evolution: birches built up high betulin in their bark 4 to 8 million years ago, and the fungus kept pace.
 
 ## In a dish
 

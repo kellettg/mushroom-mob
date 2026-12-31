@@ -1,5 +1,5 @@
 ---
-title: Inflammation markers stayed lower a month after psilocybin in Parkinson's
+title: Inflammation markers after psilocybin in Parkinson's
 seoTitle: "Parkinson's inflammation after psilocybin"
 description: "In 9 people with Parkinson's and mood symptoms, a blood inflammation index stayed significantly lower than each person's own baseline for 30 days after psilocybin. The pilot had no control group."
 seoDescription: "In 9 people with Parkinson's and mood symptoms, an inflammation index stayed lower than each person's baseline for 30 days after psilocybin."

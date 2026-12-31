@@ -10,4 +10,4 @@ coverAlt: 'Fantastic Fungi: How Mushrooms Can Heal, Shift Consciousness, and Sav
 order: 11
 ---
 
-Stamets edited this 2019 companion to Louie Schwartzberg's film of the same name, and he wrote the introduction. The book collects short essays and interviews from Michael Pollan, Andrew Weil, Eugenia Bone, Suzanne Simard, Roland Griffiths and others, set alongside more than 400 photographs from the film. It is a picture-led survey of fungi in forests, medicine and culture.
+Stamets edited this 2019 companion to Louie Schwartzberg's film of the same name. He wrote the introduction. The book collects short essays and interviews from Michael Pollan, Andrew Weil, Eugenia Bone, Suzanne Simard, Roland Griffiths and others, set alongside more than 400 photographs from the film. It is a picture-led survey of fungi in forests, medicine and culture.

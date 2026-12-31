@@ -45,7 +45,7 @@ This recipe is adapted from ["Wild Mushroom Risotto" by Ina Garten](https://www.
 
 ## A quick kitchen note
 
-Dried morels are always thoroughly cooked in this pot (first steeped in boiling water, then sauteed, then simmered for half an hour), which is right in line with our [morel foraging and cooking safety guide](/journal/hunting-morels-and-cooking-them-right/). If you're making this on a weeknight without pancetta, swap in a tablespoon of olive oil and a pinch of fresh thyme leaves with the shallots; the saffron and morel broth carry plenty of richness on their own.
+Dried morels are always thoroughly cooked in this pot (first steeped in boiling water, then sauteed, then simmered for half an hour), which is right in line with our [morel foraging and cooking safety guide](/journal/hunting-morels-and-cooking-them-right/). If you're making this on a weeknight without pancetta, swap in a tablespoon of olive oil and a pinch of fresh thyme leaves with the shallots. The saffron and morel broth carry the pot on their own.
 
 ## Keep reading
 

@@ -13,7 +13,7 @@ heroAlt: A cluster of cultivated king oyster mushrooms with thick white stems an
 
 **Evidence rating: Promising.** Adults with metabolic disorders who ate a 6 g king oyster mushroom snack every day for three months saw their fasting blood sugar drop by about 11 mg/dL. In the group that got the same nutrition counseling without the snack, fasting blood sugar rose by 3 mg/dL. Nobody in the 100-person trial reported side effects. For educational purposes only. Nothing here is medical advice.
 
-King oyster (*Pleurotus eryngii*) is the mushroom with the fat white stem and the small brown cap. Cooks like it because the stem stays firm and meaty in a hot pan. A research group in Athens wanted to know what it does after you eat it, and they've now published three human studies on that question.
+King oyster (*Pleurotus eryngii*) is the mushroom with the fat white stem and the small brown cap. Cooks like it because the stem stays firm and meaty in a hot pan. A research group in Athens wanted to know what it does after you eat it. They've now published three human studies on that question.
 
 ## Three months of a 6 g king oyster snack
 
@@ -52,7 +52,7 @@ After the king oyster breakfast, the rise in three amino acids (phenylalanine, t
 
 ## Why beta-glucans come up so often
 
-Beta-glucans are the fibers in a mushroom's cell walls. In a 2016 lab analysis, dried king oyster measured 37.1% beta-glucan by weight, which is near the top of the edible mushrooms tested. You can see how it compares with other species in [Beta-glucans on the mushroom label and what the percentage tells you](/journal/beta-glucans-on-the-mushroom-label/).
+Beta-glucans are the fibers in a mushroom's cell walls. In a 2016 lab analysis, dried king oyster measured 37.1% beta-glucan by weight, which is near the top of the edible mushrooms tested. You can see how it compares with other species in [Beta-glucans on the mushroom label](/journal/beta-glucans-on-the-mushroom-label/).
 
 The vitamin D2 in the three-month snack came from the UV-B lamps. Our guide to [mushrooms and vitamin D from sunlight or UV lamps](/journal/mushrooms-vitamin-d-from-sunlight-or-uv-lamps/) explains how that works.
 
@@ -68,7 +68,7 @@ For educational purposes only. Nothing here is medical advice.
 
 ## Keep reading
 
-See how king oyster compares on the label in [Beta-glucans on the mushroom label and what the percentage tells you](/journal/beta-glucans-on-the-mushroom-label/). The UV-B step is explained in [Mushrooms and vitamin D from sunlight or UV lamps](/journal/mushrooms-vitamin-d-from-sunlight-or-uv-lamps/). For a kitchen swap with white buttons, read [Swapping some of your beef for white button mushrooms](/journal/swapping-some-of-your-beef-for-white-button-mushrooms/).
+See how king oyster compares on the label in [Beta-glucans on the mushroom label](/journal/beta-glucans-on-the-mushroom-label/). The UV-B step is explained in [Mushrooms and vitamin D from sunlight or UV lamps](/journal/mushrooms-vitamin-d-from-sunlight-or-uv-lamps/). For a kitchen swap with white buttons, read [Swapping some of your beef for white button mushrooms](/journal/swapping-some-of-your-beef-for-white-button-mushrooms/).
 
 ## Sources
 

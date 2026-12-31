@@ -13,9 +13,9 @@ heroAlt: Two death cap mushrooms on a mossy forest floor, a young one with a rou
 
 **Safety first.** If you think you or someone else ate a wild mushroom that might be toxic, call Poison Control at 1-800-222-1222 right away, even if nobody feels sick yet. Don't wait for symptoms.
 
-December is prime death cap season in California. After the fall rains, the pale green caps of *Amanita phalloides* push up under coast live oaks, and they look, to a hungry beginner, a lot like a mushroom you'd happily cook. That's the trouble with this species. It looks harmless, and it is responsible for most deaths from foraged mushrooms worldwide.
+December is prime death cap season in California. After the fall rains, the pale green caps of *Amanita phalloides* push up under coast live oaks. To a hungry beginner they look a lot like a mushroom you'd happily cook. That's the trouble with this species. It looks harmless. It is responsible for most deaths from foraged mushrooms worldwide.
 
-This guide is the first in our Grow & Forage safety arc. Before we get to chanterelles, porcini and the other mushrooms people go looking for, it helps to know the one that can kill you.
+This guide is the first in our Grow & Forage safety arc. Before chanterelles, porcini and the other mushrooms people go looking for, it helps to know the one that can kill you.
 
 ## What happened in December 2016
 
@@ -45,7 +45,7 @@ The CDC notes that patients seen early may be sent home, only to come back later
 
 [MykoWeb](https://www.mykoweb.com/CAF/species/Amanita_phalloides.html) describes the death cap as common from early fall to mid-winter, often under coast live oak. The cap is usually greenish, olive or yellowish, though color varies. Under the cap the gills are white, and the stem usually has a skirt (a ring) partway up.
 
-The feature experts care about most is at the bottom. The base of the stem sits in a thin, white, sac-like cup called a volva, and that cup is often buried underground. Poison Control makes the same point: mushroom experts inspect the base of the stalk below the soil line, which is why a mushroom cut off at ground level can hide the very part that gives it away. If you pick a wild mushroom to show an identifier, dig it up whole, base and all.
+The feature experts care about most is at the bottom. The base of the stem sits in a thin, white, sac-like cup called a volva. That cup is often buried underground. Poison Control makes the same point: mushroom experts inspect the base of the stalk below the soil line, which is why a mushroom cut off at ground level can hide the very part that gives it away. If you pick a wild mushroom to show an identifier, dig it up whole, base and all.
 
 In spring, a pale look-alike shows up. *Amanita ocreata*, the destroying angel, carries the same kind of amatoxins. MykoWeb notes it as a spring species, so the danger doesn't end when winter does.
 
@@ -90,4 +90,4 @@ Each of these is on our [Reading List](/reading-list/). For a reader's guide to 
 
 ## Keep reading
 
-Prefer to grow your mushrooms where you know exactly what they are? Read [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit/). Curious about the research on psychoactive mushrooms? The brain studies are in [Can psilocybin reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window/), and the depression trials are in [What the psilocybin trials found about depression](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show/). A Florida Galerina that makes both psilocybin and amatoxins is in [The little Florida mushroom that makes psilocybin and amatoxins](/journal/the-little-florida-mushroom-that-makes-psilocybin-and-amatoxins/).
+Prefer to grow your mushrooms where you know exactly what they are? Read [Which mushroom grow kit suits your kitchen?](/journal/your-first-mushroom-grow-kit/). Curious about the research on psychoactive mushrooms? The brain studies are in [Can psilocybin reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window/). The depression trials are in [What the psilocybin trials found about depression](/journal/mind-expanding-mushrooms-and-depression-what-the-trials-show/). A Florida Galerina that makes both psilocybin and amatoxins is in [Florida mushroom with psilocybin and amatoxins](/journal/the-little-florida-mushroom-that-makes-psilocybin-and-amatoxins/).

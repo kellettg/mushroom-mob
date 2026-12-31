@@ -1,5 +1,5 @@
 ---
-title: What the studies found about reishi, sleep and fatigue, plus a liver caution
+title: Reishi, sleep, fatigue, and a liver caution
 seoTitle: "Reishi, sleep, fatigue, and a liver caution"
 description: Small human trials found better fatigue scores, well-being and fitness measures with reishi, and sleep is the next thing to test in people. We also cover a liver caution.
 seoDescription: "Small human trials found better fatigue, well-being, and fitness scores with reishi. Sleep still needs a human test, and there is a liver caution."
@@ -16,7 +16,7 @@ heroAlt: Glossy red and orange reishi mushroom on pine needles
 
 Reishi, also called lingzhi, turns up in bedtime teas and "sleep stacks." The sleep idea comes from rat studies and a long tradition: in China, reishi has been used as a calming herb for restlessness and insomnia. Human trials with sleep as the main outcome are still to come.
 
-What reishi does have is a set of small human trials where fatigue, mood or fitness improved, and that is the good news we cover here.
+What reishi does have is a set of small human trials where fatigue, mood or fitness improved.
 
 ## The 2005 neurasthenia trial
 
@@ -42,7 +42,7 @@ Among the 123 who could be assessed, 51.6% of the reishi group (32 of 62) were r
 
 In 2004, doctors in Hong Kong reported a case of liver injury linked to a powdered reishi product ([Yuen, Journal of Hepatology](https://pubmed.ncbi.nlm.nih.gov/15464254/)). In 2007, doctors in Thailand reported a fatal case: fulminant hepatitis after one to two months of reishi powder ([Wanmuang](https://pubmed.ncbi.nlm.nih.gov/17621752/), Journal of the Medical Association of Thailand). Both patients had used traditionally boiled reishi without trouble. The problems began after they switched to powder, and both were taking other medicines.
 
-Two case reports can't tell us how often this happens, and it appears rare. [The NIH's LiverTox database](https://www.ncbi.nlm.nih.gov/books/NBK609014/) keeps an entry on lingzhi and reishi. If you have any history of liver trouble, read it before starting.
+Two case reports can't tell us how often this happens. It appears rare. [The NIH's LiverTox database](https://www.ncbi.nlm.nih.gov/books/NBK609014/) keeps an entry on lingzhi and reishi. If you have any history of liver trouble, read it before starting.
 
 ## How to read these results
 
@@ -61,7 +61,7 @@ Try reishi by itself first, so you know how you respond. Look for fruiting body 
 
 Stop and call your clinician if you notice yellowing skin or eyes, dark urine, pale stools, itching, unusual tiredness or pain under the right ribs.
 
-For sleep itself, a fixed wake time, a dark cool room and less caffeine after noon are the usual first steps, and they cost nothing.
+For sleep itself, a fixed wake time, a dark cool room and less caffeine after noon are the usual first steps. They cost nothing.
 
 ## What we'd buy
 

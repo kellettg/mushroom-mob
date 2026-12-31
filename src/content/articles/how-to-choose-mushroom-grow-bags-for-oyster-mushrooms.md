@@ -26,9 +26,9 @@ picks:
     skip: Skip grain spawn if you only want a ready-to-fruit kit. Start with the kit guide instead.
 ---
 
-*Oyster mushrooms (Pleurotus ostreatus) fruiting from plastic grow bags. MarvinBikolano, CC BY-SA 4.0, resized.*
+*Oyster mushrooms (*Pleurotus ostreatus*) fruiting from plastic grow bags. MarvinBikolano, CC BY-SA 4.0, resized.*
 
-A kit hands you a block that is already colonized. A grow bag is the empty version of that idea. You fill it, heat it, add spawn, and wait while the mycelium takes the substrate. This guide is for the step after [your first mushroom grow kit](/journal/your-first-mushroom-grow-kit/). It covers bag size, the filter patch, thickness, sealing, and contamination, and it sets bags next to [a five-gallon bucket](/journal/grow-oyster-mushrooms-in-a-five-gallon-bucket/).
+A kit hands you a block that is already colonized. A grow bag is the empty version of that idea. You fill it, heat it, add spawn, and wait while the mycelium takes the substrate. This guide is for the step after [your first mushroom grow kit](/journal/your-first-mushroom-grow-kit/). It covers bag size, the filter patch, thickness, sealing, and contamination. It also sets bags next to [a five-gallon bucket](/journal/grow-oyster-mushrooms-in-a-five-gallon-bucket/).
 
 The bag figures below come from the sellers' own pages, checked on December 31, 2026. Prices change.
 
@@ -48,15 +48,15 @@ North Spore lists three sizes that matter for a home oyster grow.
 | [Unicorn 3B](https://northspore.com/products/unicorn-3b-autoclavable-bags-with-filter-patch) | 8 by 5 by 19 inches | 5 micron | $9.99 for 10 bags |
 | [Unicorn XLS-A](https://northspore.com/products/autoclavable-xls-bags) | 10 by 5 by 24 inches | 0.5 micron | $14.99 for 10 bags |
 
-The [Amazon listing for Unicorn 14A bags](https://www.amazon.com/Unicorn-Bag-14A-Mushroom-Growers/dp/B07ZVW279Y?tag=mushroommob-20) gives the same 8 by 5 by 19 inch footprint as the 3T and 3B bags, and it says a typical block is 5 to 7 pounds. North Spore's XL page tells you to fill the bag half way, then fold it over twice, and to keep the filter clear.
+The [Amazon listing for Unicorn 14A bags](https://www.amazon.com/Unicorn-Bag-14A-Mushroom-Growers/dp/B07ZVW279Y?tag=mushroommob-20) gives the same 8 by 5 by 19 inch footprint as the 3T and 3B bags. It says a typical block is 5 to 7 pounds. North Spore's XL page tells you to fill the bag half way, then fold it over twice, and to keep the filter clear.
 
-A smaller bag is easier to fit in a kitchen pressure cooker. The XL bag holds more substrate, and it also needs more vertical room. Measure the cooker before you buy the taller bag.
+A smaller bag is easier to fit in a kitchen pressure cooker. The XL bag holds more substrate. It also needs more vertical room. Measure the cooker before you buy the taller bag.
 
 ## Filter patch
 
 The filter is the square of material that lets the bag breathe. North Spore sells the same 8 by 5 by 19 inch bag with two filters. The [3T page](https://northspore.com/products/unicorn-3t-autoclavable-bags-with-filter-patch) lists a 0.2 micron patch and calls that pore size high efficiency. The [3B page](https://northspore.com/products/unicorn-3b-autoclavable-bags-with-filter-patch) lists a 5 micron patch and says that filter allows ample gas exchange. The XL bag uses a 0.5 micron filter, per its [product page](https://northspore.com/products/autoclavable-xls-bags).
 
-A finer filter is the usual choice when you are holding grain or a sterilized substrate and want a tighter barrier. A coarser filter moves more air. North Spore does not publish a yield difference between these filters on those pages, so this guide does not invent one. Match the filter to the job the seller names, and keep the patch from getting covered. North Spore's fruiting-block instructions say an obstructed filter patch stops the block from breathing.
+A finer filter is the usual choice when you are holding grain or a sterilized substrate and want a tighter barrier. A coarser filter moves more air. North Spore does not publish a yield difference between these filters on those pages. Match the filter to the job the seller names, and keep the patch from getting covered. North Spore's fruiting-block instructions say an obstructed filter patch stops the block from breathing.
 
 ## Thickness
 
@@ -70,11 +70,11 @@ Thicker plastic is the safer bet in a pressure cooker, because a thin bag can sp
 
 North Spore says the 3B and XL bags can be sealed with an impulse sealer, or tied shut. The [Amazon 14A listing](https://www.amazon.com/Unicorn-Bag-14A-Mushroom-Growers/dp/B07ZVW279Y?tag=mushroommob-20) does not spell out a seal method in the text we could read. A fold-and-tie close is what North Spore names when you do not own a sealer. Leave enough empty bag above the substrate for that fold. The XL instructions say to fill only halfway for that reason.
 
-Wipe substrate off the top of the bag before you seal it. North Spore's XL page warns against spilling substrate on the upper part of the bag, and says to wipe it clean if you do. A dirty seal is a gap.
+Wipe substrate off the top of the bag before you seal it. North Spore's XL page warns against spilling substrate on the upper part of the bag. Wipe it clean if you do. A dirty seal is a gap.
 
 ## Contamination
 
-A sealed bag still fails if the substrate was not heated long enough, if the spawn went in too warm, or if the filter or seal leaked. The University of Florida's oyster guide, cited in our kit article, names Trichoderma, a fast green mold, as the common contaminant on a grow block. The same green growth on a bag means the batch is lost. Do not open a moldy bag in the kitchen and hope the oyster mycelium wins.
+A sealed bag still fails if the substrate was not heated long enough, if the spawn went in too warm, or if the filter or seal leaked. University of Florida IFAS Extension's D.I.Y. FunGuide, cited in our kit article, names *Trichoderma*, a fast green mold, as the common contaminant on a grow block. The same green growth on a bag means the batch is lost. Do not open a moldy bag in the kitchen and hope the oyster mycelium wins.
 
 North Spore says its staff tests grain and substrate batches before inoculation. That is the farm's check, not yours. At home, the useful signs are the ones our bucket guide already uses. Healthy oyster mycelium is white and smells faintly sweet. Sour gym-sock smell or green fuzz means compost the bag and start over.
 
@@ -82,7 +82,7 @@ Oyster mushrooms fruit fast once the bag is open, which is why they are the usua
 
 ## Bags and buckets
 
-A bucket and a bag solve the same problem in different ways.
+A bucket and a bag are two ways to grow the same oyster spawn.
 
 Our [bucket guide](/journal/grow-oyster-mushrooms-in-a-five-gallon-bucket/) uses a food-grade 5-gallon bucket, drilled holes, and either pasteurized straw or hot-water aspen shavings. That method skips a pressure cooker. North Spore's bucket guide, cited there, is the straw-and-lime version. Field & Forest's aspen method uses boiling water.
 
@@ -92,7 +92,7 @@ Choose the bucket if you want straw, a drill, and no pressure cooker. Choose bag
 
 ## What we'd buy
 
-For a first bag grow, the 8 by 5 by 19 inch bags are the easier size, and the XL bag is the one to buy only if the cooker can take it. Pair either bag with oyster grain spawn and a substrate recipe you can actually heat. The picks at the top of this page link the bags and the spawn.
+For a first bag grow, the 8 by 5 by 19 inch bags are the easier size. Buy the XL bag only if the cooker can take it. Pair either bag with oyster grain spawn and a substrate recipe you can heat. The picks at the top of this page link the bags and the spawn.
 
 [North Spore 0.2 micron bags](https://northspore.sjv.io/c/3921163/1795292/21280?u=https%3A%2F%2Fnorthspore.com%2Fproducts%2Funicorn-3t-autoclavable-bags-with-filter-patch) (affiliate link)
 

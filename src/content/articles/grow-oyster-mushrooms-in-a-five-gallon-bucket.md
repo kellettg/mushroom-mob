@@ -16,9 +16,9 @@ picks:
 
 *Blue oyster mushroom (Pleurotus ostreatus) pins forming in a home cultivation setup. Zinnmann, CC BY-SA 3.0.*
 
-How we sourced this: the straw-and-lime steps come from [North Spore's container growing guide](https://northspore.com/blogs/the-black-trumpet/growing-mushrooms-in-buckets-containers) (the method they used when they started as an urban bucket farm), and the boiling-water aspen shavings option comes from [Field & Forest Products' aspen bucket guide](https://fieldforest.net/oyster-mushrooms-growing-on-aspen-shavings/).
+The straw-and-lime steps come from [North Spore's container growing guide](https://northspore.com/blogs/the-black-trumpet/growing-mushrooms-in-buckets-containers), the method they used when they started as an urban bucket farm. The boiling-water aspen shavings option comes from [Field & Forest Products' aspen bucket guide](https://fieldforest.net/oyster-mushrooms-growing-on-aspen-shavings/).
 
-Once you've harvested a countertop [mushroom grow kit](/journal/your-first-mushroom-grow-kit/), a five-gallon bucket is the natural next project. You don't need a pressure cooker, a sterile lab, or a backyard full of oak logs. Oyster mushrooms (*Pleurotus* species) grow fast enough to outrun most household molds, and a single bucket can kick out multiple flushes of fresh clusters from a shady porch corner, garage, or basement.
+Once you've harvested a countertop [mushroom grow kit](/journal/your-first-mushroom-grow-kit/), a five-gallon bucket is the natural next project. You don't need a pressure cooker, a sterile lab, or a backyard full of oak logs. Oyster mushrooms (*Pleurotus* species) grow fast enough to outrun most household molds. A single bucket can kick out multiple flushes of fresh clusters from a shady porch corner, garage, or basement.
 
 ## What you'll need
 
@@ -33,7 +33,7 @@ If you still need spawn, [North Spore's oyster collection](https://northspore.sj
 
 ## Drill and sanitize the bucket
 
-Wash the bucket and lid with soap and water, then drill holes in a staggered diamond pattern around the sides. North Spore recommends a 1/2-inch bit, while Field & Forest uses a 5/16-inch to 7/16-inch bit spaced roughly 8 inches apart. Smaller holes hold moisture better during colonization; larger holes give thick oyster clusters a little extra room to push out. Either size works well.
+Wash the bucket and lid with soap and water, then drill holes in a staggered diamond pattern around the sides. North Spore recommends a 1/2-inch bit. Field & Forest uses a 5/16-inch to 7/16-inch bit spaced about 8 inches apart. Smaller holes hold moisture better during colonization. Larger holes give thick oyster clusters a little extra room to push out. Either size works well.
 
 Before you pack anything inside, wipe down the interior walls and lid with 70% isopropyl alcohol (or rinse the bucket in diluted bleach water for 1 to 2 minutes and let it drip dry).
 
@@ -43,13 +43,13 @@ Pasteurizing knocks back competing molds and bacteria so your oyster mycelium ge
 
 ### Option A, hot-water aspen shavings (easiest for a kitchen)
 
-Field & Forest's method is hard to beat for a first bucket because you can buy untreated aspen shavings at almost any pet store. Measure out enough dry shavings to fill your 5-gallon bucket (roughly 1,600 cubic inches). Bring 5 to 6 gallons of water to a rolling boil (212°F) in a large pot, pull it off the heat, push the shavings down until they are completely submerged, and slap the lid on. Let the pot sit overnight until the shavings cool to room temperature, then drain off the free water.
+Field & Forest's method is a good first bucket because you can buy untreated aspen shavings at almost any pet store. Measure out enough dry shavings to fill your 5-gallon bucket (about 1,600 cubic inches). Bring 5 to 6 gallons of water to a rolling boil (212°F) in a large pot, pull it off the heat, push the shavings down until they are completely submerged, and slap the lid on. Let the pot sit overnight until the shavings cool to room temperature, then drain off the free water.
 
 ### Option B, cold-water lime bath for chopped straw (scales up easily)
 
 If you have access to inexpensive straw, North Spore's cold lime soak uses zero stove energy. Chop the straw into short pieces (a leaf mulcher or lawn mower works if you didn't buy pre-chopped straw) and stuff it into 10-pound mesh onion bags. Weigh each dry bag first.
 
-Fill a large plastic tote or clean trash bin with tap water and stir in hydrated lime (calcium hydroxide, wearing rubber gloves) at roughly 6 grams per gallon of water until a pH meter reads 12.5. Submerge the straw bags under a cinder block for at least 12 hours, then hang them to drip dry for 12 to 24 hours. When a bag weighs about twice its dry weight, the moisture content sits right around the 50% mark oyster mushrooms like. Too soggy invites sour bacteria; too dry slows growth to a crawl.
+Fill a large plastic tote or clean trash bin with tap water and stir in hydrated lime (calcium hydroxide, wearing rubber gloves) at about 6 grams per gallon of water until a pH meter reads 12.5. Submerge the straw bags under a cinder block for at least 12 hours, then hang them to drip dry for 12 to 24 hours. When a bag weighs about twice its dry weight, the moisture content sits right around the 50% mark oyster mushrooms like. Too soggy invites sour bacteria. Too dry slows growth to a crawl.
 
 ## Layer the spawn and wait two weeks
 

@@ -1,6 +1,6 @@
 ---
 title: Grow wine caps in a bed of wood chips
-description: Spread spawn between layers of hardwood chips or straw, keep the bed damp, and wine caps can fruit in as little as two months and keep coming back for years. A step-by-step guide from spawn growers and a three-year farm study.
+description: Spread spawn between layers of hardwood chips or straw, keep the bed damp, and wine caps can fruit in as little as two months and keep coming back for years. Steps from North Spore, Field & Forest, and a USDA SARE farm report.
 seoDescription: "Layer wine cap spawn between hardwood chips or straw, keep the bed damp, and the first fruiting can show up in about two months and return for years."
 date: '2026-12-17'
 order: -2
@@ -20,7 +20,7 @@ picks:
 
 *Wine caps (Stropharia rugosoannulata) pushing up through dark, woody mulch. Ann F. Berger, CC BY-SA 3.0.*
 
-How we sourced this: the steps come from North Spore's growing guide and spawn instructions, [a spawn-rate trial that Field & Forest Products ran](https://fieldforest.net/blog/how-much-spawn-do-i-need-to-plant-a-wine-cap-bed/) in Wisconsin, and a USDA SARE farmer grant report on wine caps grown alongside vegetables. The nematode detail comes from a 2006 lab study.
+The steps come from North Spore's growing guide and spawn instructions, [a spawn-rate trial that Field & Forest Products ran](https://fieldforest.net/blog/how-much-spawn-do-i-need-to-plant-a-wine-cap-bed/) in Wisconsin, and Field & Forest's USDA SARE report FNC20-1208 on wine caps grown alongside vegetables. The nematode detail comes from Hong Luo and colleagues' 2006 lab study.
 
 If our [shiitake log guide](/journal/growing-shiitake-on-logs/) made you wince at the six-to-18-month wait, try wine caps. You sprinkle spawn between layers of wood chips, water it when you water the tomatoes, and the bed can fruit the same year you build it (as little as two months, North Spore's spawn page says). North Spore calls it perhaps the easiest mushroom to grow outdoors. Its other names are king stropharia and garden giant, because a cap left alone can reach the size of a dinner plate.
 
@@ -44,7 +44,7 @@ Straw works too (straw, never hay), chopped into pieces 1 to 3 inches long. Tree
 
 ## Step 3. Decide how much spawn
 
-A bag of North Spore sawdust spawn covers roughly 16 square feet. Field & Forest Products put spawn amounts to the test. On September 19, 2022, they planted seven Wisconsin plots of about 16 square feet each with different kinds and amounts of spawn, and none fruited before the next spring. The plot with 5 pounds of sawdust spawn and the one with two bottles of millet spawn came up first, in early June 2023. Half as much took until late June. Wooden pegs took until mid-July and mid-August, and a plot started from old bed material had produced one lonely mushroom by then.
+A bag of North Spore sawdust spawn covers about 16 square feet. Field & Forest Products put spawn amounts to the test. On September 19, 2022, they planted seven Wisconsin plots of about 16 square feet each with different kinds and amounts of spawn, and none fruited before the next spring. The plot with 5 pounds of sawdust spawn and the one with two bottles of millet spawn came up first, in early June 2023. Half as much took until late June. Wooden pegs took until mid-July and mid-August, and a plot started from old bed material had produced one lonely mushroom by then.
 
 Total yields ended up fairly close across the plots. Their summary: if you want mushrooms faster, use more spawn. For questionable chips or a rough site, they suggest 5 pounds of sawdust spawn for a 25-square-foot bed.
 
@@ -98,7 +98,7 @@ A 5-pound bag of wine cap sawdust spawn plus a bale of pre-shredded straw, liste
 
 *The North Spore link is an affiliate link. If you buy through it, Mushroom Mob earns a commission at no extra cost to you. Product pages checked Dec 17, 2026.*
 
-Keep reading: [Your first mushroom grow kit, step by step](/journal/your-first-mushroom-grow-kit/) and [Growing shiitake on logs, step by step](/journal/growing-shiitake-on-logs/).
+Keep reading: [Which mushroom grow kit suits your kitchen?](/journal/your-first-mushroom-grow-kit/) and [Growing shiitake on logs, step by step](/journal/growing-shiitake-on-logs/).
 
 ---
 
