@@ -58,7 +58,7 @@ For educational purposes only. Nothing here is medical advice.
 
 ## Keep reading
 
-Want another mushroom studied for memory? Read [lion's mane mushroom studies in people](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/). Checking a polysaccharide number on a label? Read [Beta-glucans on the mushroom label](/journal/beta-glucans-on-the-mushroom-label/). Curious how fruiting body differs from mycelium on grain? Read [chaga fruiting body vs mycelium](/journal/fruiting-body-or-mycelium-on-grain/).
+Want another mushroom studied for memory? Read our notes on [lion's mane mushroom studies in people](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/). Checking a polysaccharide number on a label? Read [Beta-glucans on the mushroom label](/journal/beta-glucans-on-the-mushroom-label/). Curious how fruiting body differs from mycelium on grain? Read our notes on [chaga fruiting body versus mycelium](/journal/fruiting-body-or-mycelium-on-grain/).
 
 ## Sources
 

@@ -78,7 +78,7 @@ Chaga is very high in oxalate (oxalic acid), and the Glamočlija study found it 
 
 If you have kidney disease or a history of kidney stones, talk to your clinician before using chaga. MSK also advises talking to your clinician if you take blood thinners, since chaga may raise bleeding risk, and lab work suggests it could add to the effect of blood sugar medicines.
 
-Keep reading: [What the human studies found about turkey tail](/journal/what-the-human-studies-found-about-turkey-tail/), [What the studies found about reishi, sleep and fatigue](/journal/reishi-sleep-fatigue-and-a-liver-caution/), and [chaga fruiting body vs mycelium](/journal/fruiting-body-or-mycelium-on-grain/).
+Keep reading: [What the human studies found about turkey tail](/journal/what-the-human-studies-found-about-turkey-tail/), [What the studies found about reishi, sleep and fatigue](/journal/reishi-sleep-fatigue-and-a-liver-caution/), and [chaga fruiting body versus mycelium](/journal/fruiting-body-or-mycelium-on-grain/).
 
 On the bookshelf: [Mycelium Running by Paul Stamets](https://www.amazon.com/dp/1580085792?tag=mushroommob-20). As an Amazon Associate I earn from qualifying purchases.
 

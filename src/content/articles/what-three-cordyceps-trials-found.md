@@ -2,7 +2,7 @@
 title: What three cordyceps trials found
 description: A cordyceps supplement for exercise depends on the species, the part used, and whether the trial enrolled trained athletes or other participants.
 seoTitle: "What cordyceps trials found on exercise"
-seoDescription: "Cordyceps trials used Cs-4 mycelium or Cordyceps militaris. Trained cyclists did not gain endurance from Cs-4, compared with the study control."
+seoDescription: "Cordyceps trials tested Cs-4 and Cordyceps militaris. Older adults' metabolic threshold rose 10.5% compared with the placebo group. Trained cyclists saw no change."
 date: '2026-12-11'
 order: 11
 category: Medicinal Mushrooms
@@ -52,7 +52,7 @@ In family terms, cordyceps has done good work for people who were new to the bus
 
 ## What cordyceps trials found
 
-Chen and colleagues gave 20 older adults Cs-4 or placebo for 12 weeks. The metabolic threshold rose 10.5 percent in the Cs-4 group, compared with no significant change on placebo. VO2max did not move in either group. Parcell and colleagues studied trained male cyclists taking 3 g a day of Cs-4 for 5 weeks. VO2max and time-trial results stayed the same.
+Chen and colleagues gave 20 older adults Cs-4 or placebo for 12 weeks. The metabolic threshold rose 10.5 percent in the Cs-4 group, compared with no significant change in the placebo group. VO2max did not move in either group. Parcell and colleagues studied trained male cyclists taking 3 g a day of Cs-4 for 5 weeks. VO2max and time-trial results stayed the same.
 
 ## Dose and preparation used
 
@@ -111,7 +111,7 @@ Talk to your clinician first if you are pregnant or nursing, take blood thinners
 
 More of the shops we look at are on [The Family Offerings](/offerings/) page.
 
-Keep reading: [lion's mane mushroom studies in people](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/) and [chaga fruiting body vs mycelium](/journal/fruiting-body-or-mycelium-on-grain/).
+Keep reading: [lion's mane mushroom studies in people](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/) and [chaga fruiting body versus mycelium](/journal/fruiting-body-or-mycelium-on-grain/).
 
 On the bookshelf: [Mycelium Running by Paul Stamets](https://www.amazon.com/dp/1580085792?tag=mushroommob-20). As an Amazon Associate I earn from qualifying purchases.
 

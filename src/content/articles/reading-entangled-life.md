@@ -1,6 +1,6 @@
 ---
 title: Reading Entangled Life by Merlin Sheldrake
-seoTitle: "Merlin Sheldrake book Entangled Life"
+seoTitle: "Merlin Sheldrake's book Entangled Life"
 description: This is the first piece in our Books arc for the Journal, a series of reader's guides to mushroom books.
 seoDescription: "Merlin Sheldrake's Entangled Life follows fungal networks from Panama roots to the Oregon honey fungus. A reader's guide to the 2020 book."
 date: '2026-12-14'
@@ -22,7 +22,7 @@ This guide draws on the publisher's free sample of the prologue and introduction
 
 Merlin Sheldrake is a biologist and writer. His biography says he took a Ph.D. in tropical ecology at Cambridge for work on underground fungal networks in Panama. Entangled Life grew out of that research. He later presented the giant-screen documentary Fungi: Web of Life.
 
-## What is the Merlin Sheldrake book Entangled Life
+## What is Merlin Sheldrake's book Entangled Life
 
 Entangled Life is Sheldrake's 2020 book. It won the 2021 Royal Society Science Book Prize, announced on November 29, 2021. The publisher's sample follows fungal networks from Panama roots to an Oregon honey fungus that weighs hundreds of tonnes.
 
