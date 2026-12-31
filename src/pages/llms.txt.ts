@@ -15,6 +15,7 @@ export async function GET(context: APIContext) {
   const about = await getEntry("pages", "about");
   const offerings = await getEntry("pages", "offerings");
   const reading = await getEntry("pages", "reading-list");
+  const privacy = await getEntry("pages", "privacy");
 
   const lines = [
     `# ${site.name}`,
@@ -43,6 +44,7 @@ export async function GET(context: APIContext) {
     link("Offerings", "/offerings/", offerings?.data.description ?? ""),
     link("Reading list", "/reading-list/", reading?.data.description ?? ""),
     link("About", "/about/", about?.data.description ?? ""),
+    link("Privacy Policy", "/privacy/", privacy?.data.description ?? ""),
     link("RSS", "/rss.xml", "New journal articles, newest first."),
     "",
   ];

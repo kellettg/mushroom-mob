@@ -225,3 +225,10 @@ collections:
           - { label: Social image description, name: heroAlt, widget: string }
           - { label: Closing note, name: closing, widget: text, required: false }
           - { label: Introduction, name: body, widget: markdown }
+      - label: Privacy Policy
+        name: privacy
+        file: src/content/pages/privacy.md
+        fields:
+          - { label: Title, name: title, widget: string }
+          - { label: Description, name: description, widget: text }
+          - { label: Body, name: body, widget: markdown }
