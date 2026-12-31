@@ -12,9 +12,9 @@ export const topics = [
     name: "Grow & Forage",
     slug: "grow-and-forage",
     intro:
-      "Buckets, logs, and wood-chip beds, plus the wild mushrooms worth learning before you pick. Field marks and growing steps.",
+      "Kits, buckets, grow bags, logs, and wood-chip beds, plus the wild mushrooms worth learning before you pick. Field marks and growing steps.",
     description:
-      "Guides for growing oysters in a bucket, shiitake on logs, and wine caps in wood chips, plus how to recognize chanterelles, morels, and the death cap.",
+      "Guides for grow kits, oyster buckets, grow bags, shiitake logs, and wine-cap beds, plus how to identify chanterelles, morels, and the death cap.",
   },
   {
     name: "Kitchen",

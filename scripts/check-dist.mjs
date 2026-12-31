@@ -7,7 +7,7 @@ const fail = (message) => failures.push(message);
 
 const rss = readFileSync(join(dist, "rss.xml"), "utf8");
 const items = rss.split("<item>").slice(1);
-if (items.length !== 36) fail(`RSS has ${items.length} items, expected 36`);
+if (items.length !== 37) fail(`RSS has ${items.length} items, expected 37`);
 for (const item of items) {
   const images = item.match(/<media:content /g) ?? [];
   const enclosures = item.match(/<enclosure /g) ?? [];
@@ -70,6 +70,7 @@ for (const slug of [
   "/journal/chaga-the-charcoal-black-mushroom-on-birch-trees",
   "/journal/growing-shiitake-on-logs",
   "/journal/how-to-recognize-chanterelles",
+  "/journal/how-to-choose-mushroom-grow-bags-for-oyster-mushrooms",
   "/journal/snow-fungus-for-memory-and-hydrated-skin",
   "/journal/grow-oyster-mushrooms-in-a-five-gallon-bucket",
   "/journal/wild-mushroom-risotto-with-dried-morels",

@@ -45,7 +45,7 @@ Never eat a wild mushroom unless an expert has confirmed what it is. If you thin
 ## Keep reading
 
 - [Meet the death cap before you forage](/journal/meet-the-death-cap-before-you-forage/)
-- [How to recognize chanterelles](/journal/how-to-recognize-chanterelles/)
+- [How to identify chanterelles and their lookalikes](/journal/how-to-recognize-chanterelles/)
 - [Can psilocybin reopen a learning window?](/journal/can-psilocybin-reopen-a-learning-window/)
 
 ## Sources

@@ -1,6 +1,6 @@
 ---
 title: What the human trials show about lion's mane and the brain
-seoTitle: "Lion's mane trials and the brain"
+seoTitle: "How to choose a lion's mane supplement from its label"
 description: Small placebo-controlled trials found changes in memory scores, attention and mood. Here are the doses and the details.
 date: '2026-12-11'
 order: 9
@@ -54,9 +54,33 @@ The family verdict: a promising new associate with a good record on small jobs. 
 
 On the label, look for the part used (fruiting body, or a named and standardized mycelium extract), a beta-glucan percentage, and a batch lab report you can open. Fresh lion's mane torn into strips and seared in butter is also a fine way to meet it.
 
+Trial doses and concentrated extracts are different measurements. [Mori and colleagues](https://pubmed.ncbi.nlm.nih.gov/18844328/) gave about 3 g a day of dried lion's mane fruiting body, as tablets, for 16 weeks. [FreshCap's lion's mane capsules](https://freshcap.com/products/lions-mane-capsules) list 1,000 mg of a 14:1 fruiting-body extract per serving and say that serving is equivalent to 14,000 mg of raw mushrooms. A gram of dried mushroom and a gram of extract are not the same amount of starting material, and neither number tells you the beta-glucan dose the trial used. Compare a label with a trial only after you know the part used, the extract ratio if there is one, and the beta-glucan amount.
+
 ## What we'd buy
 
-*We earn a commission on the Real Mushrooms link at no cost to you. Product pages checked Dec 10, 2026. Read "Who should skip it or ask first" below before you buy.*
+*We earn a commission on the Real Mushrooms link at no cost to you. Product pages checked December 31, 2026. Read "Who should skip it or ask first" below before you buy.*
+
+## Label checklist
+
+Read the Supplement Facts panel before the front of the bottle.
+
+- The species, *Hericium erinaceus*, and the part used. Fruiting body is the mushroom. Mycelium on grain is the fungal threads plus the rice or other grain they grew on.
+- A beta-glucan amount or percentage. A polysaccharide number can include starch, which our [beta-glucan guide](/journal/beta-glucans-on-the-mushroom-label/) explains.
+- A batch lab report you can open, with the test method named if the brand publishes one.
+- The serving size, how many servings the bottle holds, and the price, so you can work out cost per day.
+- Whether the milligram number is dried mushroom or an extract. An extract ratio, such as 14:1, means the powder is concentrated.
+
+## Label comparison
+
+Prices and label lines below were checked on December 31, 2026. Cost per day uses the labeled daily serving. None of these bottles was the product used in the trials above.
+
+| Product | Part used | Beta-glucans | Lab reports | Serving and bottle | Cost per day |
+| --- | --- | --- | --- | --- | --- |
+| [Real Mushrooms Organic Lion's Mane Extract Capsules](https://www.realmushrooms.com/products/organic-lions-mane-extract-capsules) | Fruiting body extract | Brand page: more than 30%. [iHerb's supplement facts](https://www.iherb.com/pr/real-mushrooms-lion-s-mane-mushroom-extract-powder-120-capsules/112246): 300 mg per 2 capsules | Brand page: third-party tested, and Purity-IQ verified | 2 capsules, 1,000 mg extract. iHerb lists 120 capsules, 60 servings | $34.95 on the brand page, divided by 60 servings, is about $0.58 |
+| [FreshCap Organic Lion's Mane Capsules](https://freshcap.com/products/lions-mane-capsules) | Fruiting body extract, 14:1 | At least 31%, and at least 310 mg per serving | Product page: third-party verified | 2 capsules, 1,000 mg extract. Store data lists 60, 120, and 180 capsules | 60 capsules at $15.99 is 30 servings, about $0.53. 120 capsules at $39.99 is 60 servings, about $0.67 |
+| [Host Defense Lion's Mane Capsules](https://hostdefense.com/products/lions-mane-capsules) | Mycelium grown on brown rice | No beta-glucan number on the product page. [Host Defense's FAQ](https://hostdefense.com/pages/faqs) guarantees more than 55% polysaccharides | FAQ says testing covers identity, composition, purity, and strength | [Host Defense](https://hostdefense.com/pages/lions-mane-capsules): 1 g mycelium per 2 capsules. [iHerb](https://www.iherb.com/pr/host-defense-mushrooms-lion-s-mane-60-capsules-0-5-g-per-capsule/21455) lists a 60-capsule bottle, 30 servings | Brand page listed $20.95. The page text we read did not print the capsule count, so cost per day is left out |
+
+A mycelium product and a fruiting-body extract can both say lion's mane on the front. The part used, the beta-glucan line, and the lab report are what separate them. The iodine test in our [fruiting body or mycelium on grain](/journal/fruiting-body-or-mycelium-on-grain/) article is a kitchen check for starch. It does not replace the label.
 
 Evidence grade for lion's mane: Promising. Our two picks follow the label standards from our [iodine test article](/journal/fruiting-body-or-mycelium-on-grain/): fruiting body, a beta-glucan percentage, and third-party testing. None of these products was used in the trials above.
 
@@ -90,3 +114,10 @@ On the bookshelf: [The Fungal Pharmacy by Robert Rogers](https://www.amazon.com/
 4. Vigna L, et al. *Hericium erinaceus* improves mood and sleep disorders in patients affected by overweight or obesity: could circulating pro-BDNF and BDNF be potential biomarkers? Evid Based Complement Alternat Med. 2019;2019:7861297. [https://pubmed.ncbi.nlm.nih.gov/31118969/](https://pubmed.ncbi.nlm.nih.gov/31118969/)
 5. Docherty S, et al. The acute and chronic effects of lion's mane mushroom supplementation on cognitive function, stress and mood in young adults. Nutrients. 2023;15(22):4842. [https://pubmed.ncbi.nlm.nih.gov/38004235/](https://pubmed.ncbi.nlm.nih.gov/38004235/)
 6. La Monica MB, et al. Acute effects of naturally occurring guayusa tea and Nordic lion's mane extracts on cognitive performance. Nutrients. 2023;15(24):5018. [https://pubmed.ncbi.nlm.nih.gov/38140277/](https://pubmed.ncbi.nlm.nih.gov/38140277/)
+7. Real Mushrooms. Organic Lion's Mane Extract Capsules. [https://www.realmushrooms.com/products/organic-lions-mane-extract-capsules](https://www.realmushrooms.com/products/organic-lions-mane-extract-capsules)
+8. iHerb. Real Mushrooms Lion's Mane capsules, 120 count, supplement facts. [https://www.iherb.com/pr/real-mushrooms-lion-s-mane-mushroom-extract-powder-120-capsules/112246](https://www.iherb.com/pr/real-mushrooms-lion-s-mane-mushroom-extract-powder-120-capsules/112246)
+9. FreshCap. Organic Lion's Mane Capsules. [https://freshcap.com/products/lions-mane-capsules](https://freshcap.com/products/lions-mane-capsules)
+10. Host Defense. Lion's Mane Capsules. [https://hostdefense.com/products/lions-mane-capsules](https://hostdefense.com/products/lions-mane-capsules)
+11. Host Defense. Lion's Mane mycelium, 1 g per serving. [https://hostdefense.com/pages/lions-mane-capsules](https://hostdefense.com/pages/lions-mane-capsules)
+12. Host Defense. FAQs, polysaccharides guarantee. [https://hostdefense.com/pages/faqs](https://hostdefense.com/pages/faqs)
+13. iHerb. Host Defense Lion's Mane, 60 capsules, supplement facts. [https://www.iherb.com/pr/host-defense-mushrooms-lion-s-mane-60-capsules-0-5-g-per-capsule/21455](https://www.iherb.com/pr/host-defense-mushrooms-lion-s-mane-60-capsules-0-5-g-per-capsule/21455)

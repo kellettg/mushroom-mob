@@ -42,7 +42,7 @@ The authors think the ants' death grip and their harder outer bodies probably he
 
 - [What three cordyceps trials found](/journal/what-three-cordyceps-trials-found/)
 - [Reading Entangled Life by Merlin Sheldrake](/journal/reading-entangled-life/)
-- [How to recognize chanterelles](/journal/how-to-recognize-chanterelles/)
+- [How to identify chanterelles and their lookalikes](/journal/how-to-recognize-chanterelles/)
 
 ## Sources
 
