@@ -14,7 +14,8 @@ export const topics = [
     intro:
       "Kits, buckets, grow bags, logs, and wood-chip beds, plus the wild mushrooms worth learning before you pick. Field marks and growing steps.",
     description:
-      "Guides for grow kits, oyster buckets, grow bags, shiitake logs, and wine-cap beds, plus how to identify chanterelles, morels, and the death cap.",
+      "Guides for grow kits and foraging, including how to forage hen of the woods, identify chanterelles and morels, and recognize the death cap.",
+    seoTitle: "Grow and forage hen of the woods",
   },
   {
     name: "Kitchen",
@@ -50,4 +51,8 @@ export function topicByName(name: string): Topic | undefined {
 
 export function topicHref(slug: string): string {
   return `/journal/topics/${slug}/`;
+}
+
+export function topicSeoTitle(topic: Topic): string | undefined {
+  return "seoTitle" in topic ? topic.seoTitle : undefined;
 }

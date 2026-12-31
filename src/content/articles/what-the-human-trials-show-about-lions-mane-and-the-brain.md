@@ -1,7 +1,8 @@
 ---
 title: What the human trials show about lion's mane and the brain
-seoTitle: "How to choose a lion's mane supplement from its label"
+seoTitle: "Lion's mane mushroom studies in people"
 description: Small placebo-controlled trials found changes in memory scores, attention and mood. The doses from those trials are listed below.
+seoDescription: "Lion's mane mushroom studies in people found changes in memory scores, attention, and mood. Doses from those trials are listed below."
 date: '2026-12-11'
 order: 9
 category: Medicinal Mushrooms
@@ -44,6 +45,10 @@ Two trials looked at fast effects in younger people.
 The effects look real across memory scores, attention, mood and sleep. The trials ranged from 30 to 77 people. The longest ran just under a year. In the 2009 trial, scores were highest at week 16, while people were still taking it.
 
 The family verdict is a promising new associate with a good record on small jobs. We are keen to see what bigger trials show.
+
+## What lion's mane mushroom studies show
+
+Mori and colleagues gave 30 older adults with mild cognitive impairment about 3 g a day of dried lion's mane fruiting body for 16 weeks. The lion's mane group scored higher than placebo on a cognitive scale at weeks 8, 12, and 16. Li and colleagues tested an erinacine A-enriched mycelium in people with mild Alzheimer's disease for 49 weeks. MMSE scores rose in the lion's mane group, compared with no change on placebo. These trials enrolled 30 to 77 people.
 
 ## Dose and preparation used
 
@@ -102,7 +107,7 @@ Talk to your clinician first if you're pregnant or nursing, have a mushroom alle
 
 More of the shops we look at are on [The Family Offerings](/offerings/) page.
 
-Keep reading: [What three cordyceps trials found](/journal/what-three-cordyceps-trials-found/) and [The iodine test you can do at home](/journal/fruiting-body-or-mycelium-on-grain/).
+Keep reading: [What three cordyceps trials found](/journal/what-three-cordyceps-trials-found/), [chaga fruiting body vs mycelium](/journal/fruiting-body-or-mycelium-on-grain/), and [snow mushroom for memory and hydrated skin](/journal/snow-fungus-for-memory-and-hydrated-skin/).
 
 On the bookshelf: [The Fungal Pharmacy by Robert Rogers](https://www.amazon.com/dp/1556439539?tag=mushroommob-20). As an Amazon Associate I earn from qualifying purchases.
 

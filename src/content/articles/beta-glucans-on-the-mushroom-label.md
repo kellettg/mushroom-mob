@@ -73,7 +73,7 @@ A 2026 study by [Atuahene and Silver](/journal/fruiting-body-or-mycelium-on-grai
 - Check that the label names the test method, such as the Megazyme assay.
 - Compare the number with whole mushrooms of the same species, using the table above as a rough guide.
 - Look for the part used. "Fruiting body" points to the mushroom itself. "Mycelium," "myceliated grain" or "full spectrum" often means grain is included.
-- If you'd like a quick kitchen check for starch, try the iodine test in [Fruiting body or mycelium on grain?](/journal/fruiting-body-or-mycelium-on-grain/)
+- If you'd like a quick kitchen check for starch, try the iodine test in [chaga fruiting body vs mycelium](/journal/fruiting-body-or-mycelium-on-grain/)
 
 [Real Mushrooms](https://www.realmushrooms.com/GREGORY61469) prints beta-glucan content on its Supplement Facts panel and uses fruiting body only. You'll find it on [The Family Offerings](/offerings/). We earn a commission on that link at no cost to you.
 

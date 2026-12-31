@@ -1,7 +1,8 @@
 ---
 title: Chaga, the charcoal-black mushroom on birch trees
+seoTitle: "Chaga fungus on birch trees"
 description: 'Evidence rating: Emerging. So far chaga has been tested in lab dishes and mice, where it protected cells from oxidative damage, improved memory scores and lengthened swim times. Human trials are the next step. Read the kidney note before brewing a daily pot.'
-seoDescription: "Emerging evidence. Lab and mouse studies of chaga found antioxidant effects and changes in memory and swim time. Human trials are still ahead."
+seoDescription: "Chaga on birch trees is a black, cracked fungus. Lab and mouse studies found antioxidant effects. Human trials are still ahead."
 date: '2026-12-16'
 order: 1
 category: Medicinal Mushrooms
@@ -16,6 +17,14 @@ heroAlt: A black, deeply cracked chaga conk bulging from the white bark of a bir
 From a few steps away, chaga looks like someone stuck a lump of burnt charcoal to a birch tree. Up close the outside is black, deeply cracked and crispy. A typical one is about 30 cm across, according to [a review in *Mycobiology* by Min-Woong Lee and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC3755195/). Break it open and the inside is a dark brown pulp, which is pure fungal mycelium.
 
 The black lump is the sterile stage of a fungus called *Inonotus obliquus*. It causes a white heart rot inside the tree, yet an infected birch can keep growing for years. You'll rarely find more than one to three conks on a single tree. Old names for it include cinder conk, clinker fungus and birch canker polypore. In Russia it's chaga.
+
+## What does chaga on a birch tree look like
+
+From a few steps away, chaga looks like a lump of burnt charcoal on a birch tree. The outside is black, deeply cracked, and crispy. Lee and colleagues in Mycobiology put a typical conk at about 30 cm across. Break it open and the inside is a dark brown pulp of fungal mycelium.
+
+## Is chaga a fungus
+
+Yes. The black lump is the sterile stage of *Inonotus obliquus*. Lee and colleagues say the classic black conks form on birches and alders in cold northern forests.
 
 ![A black, cracked chaga (Inonotus obliquus) growing out of the pale bark of a birch trunk.](/images/journal/chaga-the-charcoal-black-mushroom-on-birch-trees/chaga-inonotus-obliquus-on-birch.jpg)
 
@@ -69,7 +78,7 @@ Chaga is very high in oxalate (oxalic acid), and the Glamočlija study found it 
 
 If you have kidney disease or a history of kidney stones, talk to your clinician before using chaga. MSK also advises talking to your clinician if you take blood thinners, since chaga may raise bleeding risk, and lab work suggests it could add to the effect of blood sugar medicines.
 
-Keep reading: [What the human studies found about turkey tail](/journal/what-the-human-studies-found-about-turkey-tail/), [What the studies found about reishi, sleep and fatigue](/journal/reishi-sleep-fatigue-and-a-liver-caution/), and [why mushroom coffee feels smoother than a regular cup](/journal/mushroom-coffee-focus-claims-checked-against-the-research/).
+Keep reading: [What the human studies found about turkey tail](/journal/what-the-human-studies-found-about-turkey-tail/), [What the studies found about reishi, sleep and fatigue](/journal/reishi-sleep-fatigue-and-a-liver-caution/), and [chaga fruiting body vs mycelium](/journal/fruiting-body-or-mycelium-on-grain/).
 
 On the bookshelf: [Mycelium Running by Paul Stamets](https://www.amazon.com/dp/1580085792?tag=mushroommob-20). As an Amazon Associate I earn from qualifying purchases.
 

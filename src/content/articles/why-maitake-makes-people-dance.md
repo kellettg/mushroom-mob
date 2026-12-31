@@ -1,7 +1,8 @@
 ---
 title: Why maitake makes people dance
+seoTitle: "How to forage hen of the woods, or maitake"
 description: 'Evidence rating: Promising. Small human trials of maitake extracts found measurable immune changes, fewer severe side effects during chemoradiotherapy for throat cancers, and ovulation in women with PCOS. In 2026, older adults who ate bread made with one maitake strain scored better on a memory test. This is research reporting, and it is not treatment advice.'
-seoDescription: "Promising evidence. Small human trials of maitake extracts found immune changes, and a 2026 study of older adults tracked scores on a memory test."
+seoDescription: "How to forage hen of the woods, also called maitake. Look at the base of an oak. Small human trials of maitake extracts found immune changes."
 date: '2026-12-17'
 order: -3
 category: Medicinal Mushrooms
@@ -21,7 +22,7 @@ English speakers call it hen of the woods, and once you see one you get it. A cl
 
 *Maitake (Grifola frondosa). George Chernilevsky, public domain.*
 
-## Finding hen of the woods
+## How to forage hen of the woods
 
 If you think you or someone else ate a wild mushroom that might be toxic, call Poison Control at 1-800-222-1222 right away, even if nobody feels sick yet. Never eat a wild mushroom unless an experienced identifier has checked it in person.
 
@@ -87,7 +88,7 @@ Maitake also carries vitamin D. [A 2011 survey for the USDA nutrient database, l
 
 Memorial Sloan Kettering says maitake is generally safe to eat as food and that supplements are stronger. Talk with your doctor before taking a maitake supplement if you take a blood thinner such as warfarin, since maitake can raise bleeding risk. The same goes if you take medicine to lower blood sugar, because maitake may lower it too. If you're in cancer treatment or trying to get pregnant, bring your care team in before adding any extract.
 
-Keep reading: [What the human studies found about turkey tail](/journal/what-the-human-studies-found-about-turkey-tail/) and [Hunting morels and cooking them right](/journal/hunting-morels-and-cooking-them-right/).
+Keep reading: [What the human studies found about turkey tail](/journal/what-the-human-studies-found-about-turkey-tail/), [Hunting morels and cooking them right](/journal/hunting-morels-and-cooking-them-right/), and [how to identify chanterelle mushrooms](/journal/how-to-recognize-chanterelles/).
 
 ---
 

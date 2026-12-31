@@ -87,7 +87,7 @@ Skip reishi, or talk to your clinician first, if you have liver disease or take 
 
 More of the shops we look at are on [The Family Offerings](/offerings/) page.
 
-Keep reading: [What three cordyceps trials found](/journal/what-three-cordyceps-trials-found/), [The iodine test you can do at home](/journal/fruiting-body-or-mycelium-on-grain/), and [why mushroom coffee feels smoother than a regular cup](/journal/mushroom-coffee-focus-claims-checked-against-the-research/).
+Keep reading: [what cordyceps trials found on exercise](/journal/what-three-cordyceps-trials-found/), [chaga fruiting body vs mycelium](/journal/fruiting-body-or-mycelium-on-grain/), [chaga on birch trees](/journal/chaga-the-charcoal-black-mushroom-on-birch-trees/), and [why mushroom coffee feels smoother than a regular cup](/journal/mushroom-coffee-focus-claims-checked-against-the-research/).
 
 Medicinal field guides, including The Fungal Pharmacy, are on the [reading list](/reading-list/).
 

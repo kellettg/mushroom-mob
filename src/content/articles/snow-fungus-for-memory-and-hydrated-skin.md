@@ -1,7 +1,8 @@
 ---
 title: Snow fungus for memory and hydrated skin
+seoTitle: "Snow mushroom for memory and hydrated skin"
 description: 'Evidence rating: Promising. In an eight-week double-blind human trial of 75 adults with memory complaints, snow fungus (Tremella fuciformis) significantly improved short-term memory and executive function, with MRI changes in four brain regions. Lab and mouse studies also back its hyaluronic-acid-like skin hydration. For educational purposes only. Nothing here is medical advice.'
-seoDescription: "Promising evidence. An eight-week trial of 75 adults found better memory scores with snow fungus, and lab work points toward skin hydration."
+seoDescription: "Snow mushroom, also called snow fungus. An eight-week trial of 75 adults found better memory scores, and lab work points toward skin hydration."
 date: '2026-12-17'
 order: -6
 category: Medicinal Mushrooms
@@ -14,6 +15,10 @@ heroAlt: A translucent, ruffled white cluster of wild snow fungus (Tremella fuci
 **Evidence rating: Promising.** In an eight-week randomized, double-blind, placebo-controlled trial of 75 adults with subjective memory complaints, daily snow fungus extract significantly improved short-term memory, executive function, and self-reported memory scores compared with placebo. On the skin side, laboratory studies in human skin cells and a 2024 mouse study show strong moisture-binding and wound-healing activity, though dedicated human dermatology trials are still ahead. For educational purposes only. Nothing here is medical advice.
 
 Walk through a Chinese grocery store and you'll spot dried *Tremella fuciformis* right away. It looks like pale, crinkled sea coral packed in clear cellophane, sold as *yin er* (silver ear) or snow fungus. Drop one dried rosette into warm water and it swells into a translucent, bouncy cloud with almost no taste of its own, ready to soak up pears, jujubes, and rock sugar in a classic sweet soup.
+
+## What is a snow mushroom
+
+Snow mushroom is another name for snow fungus, *Tremella fuciformis*. Dried pieces look like pale, crinkled sea coral. Chinese groceries sell it as yin er, or silver ear.
 
 In the wild, snow fungus doesn't digest dead wood on its own. *Tremella fuciformis* is a mycoparasite that feeds on another wood-decaying fungus, *Annulohypoxylon stygium*, which breaks down fallen hardwood logs ([Wang et al., 2025](https://pubmed.ncbi.nlm.nih.gov/41602764/)). When growers cultivate snow fungus commercially, they have to grow both fungi together.
 
@@ -53,7 +58,7 @@ For educational purposes only. Nothing here is medical advice.
 
 ## Keep reading
 
-Want another mushroom studied for memory? Read [What the human trials show about lion's mane and the brain](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/). Checking a polysaccharide number on a label? Read [Beta-glucans on the mushroom label](/journal/beta-glucans-on-the-mushroom-label/). Curious how fruiting body differs from mycelium on grain? Read [Fruiting body or mycelium on grain?](/journal/fruiting-body-or-mycelium-on-grain/).
+Want another mushroom studied for memory? Read [lion's mane mushroom studies in people](/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/). Checking a polysaccharide number on a label? Read [Beta-glucans on the mushroom label](/journal/beta-glucans-on-the-mushroom-label/). Curious how fruiting body differs from mycelium on grain? Read [chaga fruiting body vs mycelium](/journal/fruiting-body-or-mycelium-on-grain/).
 
 ## Sources
 

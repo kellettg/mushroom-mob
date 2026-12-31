@@ -4,7 +4,7 @@ import Base from "../../../layouts/Base.astro";
 import ArticleCards from "../../../components/ArticleCards.astro";
 import { sortArticles } from "../../../lib/content";
 import { topicJsonLd } from "../../../lib/jsonld";
-import { topics } from "../../../lib/topics";
+import { topicSeoTitle, topics } from "../../../lib/topics";
 
 export function getStaticPaths() {
   return topics.map((topic) => ({
@@ -23,6 +23,7 @@ const lead = articles[0];
 
 <Base
   title={topic.name}
+  seoTitle={topicSeoTitle(topic)}
   description={topic.description}
   image={lead?.data.hero}
   imageAlt={lead?.data.heroAlt}
@@ -38,8 +39,8 @@ const lead = articles[0];
       <p class="deck">{topic.intro}</p>
       {topic.slug === "grow-and-forage" && (
         <p class="deck">
-          Hen of the woods, also called maitake, is covered with its oak habitat and lookalikes in{" "}
-          <a href="/journal/why-maitake-makes-people-dance/">Why maitake makes people dance</a>.
+          How to forage hen of the woods, also called maitake, is covered with its oak habitat and lookalikes in{" "}
+          <a href="/journal/why-maitake-makes-people-dance/">how to forage hen of the woods</a>.
         </p>
       )}
       {articles.length > 0 ? <ArticleCards articles={articles} eagerFirst /> : <p>Guides in this topic will show up here.</p>}

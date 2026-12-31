@@ -472,7 +472,7 @@ for (const slug of ["how-to-recognize-chanterelles", "meet-the-death-cap-before-
 const snowBlurb =
   "Evidence rating: Promising. In an eight-week double-blind human trial of 75 adults with memory complaints";
 const snowSearch =
-  "Promising evidence. An eight-week trial of 75 adults found better memory scores with snow fungus, and lab work points toward skin hydration.";
+  "Snow mushroom, also called snow fungus. An eight-week trial of 75 adults found better memory scores, and lab work points toward skin hydration.";
 if (!home.includes(snowBlurb)) fail("Homepage card lost the original snow fungus blurb");
 const journalIndex = pages.find((path) => path.endsWith("/journal/index.html") || path.endsWith("/journal.html"));
 if (!journalIndex || !readFileSync(journalIndex, "utf8").includes(snowBlurb)) {

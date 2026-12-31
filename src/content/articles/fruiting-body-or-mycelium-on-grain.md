@@ -1,7 +1,8 @@
 ---
 title: Fruiting body or mycelium on grain? An iodine test
-seoTitle: "Fruiting body or mycelium on grain"
+seoTitle: "Chaga fruiting body vs mycelium"
 description: A drop of iodine can show whether a powder carries starch from grain. It's a two-minute kitchen check, and it can't identify a mushroom or measure its beta-glucans.
+seoDescription: "Chaga fruiting body vs mycelium. A drop of iodine can show whether a powder carries starch from grain. It cannot name a mushroom."
 date: '2026-12-11'
 order: 10
 category: Medicinal Mushrooms
@@ -21,7 +22,9 @@ Some supplements are made from the fruiting body, the mushroom you'd recognize. 
 
 Grain is mostly starch. Mushrooms store very little. Their main structural carbohydrates are beta-glucans and chitin, which don't turn blue with iodine. Starch does: iodine slips inside its coiled chains and the mix goes blue-black.
 
-Chaga is a useful example because the wild harvest is not a typical mushroom cap. The hard black mass people cut from a birch is the fungus itself, a sterile conk of *Inonotus obliquus*. Our [chaga article](/journal/chaga-the-charcoal-black-mushroom-on-birch-trees/) describes that conk and the kidney caution that comes with it. A powder labeled chaga can still be cultured mycelium, sometimes grown on grain. The iodine test can flag starch in that powder. It cannot tell a wild birch conk from a lab culture by species.
+## Chaga fruiting body vs mycelium
+
+Chaga is a useful example because the wild harvest is not a typical mushroom cap. The hard black mass people cut from a birch is the fungus itself, a sterile conk of *Inonotus obliquus*. Our guide to [chaga on birch trees](/journal/chaga-the-charcoal-black-mushroom-on-birch-trees/) describes that conk and the kidney caution that comes with it. A powder labeled chaga can still be cultured mycelium, sometimes grown on grain. The iodine test can flag starch in that powder. It cannot tell a wild birch conk from a lab culture by species.
 
 ## What the 2026 product test found
 
