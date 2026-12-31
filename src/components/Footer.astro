@@ -15,8 +15,9 @@ const { photoCredits } = Astro.props;
     <nav class="footer-nav" aria-label="Footer">
       <NavLinks />
     </nav>
-    <nav class="footer-subnav" aria-label="Newsletter">
+    <nav class="footer-subnav" aria-label="Newsletter and privacy">
       <a href={newsletterLink.href}>{newsletterLink.label}</a>
+      <a href="/privacy/">Privacy</a>
     </nav>
     <nav class="footer-social" aria-label="Social">
       <a href={profiles.x} rel="noopener noreferrer">Mushroom Mob on X</a>

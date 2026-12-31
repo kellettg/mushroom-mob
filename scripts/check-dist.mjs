@@ -92,6 +92,7 @@ for (const slug of [
   "/offerings",
   "/reading-list",
   "/about",
+  "/privacy",
 ]) {
   if (!sitemap.includes(slug)) fail(`Sitemap missing ${slug}`);
 }
@@ -143,6 +144,7 @@ if (!home.includes('name="email_address"')) fail("Homepage form is missing email
 if (!home.includes("required")) fail("Homepage email field is missing required");
 if (!home.includes('for="newsletter-email"')) fail("Homepage email field is missing its label");
 if (!home.includes('href="/#newsletter"')) fail("Footer is missing the cheat sheet link");
+if (!home.includes('href="/privacy/"')) fail("Homepage footer is missing the Privacy link");
 const decode = (value) =>
   value.replace(/&#39;/g, "'").replace(/&#x27;/g, "'").replace(/&amp;/g, "&").replace(/&quot;/g, '"');
 const anchorLabels = (html) =>
@@ -369,6 +371,32 @@ if (!readFileSync(join(dist, "admin/config.yml"), "utf8").includes("name: github
   fail("CMS config is missing the GitHub backend");
 }
 
+const privacyPage = pages.find(
+  (path) => path.endsWith("/privacy/index.html") || path.endsWith("/privacy.html"),
+);
+if (!privacyPage) fail("Privacy page was not built");
+else {
+  const privacyHtml = readFileSync(privacyPage, "utf8");
+  if (!/<h1\b[^>]*>Privacy Policy<\/h1>/.test(privacyHtml)) {
+    fail("Privacy page is missing the Privacy Policy heading");
+  }
+  if (!privacyHtml.includes("Effective date: December 31, 2026")) {
+    fail("Privacy page is missing the effective date");
+  }
+  if (!privacyHtml.includes("Data deletion")) fail("Privacy page is missing the Data deletion section");
+  if (!privacyHtml.includes("Cloudflare Web Analytics")) {
+    fail("Privacy page is missing Cloudflare Web Analytics");
+  }
+  if (!privacyHtml.includes("mushroommob-20")) fail("Privacy page is missing the Amazon Associates tag");
+  if (!privacyHtml.includes("Kit")) fail("Privacy page is missing the Kit newsletter");
+}
+
+for (const path of pages) {
+  if (path.includes("/admin/")) continue;
+  const html = readFileSync(path, "utf8");
+  if (!html.includes('href="/privacy/"')) fail(`Privacy footer link missing on ${path}`);
+}
+
 if (!home.includes('href="https://x.com/TheMushroomMob"')) {
   fail("Homepage footer is missing the X link");
 }
@@ -538,6 +566,9 @@ else {
   }
   if (!llms.includes("https://mushroommob.org/journal/what-the-human-trials-show-about-lions-mane-and-the-brain/")) {
     fail("llms.txt is missing a journal URL");
+  }
+  if (!llms.includes("https://mushroommob.org/privacy/")) {
+    fail("llms.txt is missing the Privacy Policy URL");
   }
   if (llms.includes("amatoxins account for more than 90 percent")) {
     fail("llms.txt includes article body text");
