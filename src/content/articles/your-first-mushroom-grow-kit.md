@@ -1,6 +1,8 @@
 ---
-title: Your first mushroom grow kit, step by step
-description: How a kit works, setup, misting and light, harvest, common mistakes and what to buy.
+title: Which mushroom grow kit suits your kitchen?
+seoTitle: Which mushroom grow kit suits your kitchen?
+description: Compare beginner mushroom growing kits by block weight, room temperature, days to harvest, flushes, and cost, then set one up and store it.
+seoDescription: "Compare beginner mushroom growing kits by block weight, room temperature, harvest days, flushes, and cost, then set one up on the counter."
 date: '2026-12-11'
 order: 16
 category: Grow & Forage
@@ -29,7 +31,7 @@ picks:
 
 How we sourced this: the advice here comes from a University of Florida extension guide and the instructions of kit sellers, and we say where they disagree. Kit sellers sell kits, so treat their numbers as starting points.
 
-A grow kit is a common first step into growing mushrooms at home, and oysters are the usual first pick. You cut open a bag, keep it damp and airy, and in about two weeks, give or take, you have a cluster of mushrooms to cook. This guide covers how a kit works, how to set one up, what to do about water and light, when to harvest, what goes wrong, and what to buy.
+A mushroom growing kit for beginners is usually an oyster block in a box. You cut the bag, keep the cut damp and airy, and cook the first cluster when the caps flatten. The kits below are the ones whose sellers publish a block weight, a harvest window, a flush count, and a price. Room temperature is listed only where the seller printed it.
 
 ## How a kit works
 
@@ -44,6 +46,31 @@ The mushrooms you eat are the fruit. Cutting the bag open lets in air and light,
 **Pink oyster** likes it warmer, 65 to 80°F per Midway, so it suits a heated house. It spoils faster, so plan to cook it within about 2 days of picking.
 
 **Lion's mane** also works for beginners. Shroom Labs, a grower education site, puts its fruiting temperature near 63°F, a bit cooler than most living rooms, and lists about 33 days from start to harvest.
+
+## Kit comparison
+
+Figures below were read from the sellers' pages on December 31, 2026. A blank cell means that page did not print the figure. Seller numbers are starting points, and the card in the box still wins.
+
+| Kit | Block | Room temperature | Days to harvest | Flushes | Cost |
+| --- | --- | --- | --- | --- | --- |
+| [North Spore blue oyster Spray and Grow](https://northspore.com/products/grow-your-own-oyster-mushrooms) | 4 lb | Not printed on the kit page | As little as 7 days | First flush guaranteed; hopes for 2 or 3 | $34.99 |
+| [North Spore pink oyster Spray and Grow](https://northspore.com/products/grow-your-own-pink-oyster-mushrooms) | 4 lb | Not printed on the kit page | As little as 7 days | First flush guaranteed; multiple possible | $34.99 |
+| [North Spore lion's mane Spray and Grow](https://northspore.com/products/grow-your-own-lions-mane) | 4 lb | Not printed on the kit page | As little as 7 days; the page also says within weeks | First flush guaranteed; hopes for 2 or 3 | $34.99 |
+| [North Spore blue oyster fruiting block](https://northspore.com/products/blue-oyster-fruiting-block) | 5 lb, per the fruiting-block FAQ | 55 to 75°F | As little as 7 days | Minimum one; often a second or third | $34.99 |
+| [Mushroom Grow Kit Co. blue oyster Spray and Grow](https://www.mushroomgrowkitco.com/products/blue-oyster-mushroom-growing-kit) | 5 lb | 60 to 85°F for lion's mane and oysters | First harvest ready in 7 days | 3 to 4 | $34.99 sale price; regular price $40.00 |
+| [Mushroom Grow Kit Co. lion's mane Spray and Grow](https://www.mushroomgrowkitco.com/products/lions-mane-mushroom-growing-kit) | 5 lb | 60 to 85°F | Usually 2 to 3 weeks | 3 to 4 | $34.99 sale price; regular price $40.00 |
+
+North Spore's blue oyster fruiting-block page is the one kit page in this set that prints a fruiting range, 55 to 75°F. Mushroom Grow Kit Co. prints one range, 60 to 85°F, for both lion's mane and oysters. North Spore's Spray and Grow pages list kit weight and harvest timing, and they leave the room temperature to the instruction booklet.
+
+A 4 lb North Spore Spray and Grow kit and a 5 lb Mushroom Grow Kit Co. kit were both listed at $34.99 on December 31, 2026. The heavier block is the one Mushroom Grow Kit Co. sells at that sale price. North Spore lists a first-flush yield of 1/2 pound to 2 lb on the blue oyster, pink oyster, and lion's mane Spray and Grow pages. Mushroom Grow Kit Co. says a blue oyster kit can grow up to 3 lb, and that the first harvest should be 2 to 2.5 pounds.
+
+## Storing an unopened kit
+
+North Spore says to start a Spray and Grow kit when it arrives, and that an unopened kit can sit in the refrigerator for up to 6 months. The same 6-month refrigerated shelf life is printed on the blue oyster, pink oyster, and lion's mane kit pages. Mushroom Grow Kit Co. says its blue oyster and lion's mane kits can be refrigerated for up to 6 months, or kept in a cool, dry, dark place for up to 6 months. Midway Mushrooms, already cited above, gives a shorter fridge window of up to a month. Use the card that came with your kit if it disagrees with these pages.
+
+## Making your own
+
+A kit is a finished block. Making your own means spawn plus a substrate. The slower kitchen project is [growing oyster mushrooms in a five-gallon bucket](/journal/grow-oyster-mushrooms-in-a-five-gallon-bucket/), which uses straw or aspen shavings and does not need a pressure cooker. If you already own a pressure cooker and want several blocks, read [how to choose mushroom grow bags for oyster mushrooms](/journal/how-to-choose-mushroom-grow-bags-for-oyster-mushrooms/).
 
 ## Setup, day one
 
@@ -80,7 +107,7 @@ Twist the cluster off at the base or cut it flush with a knife. UF/IFAS describe
 
 ## A second flush
 
-After picking, pull off any leftover stem bits, give the block a few days of rest, then set it up the same way (Shroom Labs). UF/IFAS says to expect 2 to 4 more flushes depending on the strain and the room. When a kit feels small, the next step is often [growing oyster mushrooms in a five-gallon bucket](/journal/grow-oyster-mushrooms-in-a-five-gallon-bucket/). For a slower outdoor project, see [growing shiitake on logs](/journal/growing-shiitake-on-logs/) or [growing wine caps in a bed of wood chips](/journal/grow-wine-caps-in-a-bed-of-wood-chips/).
+After picking, pull off any leftover stem bits, give the block a few days of rest, then set it up the same way (Shroom Labs). UF/IFAS says to expect 2 to 4 more flushes depending on the strain and the room. When a kit feels small, the next step is often [growing oyster mushrooms in a five-gallon bucket](/journal/grow-oyster-mushrooms-in-a-five-gallon-bucket/) or [choosing mushroom grow bags for oyster mushrooms](/journal/how-to-choose-mushroom-grow-bags-for-oyster-mushrooms/). For a slower outdoor project, see [growing shiitake on logs](/journal/growing-shiitake-on-logs/) or [growing wine caps in a bed of wood chips](/journal/grow-wine-caps-in-a-bed-of-wood-chips/).
 
 ## Common mistakes
 
@@ -143,6 +170,11 @@ You may already own a spray bottle. If not, a bottle with a fine mist setting is
 7. North Spore. Organic Pink Oyster 'Spray & Grow' Mushroom Growing Kit. [https://northspore.com/products/grow-your-own-pink-oyster-mushrooms](https://northspore.com/products/grow-your-own-pink-oyster-mushrooms)
 8. North Spore. The BlocksBox Organic Mushroom Growing Kit Subscription. [https://northspore.com/products/blocksbox-monthly-mushroom-kit-subscription](https://northspore.com/products/blocksbox-monthly-mushroom-kit-subscription)
 9. Mushroom Grow Kit Co. Shop all mushroom growing kits. [https://www.mushroomgrowkitco.com/MUSHMOB](https://www.mushroomgrowkitco.com/MUSHMOB)
+10. North Spore. Organic Blue Oyster 'Spray & Grow' Mushroom Growing Kit. [https://northspore.com/products/grow-your-own-oyster-mushrooms](https://northspore.com/products/grow-your-own-oyster-mushrooms)
+11. North Spore. Organic Lion's Mane 'Spray & Grow' Mushroom Growing Kit. [https://northspore.com/products/grow-your-own-lions-mane](https://northspore.com/products/grow-your-own-lions-mane)
+12. North Spore. Organic Blue Oyster Mushroom Fruiting Block. [https://northspore.com/products/blue-oyster-fruiting-block](https://northspore.com/products/blue-oyster-fruiting-block)
+13. Mushroom Grow Kit Co. Blue Oyster Mushroom Growing Kit, 5 lb. [https://www.mushroomgrowkitco.com/products/blue-oyster-mushroom-growing-kit](https://www.mushroomgrowkitco.com/products/blue-oyster-mushroom-growing-kit)
+14. Mushroom Grow Kit Co. Lion's Mane Mushroom Growing Kit, 5 lb. [https://www.mushroomgrowkitco.com/products/lions-mane-mushroom-growing-kit](https://www.mushroomgrowkitco.com/products/lions-mane-mushroom-growing-kit)
 
 ## Keep reading
 

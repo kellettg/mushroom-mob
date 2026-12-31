@@ -1,6 +1,6 @@
 ---
 title: Why mushroom coffee feels smoother than a regular cup
-seoTitle: "Why mushroom coffee feels smoother than a regular cup"
+seoTitle: "How to choose a mushroom coffee by what's in the cup"
 description: No study has tested mushroom coffee itself. The lion's mane and cordyceps trials behind the focus and energy claims used gram-level doses, and a cup with less coffee carries less caffeine.
 seoDescription: "No study has tested mushroom coffee itself. Lion's mane and cordyceps trials used gram-level doses, and a cup with less coffee carries less caffeine."
 date: '2026-12-25'
@@ -43,6 +43,27 @@ PolitiFact's answer on the afternoon crash was simple. Mushroom coffee often con
 
 Cordyceps, the mushroom sold for energy, has mostly been tested in exercise trials. You can read those in [What three cordyceps trials found](/journal/what-three-cordyceps-trials-found/).
 
+## What the labels listed on December 31, 2026
+
+The table uses each brand's own page, checked on December 31, 2026. Cost per cup uses the regular price when the page showed both a regular price and a sale price. A blank mushroom amount means the page did not print one.
+
+| Product | Caffeine per serving | Mushroom amount per serving | Cost per cup |
+| --- | --- | --- | --- |
+| [Four Sigmatic Original Mushroom Coffee](https://us.foursigmatic.com/products/original-mushroom-coffee) | About 50 mg | Not printed on the product page. The page names lion's mane, chaga, cordyceps, reishi, and turkey tail | Page lists $30.00 for 30 servings and also prints $1.66 per serving |
+| [Four Sigmatic Focus Instant Coffee](https://us.foursigmatic.com/products/focus-instant-coffee-box) | 50 mg | Not printed on the U.S. product page. The page names lion's mane and chaga | Page lists $30.00 and a sale price of $21.00, and prints $1.42 per serving |
+| [RYZE Medium Roast](https://help.ryzesuperfoods.com/hc/en-us/articles/57022951384468-RYZE-Medium-Roast-Ingredients-Nutrition) | About 50 mg | 2,000 mg Super6 blend of six mushrooms, with no split by species | [RYZE shop page](https://www.ryzesuperfoods.com/pages/shop-all) lists $50 regular and $27 sale for 30 servings. $50 divided by 30 is about $1.67 |
+| [Everyday Dose Coffee+, mild roast](https://www.everydaydose.com/products/30-serving-mushroom-coffee-1) | 45 mg | Not printed on the product page. The ingredient list names lion's mane and chaga extracts | Regular price $45 for 30 servings, about $1.50. Sale price on the page was $36 |
+
+Four Sigmatic's Original page prints both $30.00 and $1.66 per serving. Those two figures do not divide evenly, so both are shown as the page printed them. RYZE's dark roast help page lists about 90 mg caffeine. Everyday Dose lists 90 mg for its medium roast. Neither of those pages was used for the cost column above.
+
+## A blend, or coffee plus a measured extract
+
+A mushroom coffee fixes the caffeine and the mushroom amount together. If the label gives one blend weight, you cannot see how much lion's mane is in the cup. That is the case for RYZE's 2,000 mg blend, and for Four Sigmatic Original and Everyday Dose, whose pages we checked did not print a per-mushroom amount.
+
+The other route is ordinary coffee plus a measured extract. [Real Mushrooms Organic Lion's Mane powder](https://www.realmushrooms.com/products/organic-lions-mane-mushroom-powder-supplement) lists a serving of 1/2 teaspoon, about 1 gram, and says the powder can be mixed into coffee. The brand page listed the 60 gram pouch at $34.95 on December 31, 2026. At 1 gram a day, that pouch holds 60 servings, about $0.58 for the extract. The coffee is extra, and its caffeine is whatever that coffee contains.
+
+The lion's mane trials used about 1 to 3 g a day of mushroom material, as the dose section above describes. A 1 gram extract serving is still not the same thing as 1 gram of the dried powder used in Mori's trial, because an extract is concentrated. The useful comparison is narrower. A blend with no per-species amount cannot be lined up with those trials at all. A labeled 1 gram extract serving can at least be weighed.
+
 ## How to read a mushroom coffee label
 
 - Look for each mushroom's Latin name, such as *Hericium erinaceus* or *Cordyceps militaris*.
@@ -57,7 +78,7 @@ PolitiFact found no reason to think mushroom coffee is unsafe in moderation, sin
 
 If you're pregnant, nursing, on blood thinners or managing a health condition, check with your clinician before adding a mushroom coffee to your routine. This article is for education and isn't medical advice.
 
-If you'd like to try the mushrooms on their own, [Real Mushrooms](https://www.realmushrooms.com/GREGORY61469) sells fruiting body extracts with beta-glucan numbers on the label. More picks are on [The Family Offerings](/offerings/) page. We earn a commission on the Real Mushrooms link at no cost to you.
+If you'd like to try the mushrooms on their own, [Real Mushrooms lion's mane powder](https://www.realmushrooms.com/products/organic-lions-mane-mushroom-powder-supplement?snowball=GREGORY61469) is a fruiting-body extract the brand says can be stirred into coffee. More picks are on [The Family Offerings](/offerings/) page. We earn a commission on the Real Mushrooms link at no cost to you.
 
 ## Keep reading
 
@@ -71,3 +92,9 @@ Want the lion's mane trials behind the focus claim? Read [What the human trials 
 4. Docherty S, et al. The acute and chronic effects of lion's mane mushroom supplementation on cognitive function, stress and mood in young adults. Nutrients. 2023;15(22):4842. [https://pubmed.ncbi.nlm.nih.gov/38004235/](https://pubmed.ncbi.nlm.nih.gov/38004235/)
 5. La Monica MB, et al. Acute effects of naturally occurring guayusa tea and Nordic lion's mane extracts on cognitive performance. Nutrients. 2023;15(24):5018. [https://pubmed.ncbi.nlm.nih.gov/38140277/](https://pubmed.ncbi.nlm.nih.gov/38140277/)
 6. CM Sales. Is mushroom coffee worth the hype? Cincinnati Magazine, December 17, 2026. [https://www.cincinnatimagazine.com/article/is-mushroom-coffee-worth-the-hype/](https://www.cincinnatimagazine.com/article/is-mushroom-coffee-worth-the-hype/)
+7. Four Sigmatic. Original Mushroom Coffee. [https://us.foursigmatic.com/products/original-mushroom-coffee](https://us.foursigmatic.com/products/original-mushroom-coffee)
+8. Four Sigmatic. Focus Instant Coffee, Packets. [https://us.foursigmatic.com/products/focus-instant-coffee-box](https://us.foursigmatic.com/products/focus-instant-coffee-box)
+9. RYZE. Medium Roast Ingredients and Nutrition. [https://help.ryzesuperfoods.com/hc/en-us/articles/57022951384468-RYZE-Medium-Roast-Ingredients-Nutrition](https://help.ryzesuperfoods.com/hc/en-us/articles/57022951384468-RYZE-Medium-Roast-Ingredients-Nutrition)
+10. RYZE. Shop all. [https://www.ryzesuperfoods.com/pages/shop-all](https://www.ryzesuperfoods.com/pages/shop-all)
+11. Everyday Dose. 30 Servings Coffee+. [https://www.everydaydose.com/products/30-serving-mushroom-coffee-1](https://www.everydaydose.com/products/30-serving-mushroom-coffee-1)
+12. Real Mushrooms. Organic Lion's Mane Mushroom Powder. [https://www.realmushrooms.com/products/organic-lions-mane-mushroom-powder-supplement](https://www.realmushrooms.com/products/organic-lions-mane-mushroom-powder-supplement)
